@@ -205,6 +205,26 @@ def errors(findings):
     return [f for f in findings if f.severity == ERROR]
 
 
+# Data-level damage (PLAN §1 clause 9): values or records that cannot be read as written, or
+# whose structure is broken. A well-formed record the version does not define (an unknown
+# message type, a non-standard satellite id) is not damage: it is carried and reported.
+# rinexconv refuses a file with any of these by default (--lenient converts it as read);
+# rinexqc treats such a file as refused (docs/QC_METRICS.md §3, proposal [P6]). Moved here from
+# rinexconv/engine.py in milestone Q0b so both use one set (PLAN §3.9).
+DAMAGE_RULES = frozenset({
+    "VAL.OBS.EPOCH.START", "VAL.OBS.EPOCH.SYNTAX", "VAL.OBS.EPOCH.FLAG", "VAL.OBS.EPOCH.TIME",
+    "VAL.OBS.EPOCH.PICOSECONDS", "VAL.OBS.EPOCH.NSAT", "VAL.OBS.EPOCH.SATLIST",
+    "VAL.OBS.EVENT.COUNT", "VAL.OBS.EVENT.RECORD", "VAL.OBS.DATA.FIELD", "VAL.OBS.DATA.LLI",
+    "VAL.OBS.DATA.EXTRA", "VAL.OBS.TRUNCATED",
+    "VAL.NAV.RECORD.START", "VAL.NAV.RECORD.HEAD", "VAL.NAV.EPOCH", "VAL.NAV.LAYOUT", "VAL.NAV.NUMBER",
+    "VAL.MET.EPOCH", "VAL.MET.VALUE", "VAL.MET.CONTINUATION"})
+
+
+def damage(findings):
+    """The error findings that are data-level damage (DAMAGE_RULES), in their order."""
+    return [f for f in errors(findings) if f.rule in DAMAGE_RULES]
+
+
 def rules(findings, severity=None):
     """{rule: count} of the findings (optionally of one severity)."""
     out = {}

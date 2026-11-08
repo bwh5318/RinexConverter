@@ -1,0 +1,1683 @@
+{
+ "_doc": "Reference inputs fetched once and pinned (tools/fetch_reference.py; D2, D6). Files in data/pinned/ (gitignored).",
+ "files": {
+  "icd/BDS-SIS-ICD-B1C-1.0.pdf": {
+   "url": "http://en.beidou.gov.cn/SYSTEMS/ICD/201806/P020180608519640359959.pdf",
+   "version": "BDS SIS ICD open service B1C v1.0 (2017-12-27 listing 2018-06-03)",
+   "bytes": 1694100,
+   "sha256": "a297befc287fe4598735ccc99246c58e299375d79770a788538123ed4a20d137",
+   "retrieved": "2026-11-07"
+  },
+  "icd/BDS-SIS-ICD-B1I-3.0.pdf": {
+   "url": "http://en.beidou.gov.cn/SYSTEMS/ICD/201902/P020190227702348791891.pdf",
+   "version": "BDS SIS ICD open service B1I v3.0 (2019-02-27)",
+   "bytes": 1209495,
+   "sha256": "7f2de6f69af3eb970627d43e5ad6645e76486e1cbaedfdf5f697210ede9ce2e8",
+   "retrieved": "2026-11-07"
+  },
+  "icd/BDS-SIS-ICD-B2a-1.0.pdf": {
+   "url": "http://en.beidou.gov.cn/SYSTEMS/ICD/201806/P020180608518432765621.pdf",
+   "version": "BDS SIS ICD open service B2a v1.0 (2017-12-27)",
+   "bytes": 1594977,
+   "sha256": "50e1b2b80181dc1d3fe4f8a9b154953d32a8e157316c09fb90e02d2954b11880",
+   "retrieved": "2026-11-07"
+  },
+  "icd/BDS-SIS-ICD-B2b-1.0.pdf": {
+   "url": "http://en.beidou.gov.cn/SYSTEMS/ICD/202008/P020231201537880833625.pdf",
+   "version": "BDS SIS ICD open service B2b v1.0 (2020-08-03)",
+   "bytes": 1496980,
+   "sha256": "7c99ad37a7153fbeeaadfa395700b54dfc284dc81b296c09bda9aec3853f6a74",
+   "retrieved": "2026-11-07"
+  },
+  "icd/BDS-SIS-ICD-B3I-1.0.pdf": {
+   "url": "http://en.beidou.gov.cn/SYSTEMS/ICD/201806/P020180608516798097666.pdf",
+   "version": "BDS SIS ICD open service B3I v1.0 (2018-02-09)",
+   "bytes": 1217676,
+   "sha256": "b924b861c79d1e70048dc13ec41c833c3bc231fd92e50b1089f055ce3a7be4a8",
+   "retrieved": "2026-11-07"
+  },
+  "icd/Galileo_OS_SIS_ICD_v2.1.pdf": {
+   "url": "https://www.gsc-europa.eu/sites/default/files/sites/all/files/Galileo_OS_SIS_ICD_v2.1.pdf",
+   "version": "Galileo OS SIS ICD Issue 2.1",
+   "bytes": 5443453,
+   "sha256": "15b09498518c3c3c802606c26a35fef26d72de8b5941f27f58d8f26d0ca47fc0",
+   "retrieved": "2026-11-07"
+  },
+  "icd/IRN-IS-200N-003.pdf": {
+   "url": "https://www.gps.gov/sites/default/files/2025-07/IRN-IS-200N-003.pdf",
+   "version": "IRN-IS-200N-003 (amends Rev N)",
+   "bytes": 799032,
+   "sha256": "a12ea313d380eb169d99d95fa1441bcd05e1a76cf1678e0c6a6f7a0524c2b391",
+   "retrieved": "2026-11-07"
+  },
+  "icd/IRN-IS-200N-004.pdf": {
+   "url": "https://gps.gov/sites/default/files/2026-09/IRN-IS-200N-004_RFC519_20260616.pdf",
+   "version": "IRN-IS-200N-004 (amends Rev N; RFC-519, 2026-06-16)",
+   "bytes": 909586,
+   "sha256": "9727534ce2b3f8bd7820b26ef439348098c89e0f4f2c7c95d69f1286ab004ab4",
+   "retrieved": "2026-11-07"
+  },
+  "icd/IS-GPS-200N.pdf": {
+   "url": "https://www.gps.gov/sites/default/files/2025-07/IS-GPS-200N.pdf",
+   "version": "IS-GPS-200 Rev N (01-AUG-2022)",
+   "bytes": 3338120,
+   "sha256": "54ec544bfe7e6acd97daaa1de0ca248e5abec6b418f23c1a69991e5c7bcf749a",
+   "retrieved": "2026-11-07"
+  },
+  "icd/NavIC_SPS_ICD_L1_final.pdf": {
+   "url": "https://www.isro.gov.in/media_isro/pdf/SateliteNavigation/NavIC_SPS_ICD_L1_final.pdf",
+   "version": "ISRO-NAVIC-ICD-SPS-L1-1.0 (August 2023)",
+   "bytes": 3617525,
+   "sha256": "ad534a52f5eda610c11c7fbb4af6721680ee1f103f8df121b8d5a0dbd7c523c6",
+   "retrieved": "2026-11-07"
+  },
+  "icd/irnss_sps_icd_version1.1-2017.pdf": {
+   "url": "https://www.isro.gov.in/media_isro/pdf/SateliteNavigation/irnss_sps_icd_version1.1-2017.pdf",
+   "version": "ISRO-IRNSS-ICD-SPS-1.1 (L5, S; August 2017)",
+   "bytes": 2060847,
+   "sha256": "321573a6903ebc5d7392a1baa26795ccd6997100449cb79836f849498ea8216f",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/abmf00glp_20251205.log": {
+   "url": "https://files.igs.org/pub/station/log/abmf00glp_20251205.log",
+   "version": "site log abmf00glp dated 20251205",
+   "bytes": 20559,
+   "sha256": "132fc7817f0fd979b14cd53f2d054f8bbd13bd2861f8f7c5843339b674bd57c2",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/abpo00mdg_20260311.log": {
+   "url": "https://files.igs.org/pub/station/log/abpo00mdg_20260311.log",
+   "version": "site log abpo00mdg dated 20260311",
+   "bytes": 17141,
+   "sha256": "97f080779448915039a40717ad713799bca21a2f70b04207c310d56caff7a68c",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/ac2300usa_20260624.log": {
+   "url": "https://files.igs.org/pub/station/log/ac2300usa_20260624.log",
+   "version": "site log ac2300usa dated 20260624",
+   "bytes": 13104,
+   "sha256": "d1ce0c6162e2f35ae4249a949e8c26ade8a246528658c2475b92321b54efbb1d",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/ac2400usa_20260709.log": {
+   "url": "https://files.igs.org/pub/station/log/ac2400usa_20260709.log",
+   "version": "site log ac2400usa dated 20260709",
+   "bytes": 13119,
+   "sha256": "eacb426d176e017c98abdf702661b3c2ae812a401722d26317210f5eafcd1f75",
+   "retrieved": "2026-11-08"
+  },
+  "igs-log/acrg00gha_20240418.log": {
+   "url": "https://files.igs.org/pub/station/log/acrg00gha_20240418.log",
+   "version": "site log acrg00gha dated 20240418",
+   "bytes": 17762,
+   "sha256": "2ce55926291b706f3fd67ef8e9a58372a786416e3e8685e30ffcd372eb192f2b",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/acso00usa_20260624.log": {
+   "url": "https://files.igs.org/pub/station/log/acso00usa_20260624.log",
+   "version": "site log acso00usa dated 20260624",
+   "bytes": 17725,
+   "sha256": "b35c465720cbaaccdf49e04b9dad8caa21ba5b70c341637ae70c283df1a6473e",
+   "retrieved": "2026-11-08"
+  },
+  "igs-log/adis00eth_20220511.log": {
+   "url": "https://files.igs.org/pub/station/log/adis00eth_20220511.log",
+   "version": "site log adis00eth dated 20220511",
+   "bytes": 13832,
+   "sha256": "41e11a3417c75ee118c94f3affdec1a8b10b94e32e35f418da8fa3911eb1f5a0",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/aggo00arg_20230608.log": {
+   "url": "https://files.igs.org/pub/station/log/aggo00arg_20230608.log",
+   "version": "site log aggo00arg dated 20230608",
+   "bytes": 17452,
+   "sha256": "55d0dc3344a1f4615f3b330dee80d266739fb14071cc519e7aef1362f7a2e75c",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/aira00jpn_20220914.log": {
+   "url": "https://files.igs.org/pub/station/log/aira00jpn_20220914.log",
+   "version": "site log aira00jpn dated 20220914",
+   "bytes": 16639,
+   "sha256": "5526ce5de17ae71e73bcaf9601074a3483a6d8a150d6bc8aa347c672d1ce1d54",
+   "retrieved": "2026-11-08"
+  },
+  "igs-log/ajac00fra_20251208.log": {
+   "url": "https://files.igs.org/pub/station/log/ajac00fra_20251208.log",
+   "version": "site log ajac00fra dated 20251208",
+   "bytes": 20645,
+   "sha256": "0aefb3d75f9c17db8df3aff0ac0cea0bdbb7e5449e908b65a659bfe2301868ff",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/alac00esp_20240501.log": {
+   "url": "https://files.igs.org/pub/station/log/alac00esp_20240501.log",
+   "version": "site log alac00esp dated 20240501",
+   "bytes": 22840,
+   "sha256": "59e94315b10571375a6e5bab932d947f0aa8df666d01a8f981a29ed15cc1a371",
+   "retrieved": "2026-11-08"
+  },
+  "igs-log/albh00can_20190307.log": {
+   "url": "https://files.igs.org/pub/station/log/albh00can_20190307.log",
+   "version": "site log albh00can dated 20190307",
+   "bytes": 51861,
+   "sha256": "90dd2be07b799d814fbb742d3662191bd6c8f0bb6db61fd567072ddfdee323ad",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/algo00can_20260401.log": {
+   "url": "https://files.igs.org/pub/station/log/algo00can_20260401.log",
+   "version": "site log algo00can dated 20260401",
+   "bytes": 33951,
+   "sha256": "416fb5167b77cb97c9040b9c0e37b956c97b0b846401e5258909d8cd89c4dca8",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/alic00aus_20260730.log": {
+   "url": "https://files.igs.org/pub/station/log/alic00aus_20260730.log",
+   "version": "site log alic00aus dated 20260730",
+   "bytes": 26527,
+   "sha256": "b9f2d8ed66c20aee103d15f50d294835c40d830475ffba1a5308a4ba20a8b8f5",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/alrt00can_20260819.log": {
+   "url": "https://files.igs.org/pub/station/log/alrt00can_20260819.log",
+   "version": "site log alrt00can dated 20260819",
+   "bytes": 19986,
+   "sha256": "b27a93bae5ca87d2be44a45eedf3f14d03515e871bfc51e91ade4fcc51885247",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/amc400usa_20250828.log": {
+   "url": "https://files.igs.org/pub/station/log/amc400usa_20250828.log",
+   "version": "site log amc400usa dated 20250828",
+   "bytes": 13049,
+   "sha256": "c510f416437c2aa941b565b589159b3ca5447bcf51e21374246e49661c4f82c5",
+   "retrieved": "2026-11-08"
+  },
+  "igs-log/ank200tur_20250211.log": {
+   "url": "https://files.igs.org/pub/station/log/ank200tur_20250211.log",
+   "version": "site log ank200tur dated 20250211",
+   "bytes": 10942,
+   "sha256": "d2ba66f9cb449d953738fa9e2b27dea5eaab7eca4212b78fd31015a6e7e9f5cf",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/antf00chl_20220722.log": {
+   "url": "https://files.igs.org/pub/station/log/antf00chl_20220722.log",
+   "version": "site log antf00chl dated 20220722",
+   "bytes": 10612,
+   "sha256": "45446f7adc6c2751ba306899d96eeb690f0d9ced6255db8ef0a9081c53c1cd23",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/areq00per_20260317.log": {
+   "url": "https://files.igs.org/pub/station/log/areq00per_20260317.log",
+   "version": "site log areq00per dated 20260317",
+   "bytes": 26410,
+   "sha256": "fd961e27027590419ddf37391a58f1df3a0134d2595b511acd46f41340d5509e",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/arht00ata_20250903.log": {
+   "url": "https://files.igs.org/pub/station/log/arht00ata_20250903.log",
+   "version": "site log arht00ata dated 20250903",
+   "bytes": 16415,
+   "sha256": "ccea4b2f5828c5f84e698c3dca85c627e8a101597a6d7a7b659bc57b20799946",
+   "retrieved": "2026-11-08"
+  },
+  "igs-log/aruc00arm_20260317.log": {
+   "url": "https://files.igs.org/pub/station/log/aruc00arm_20260317.log",
+   "version": "site log aruc00arm dated 20260317",
+   "bytes": 17177,
+   "sha256": "858aa54b36b43011f48f0329cce7a3f974dfbd5adb752e2fc02d6746a5f5ef25",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/ascg00shn_20250821.log": {
+   "url": "https://files.igs.org/pub/station/log/ascg00shn_20250821.log",
+   "version": "site log ascg00shn dated 20250821",
+   "bytes": 19787,
+   "sha256": "c03d5c851d869d29e02998ffd3ad9a1644bd138935abed4703629422d8dbcad1",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/auck00nzl_20261027.log": {
+   "url": "https://files.igs.org/pub/station/log/auck00nzl_20261027.log",
+   "version": "site log auck00nzl dated 20261027",
+   "bytes": 31983,
+   "sha256": "1db784bef02a6e9354851ac0830b7282d36b3241cceb89a4e899c5fad0d0f443",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/badg00rus_20201117.log": {
+   "url": "https://files.igs.org/pub/station/log/badg00rus_20201117.log",
+   "version": "site log badg00rus dated 20201117",
+   "bytes": 18990,
+   "sha256": "2703032fb8b0cfab0e362c047cb8eee89b4654849ba2e5bbf8abc8593b71dc3b",
+   "retrieved": "2026-11-08"
+  },
+  "igs-log/baie00can_20220114.log": {
+   "url": "https://files.igs.org/pub/station/log/baie00can_20220114.log",
+   "version": "site log baie00can dated 20220114",
+   "bytes": 15196,
+   "sha256": "0aef29520e4615dbf4158fe4a6e650a3539eb602d8e1a087b43cecdda1e848e0",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/bake00can_20230726.log": {
+   "url": "https://files.igs.org/pub/station/log/bake00can_20230726.log",
+   "version": "site log bake00can dated 20230726",
+   "bytes": 16155,
+   "sha256": "c1054a8d440ad4f279f23a73267f3f3b9a88978e49cd01d6ada089fae92c8112",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/bako00idn_20260105.log": {
+   "url": "https://files.igs.org/pub/station/log/bako00idn_20260105.log",
+   "version": "site log bako00idn dated 20260105",
+   "bytes": 38408,
+   "sha256": "9a7974081bb52d273fba3e65e64305db0ad4f28dce443232375583b0e35cf9a9",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/baut00deu_20261022.log": {
+   "url": "https://files.igs.org/pub/station/log/baut00deu_20261022.log",
+   "version": "site log baut00deu dated 20261022",
+   "bytes": 37758,
+   "sha256": "4346d0fd1879fc093f6f4e475032a3333ede53b383260920304c2035171f175a",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/bhpl00ind_20251117.log": {
+   "url": "https://files.igs.org/pub/station/log/bhpl00ind_20251117.log",
+   "version": "site log bhpl00ind dated 20251117",
+   "bytes": 10883,
+   "sha256": "d7b1e115d7d2b4e08aeed2fda7a4dffe0d5a1b2479d4f60fea7f3ef2090d0bc3",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/bhr300bhr_20260130.log": {
+   "url": "https://files.igs.org/pub/station/log/bhr300bhr_20260130.log",
+   "version": "site log bhr300bhr dated 20260130",
+   "bytes": 10860,
+   "sha256": "e543647b13372a1ab1e9124f360540b20917cfbfaba4f8f633435ba52c281598",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/bhr400bhr_20260130.log": {
+   "url": "https://files.igs.org/pub/station/log/bhr400bhr_20260130.log",
+   "version": "site log bhr400bhr dated 20260130",
+   "bytes": 10860,
+   "sha256": "3ca7f2b0602aa5519f56faa1c681d4e41a30fd599c63c5751e6a77f9dbdfa51d",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/bik000kgz_20260416.log": {
+   "url": "https://files.igs.org/pub/station/log/bik000kgz_20260416.log",
+   "version": "site log bik000kgz dated 20260416",
+   "bytes": 16927,
+   "sha256": "88bc700f465da86d454b80804f25ee3d4278cc0f833c7eec76633a215e410f3e",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/bill00usa_20260624.log": {
+   "url": "https://files.igs.org/pub/station/log/bill00usa_20260624.log",
+   "version": "site log bill00usa dated 20260624",
+   "bytes": 20071,
+   "sha256": "3f60a0aa9ceb1cb506c939401da4250ddeca56de979561ae7de4381f2ba0d26a",
+   "retrieved": "2026-11-08"
+  },
+  "igs-log/bjnm00chn_20251117.log": {
+   "url": "https://files.igs.org/pub/station/log/bjnm00chn_20251117.log",
+   "version": "site log bjnm00chn dated 20251117",
+   "bytes": 12164,
+   "sha256": "60d8042c5cbe5148d256504979b17a52bb9fcb1010ef2300990346f0548bcfce",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/blyt00usa_20250728.log": {
+   "url": "https://files.igs.org/pub/station/log/blyt00usa_20250728.log",
+   "version": "site log blyt00usa dated 20250728",
+   "bytes": 18655,
+   "sha256": "56b5a07633a13608d67dc9c5c4d2f9d7453720e6c43497305c55c58068d8a5e4",
+   "retrieved": "2026-11-08"
+  },
+  "igs-log/bneu00lao_20240709.log": {
+   "url": "https://files.igs.org/pub/station/log/bneu00lao_20240709.log",
+   "version": "site log bneu00lao dated 20240709",
+   "bytes": 10159,
+   "sha256": "ccd322b382027e3d0aea9edae66bcb57a68a3b47ac94f58f7de69f906077956f",
+   "retrieved": "2026-11-08"
+  },
+  "igs-log/bogi00pol_20250321.log": {
+   "url": "https://files.igs.org/pub/station/log/bogi00pol_20250321.log",
+   "version": "site log bogi00pol dated 20250321",
+   "bytes": 27188,
+   "sha256": "8f60d35ef741b6aa9bc9cd7b9fa00391676e5fc2c806a552d7aa3d154e303e19",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/bogt00col_20250811.log": {
+   "url": "https://files.igs.org/pub/station/log/bogt00col_20250811.log",
+   "version": "site log bogt00col dated 20250811",
+   "bytes": 27321,
+   "sha256": "472a507dda8c1fb73eb0188c93d200019096b27f3dc6e604983e5d9948776c79",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/bor100pol_20250403.log": {
+   "url": "https://files.igs.org/pub/station/log/bor100pol_20250403.log",
+   "version": "site log bor100pol dated 20250403",
+   "bytes": 20625,
+   "sha256": "322e6f2f7797cf4c0cdbbbd7154301d16ca15e64d71889f89a780a6b62995b1b",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/braz00bra_20260115.log": {
+   "url": "https://files.igs.org/pub/station/log/braz00bra_20260115.log",
+   "version": "site log braz00bra dated 20260115",
+   "bytes": 32968,
+   "sha256": "cb3d31431b9a6667ced954ab47e7d7592b8346e9fb10327f90762fb8615a4a81",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/brew00usa_20260909.log": {
+   "url": "https://files.igs.org/pub/station/log/brew00usa_20260909.log",
+   "version": "site log brew00usa dated 20260909",
+   "bytes": 23220,
+   "sha256": "164b3f0104ec2c779236a86a5742d1afdd51333dcdb2ded18f0e479091b8c37a",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/brmg00deu_20261022.log": {
+   "url": "https://files.igs.org/pub/station/log/brmg00deu_20261022.log",
+   "version": "site log brmg00deu dated 20261022",
+   "bytes": 25891,
+   "sha256": "ec5135fe7541f7eebd320ce6d04c8ff7798a91404092e4156c991e157ecfa476",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/brux00bel_20260623.log": {
+   "url": "https://files.igs.org/pub/station/log/brux00bel_20260623.log",
+   "version": "site log brux00bel dated 20260623",
+   "bytes": 34725,
+   "sha256": "7b9a1d6299add60fb30ad046c5a1533e35a39fded8d7f0ad4caa22b3e99835bd",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/bshm00isr_20260422.log": {
+   "url": "https://files.igs.org/pub/station/log/bshm00isr_20260422.log",
+   "version": "site log bshm00isr dated 20260422",
+   "bytes": 18442,
+   "sha256": "d0dae80429fac5cc065b6bfdec87d2f948754d3d243b9e8dfb74c1005d37770f",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/bucu00rou_20261021.log": {
+   "url": "https://files.igs.org/pub/station/log/bucu00rou_20261021.log",
+   "version": "site log bucu00rou dated 20261021",
+   "bytes": 22613,
+   "sha256": "7619445761a4ba314a3277ef1c403c2fc3e476bd36a4931af3b0ea5ebafbefc5",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/bzr200ita_20260901.log": {
+   "url": "https://files.igs.org/pub/station/log/bzr200ita_20260901.log",
+   "version": "site log bzr200ita dated 20260901",
+   "bytes": 13462,
+   "sha256": "eaaa202280b61bd49f9499dde1a434d2e1a3eb8bf7c255da3c63bcccf774470f",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/cace00esp_20250512.log": {
+   "url": "https://files.igs.org/pub/station/log/cace00esp_20250512.log",
+   "version": "site log cace00esp dated 20250512",
+   "bytes": 16699,
+   "sha256": "89a40342b39e5db878d6060f468c6a3d62204edfb50c15176abcdc97820d8237",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/cant00esp_20250624.log": {
+   "url": "https://files.igs.org/pub/station/log/cant00esp_20250624.log",
+   "version": "site log cant00esp dated 20250624",
+   "bytes": 19538,
+   "sha256": "84c03d7a582cae95667f96a6abfe75c7f96d8e64e5fafb826e93b9fa08d09df2",
+   "retrieved": "2026-11-08"
+  },
+  "igs-log/cebr00esp_20251107.log": {
+   "url": "https://files.igs.org/pub/station/log/cebr00esp_20251107.log",
+   "version": "site log cebr00esp dated 20251107",
+   "bytes": 17155,
+   "sha256": "3ea7947c509e818563fcb79d72bcd217d5f50c7fad1ea3c613673ba58ed0c3ac",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/chan00chn_20251022.log": {
+   "url": "https://files.igs.org/pub/station/log/chan00chn_20251022.log",
+   "version": "site log chan00chn dated 20251022",
+   "bytes": 14312,
+   "sha256": "03415d75a5013edda1cbfee191356a5804f99d149e26ed06a7c611fe980aec26",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/chum00kaz_20210505.log": {
+   "url": "https://files.igs.org/pub/station/log/chum00kaz_20210505.log",
+   "version": "site log chum00kaz dated 20210505",
+   "bytes": 14988,
+   "sha256": "77bd4412bac9d868ece78ad493da462970325b0887305e86019d7b13aede4362",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/chur00can_20261102.log": {
+   "url": "https://files.igs.org/pub/station/log/chur00can_20261102.log",
+   "version": "site log chur00can dated 20261102",
+   "bytes": 28002,
+   "sha256": "45bf9f7851e56bc9571ad67bbf55e4439754f5bae823ca3ec5dd8aabfbaf34cf",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/chwk00can_20210420.log": {
+   "url": "https://files.igs.org/pub/station/log/chwk00can_20210420.log",
+   "version": "site log chwk00can dated 20210420",
+   "bytes": 30028,
+   "sha256": "f80c9315eb603c06ba1a37759ede6199815fec3d62ee5154d0077ce032501b0d",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/cibg00idn_20250812.log": {
+   "url": "https://files.igs.org/pub/station/log/cibg00idn_20250812.log",
+   "version": "site log cibg00idn dated 20250812",
+   "bytes": 19929,
+   "sha256": "999724fd95e846b4f6db98ac2082a62c91b7765d96f524f560d4f4048a2bb9b6",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/ckis00cok_20260803.log": {
+   "url": "https://files.igs.org/pub/station/log/ckis00cok_20260803.log",
+   "version": "site log ckis00cok dated 20260803",
+   "bytes": 20867,
+   "sha256": "7f0fc4f6a67afde4b7eb5e5fc8b64ddbae947fc3d6f7ea4b683376dc31bf6383",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/cmp900usa_20250728.log": {
+   "url": "https://files.igs.org/pub/station/log/cmp900usa_20250728.log",
+   "version": "site log cmp900usa dated 20250728",
+   "bytes": 19688,
+   "sha256": "37ee61654f8ba9048584012fac8daced31731e17fc90f59223a7f65ab88f4bcb",
+   "retrieved": "2026-11-08"
+  },
+  "igs-log/cmum00tha_20241001.log": {
+   "url": "https://files.igs.org/pub/station/log/cmum00tha_20241001.log",
+   "version": "site log cmum00tha dated 20241001",
+   "bytes": 12197,
+   "sha256": "9f6cf099660d94e206265b89e5a352154be28e3d9313e1291c6df358ec489b01",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/coyq00chl_20260105.log": {
+   "url": "https://files.igs.org/pub/station/log/coyq00chl_20260105.log",
+   "version": "site log coyq00chl dated 20260105",
+   "bytes": 14747,
+   "sha256": "3beed8309ed92ba43e345d2b16ec5e4aa6b9029719552369b13d5986613f33a5",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/cro100vir_20260317.log": {
+   "url": "https://files.igs.org/pub/station/log/cro100vir_20260317.log",
+   "version": "site log cro100vir dated 20260317",
+   "bytes": 25636,
+   "sha256": "ea2174ae063fc2a760021b17b3b8acd57bdd3d545fba96b8611c948a5da29106",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/cuib00bra_20231106.log": {
+   "url": "https://files.igs.org/pub/station/log/cuib00bra_20231106.log",
+   "version": "site log cuib00bra dated 20231106",
+   "bytes": 18774,
+   "sha256": "00e566066ab902ea576bbb2e2b8f7ce8c800b5c4395d31ec70dbdfcbada6f3ae",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/cusv00tha_20250811.log": {
+   "url": "https://files.igs.org/pub/station/log/cusv00tha_20250811.log",
+   "version": "site log cusv00tha dated 20250811",
+   "bytes": 17460,
+   "sha256": "7d0e8b396c349fadaca0be7c7fa59d17577ff8f1b3d8c6faeeb8288d8f18b99e",
+   "retrieved": "2026-11-08"
+  },
+  "igs-log/dae200kor_20251020.log": {
+   "url": "https://files.igs.org/pub/station/log/dae200kor_20251020.log",
+   "version": "site log dae200kor dated 20251020",
+   "bytes": 15369,
+   "sha256": "eabcc2fa8d3ffebd4e510745feef294dca2b7fe40756bdbf3a248e5494d46ccd",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/daej00kor_20260312.log": {
+   "url": "https://files.igs.org/pub/station/log/daej00kor_20260312.log",
+   "version": "site log daej00kor dated 20260312",
+   "bytes": 21513,
+   "sha256": "3bd4f5146d2d40bec7a5703880636ab0bab16899b4ea2bd0ef3cf6155ecf60dc",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/dlf100nld_20260827.log": {
+   "url": "https://files.igs.org/pub/station/log/dlf100nld_20260827.log",
+   "version": "site log dlf100nld dated 20260827",
+   "bytes": 24243,
+   "sha256": "79547f379e3a3ea3e1915d149967b5dd3be4a4633a7ba83038c6240bca2ec4c4",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/drag00isr_20250620.log": {
+   "url": "https://files.igs.org/pub/station/log/drag00isr_20250620.log",
+   "version": "site log drag00isr dated 20250620",
+   "bytes": 15275,
+   "sha256": "41355b18e720c843e7eb1f30137ae2a07027712f4307358dba42b3b62fead30d",
+   "retrieved": "2026-11-08"
+  },
+  "igs-log/drao00can_20210910.log": {
+   "url": "https://files.igs.org/pub/station/log/drao00can_20210910.log",
+   "version": "site log drao00can dated 20210910",
+   "bytes": 49365,
+   "sha256": "2d738f85955f5896c999ed5c1cd42c034b825ccce1e153becc24210a015f9d3d",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/drdn00ind_20251024.log": {
+   "url": "https://files.igs.org/pub/station/log/drdn00ind_20251024.log",
+   "version": "site log drdn00ind dated 20251024",
+   "bytes": 11864,
+   "sha256": "6fa67d965991bda345db083e794c8b9344b3de4c118e0cb119afc9bdbdec64cf",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/dubo00can_20251117.log": {
+   "url": "https://files.igs.org/pub/station/log/dubo00can_20251117.log",
+   "version": "site log dubo00can dated 20251117",
+   "bytes": 28365,
+   "sha256": "a780543d4c87904b488a193ad8121d7c237ecfa0a69ff7ca850bdec6bface753",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/dumg00ata_20240130.log": {
+   "url": "https://files.igs.org/pub/station/log/dumg00ata_20240130.log",
+   "version": "site log dumg00ata dated 20240130",
+   "bytes": 14347,
+   "sha256": "b6f34833b3421340c93d8cea016dd65f02a13da6b719fa292fc5268447a605fc",
+   "retrieved": "2026-11-08"
+  },
+  "igs-log/ebre00esp_20240718.log": {
+   "url": "https://files.igs.org/pub/station/log/ebre00esp_20240718.log",
+   "version": "site log ebre00esp dated 20240718",
+   "bytes": 30364,
+   "sha256": "92fc02323306c62098458c0a2a90c64927f6bed0f93a775bc7e08b64b381238b",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/eil300usa_20260130.log": {
+   "url": "https://files.igs.org/pub/station/log/eil300usa_20260130.log",
+   "version": "site log eil300usa dated 20260130",
+   "bytes": 11117,
+   "sha256": "e145f0c8bb5248dfa745d9ec890494fce4da29d3c3c4f13249eb877a7de2c7d4",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/eil400usa_20260130.log": {
+   "url": "https://files.igs.org/pub/station/log/eil400usa_20260130.log",
+   "version": "site log eil400usa dated 20260130",
+   "bytes": 11115,
+   "sha256": "2b171886a6b2dbd5114c60a6c069e89bdb6fce5628b300acac3b995c134aad37",
+   "retrieved": "2026-11-08"
+  },
+  "igs-log/eur200can_20260123.log": {
+   "url": "https://files.igs.org/pub/station/log/eur200can_20260123.log",
+   "version": "site log eur200can dated 20260123",
+   "bytes": 14984,
+   "sha256": "2f901c0f4a3d7dccf4d2fc544293cfebdebcc69f9adf98d23fb37713cf361a5f",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/frdn00can_20251121.log": {
+   "url": "https://files.igs.org/pub/station/log/frdn00can_20251121.log",
+   "version": "site log frdn00can dated 20251121",
+   "bytes": 21259,
+   "sha256": "93ca231a43332ada52b457520aad13c524b0e372ff9b2fc79b9c9e84eab34b96",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/ftna00wlf_20250820.log": {
+   "url": "https://files.igs.org/pub/station/log/ftna00wlf_20250820.log",
+   "version": "site log ftna00wlf dated 20250820",
+   "bytes": 19178,
+   "sha256": "a15c58985204ebebee657c8e7917b59efb657741629df0a9db4795f91687eff2",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/gamb00pyf_20231211.log": {
+   "url": "https://files.igs.org/pub/station/log/gamb00pyf_20231211.log",
+   "version": "site log gamb00pyf dated 20231211",
+   "bytes": 18843,
+   "sha256": "6bfb46957f5652f8162a3e636147862a54037023de8062ae106ce280d5325081",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/ganp00svk_20260820.log": {
+   "url": "https://files.igs.org/pub/station/log/ganp00svk_20260820.log",
+   "version": "site log ganp00svk dated 20260820",
+   "bytes": 35399,
+   "sha256": "fc669b4aa6981bb9a871ccc9e0302951cec3fe9a6f65cecdb5a568f13bbfaa36",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/glsv00ukr_20200508.log": {
+   "url": "https://files.igs.org/pub/station/log/glsv00ukr_20200508.log",
+   "version": "site log glsv00ukr dated 20200508",
+   "bytes": 19802,
+   "sha256": "50762449ba33f53d6b512ad3ba399cc86608be51a94f19bf2679145b2478a509",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/godn00usa_20260820.log": {
+   "url": "https://files.igs.org/pub/station/log/godn00usa_20260820.log",
+   "version": "site log godn00usa dated 20260820",
+   "bytes": 18834,
+   "sha256": "fa9e66a1d5e159ae95d57b7c79270bf761f134e687bce435c88217682b3349ea",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/gol200usa_20250108.log": {
+   "url": "https://files.igs.org/pub/station/log/gol200usa_20250108.log",
+   "version": "site log gol200usa dated 20250108",
+   "bytes": 13962,
+   "sha256": "102927b673f608f0a4c2d835e3ba9a6970142c2ad6c966a8f05e364dd642ddc7",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/gold00usa_20250130.log": {
+   "url": "https://files.igs.org/pub/station/log/gold00usa_20250130.log",
+   "version": "site log gold00usa dated 20250130",
+   "bytes": 17734,
+   "sha256": "8e019f3626f47f344759ec426a087315f1bc23b08e44a98dff220c8c39ea7c77",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/gop600cze_20260827.log": {
+   "url": "https://files.igs.org/pub/station/log/gop600cze_20260827.log",
+   "version": "site log gop600cze dated 20260827",
+   "bytes": 33859,
+   "sha256": "fd1e872ac2b5a6c2ea413f2e57e30133d18a899f1afee76548c1ce22dfbd958b",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/grac00fra_20251208.log": {
+   "url": "https://files.igs.org/pub/station/log/grac00fra_20251208.log",
+   "version": "site log grac00fra dated 20251208",
+   "bytes": 28235,
+   "sha256": "5f52ebf3632bf3d6d4753fbc54de265a954119b8928d2864b876c273b2f6aaec",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/hers00gbr_20260604.log": {
+   "url": "https://files.igs.org/pub/station/log/hers00gbr_20260604.log",
+   "version": "site log hers00gbr dated 20260604",
+   "bytes": 25063,
+   "sha256": "3cc3ff20069dead62858b9448d03974870d8fd382066875a4da407e4010b30d6",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/hert00gbr_20250108.log": {
+   "url": "https://files.igs.org/pub/station/log/hert00gbr_20250108.log",
+   "version": "site log hert00gbr dated 20250108",
+   "bytes": 17678,
+   "sha256": "02a18665c0e1a04c4884b9d648536fe3c4a1687b490a8585c8b14340744b9957",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/hksl00hkg_20260915.log": {
+   "url": "https://files.igs.org/pub/station/log/hksl00hkg_20260915.log",
+   "version": "site log hksl00hkg dated 20260915",
+   "bytes": 33141,
+   "sha256": "e58e063bed0cc317ea6b8388d9fb523a8148594536e437968c0e140f4fcae98a",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/hkws00hkg_20260818.log": {
+   "url": "https://files.igs.org/pub/station/log/hkws00hkg_20260818.log",
+   "version": "site log hkws00hkg dated 20260818",
+   "bytes": 29567,
+   "sha256": "71085891341242897c41aedeb97ae91c39e7886f8bad890a6dafc257bc44161b",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/hofn00isl_20250224.log": {
+   "url": "https://files.igs.org/pub/station/log/hofn00isl_20250224.log",
+   "version": "site log hofn00isl dated 20250224",
+   "bytes": 31561,
+   "sha256": "fbf43565617e9c8e0c70c732f96365a4f5ebd906e545b6baa71fe2d64ae796e1",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/holb00can_20250804.log": {
+   "url": "https://files.igs.org/pub/station/log/holb00can_20250804.log",
+   "version": "site log holb00can dated 20250804",
+   "bytes": 47303,
+   "sha256": "f002ca873f2096c51e9c09af7a987fd24ce3a12d31274ab8a514fd43edfdf183",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/holp00usa_20250807.log": {
+   "url": "https://files.igs.org/pub/station/log/holp00usa_20250807.log",
+   "version": "site log holp00usa dated 20250807",
+   "bytes": 19732,
+   "sha256": "3c9defe1a0421e21a6111b04082cf3049ba1c96202e28681907d257369c9cac7",
+   "retrieved": "2026-11-08"
+  },
+  "igs-log/hrag00zaf_20211227.log": {
+   "url": "https://files.igs.org/pub/station/log/hrag00zaf_20211227.log",
+   "version": "site log hrag00zaf dated 20211227",
+   "bytes": 20758,
+   "sha256": "076b31cac74055b1d4f2c32f4eda7e5f206e2d5a2b532da506bab54cfa42b1a7",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/hyde00ind_20200319.log": {
+   "url": "https://files.igs.org/pub/station/log/hyde00ind_20200319.log",
+   "version": "site log hyde00ind dated 20200319",
+   "bytes": 18186,
+   "sha256": "46205de5e3e57aa6c7a41bbc35d2daa4afc883201a3b01dbec574161877159d3",
+   "retrieved": "2026-11-08"
+  },
+  "igs-log/impz00bra_20240725.log": {
+   "url": "https://files.igs.org/pub/station/log/impz00bra_20240725.log",
+   "version": "site log impz00bra dated 20240725",
+   "bytes": 15474,
+   "sha256": "ac9c5d69a1c70b9c65d391643b8a956e8cdf25ded708063fa853f5ce6df51ba6",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/ineg00mex_20260820.log": {
+   "url": "https://files.igs.org/pub/station/log/ineg00mex_20260820.log",
+   "version": "site log ineg00mex dated 20260820",
+   "bytes": 18150,
+   "sha256": "aabee0b787f7cf3cf32851aaafb6a0a84d86f776990142ee07ea3458d5c52235",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/invk00can_20260722.log": {
+   "url": "https://files.igs.org/pub/station/log/invk00can_20260722.log",
+   "version": "site log invk00can dated 20260722",
+   "bytes": 15255,
+   "sha256": "e292062246fba1be19edffde924a79ae441de01b02a8ec237f1f3072b83c57ea",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/irkj00rus_20250124.log": {
+   "url": "https://files.igs.org/pub/station/log/irkj00rus_20250124.log",
+   "version": "site log irkj00rus dated 20250124",
+   "bytes": 23041,
+   "sha256": "cb1a818ef0f8db51727542e6275b1d4f943cb3a5f1f0c1934481bf7f5800d928",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/ishi00jpn_20220914.log": {
+   "url": "https://files.igs.org/pub/station/log/ishi00jpn_20220914.log",
+   "version": "site log ishi00jpn dated 20220914",
+   "bytes": 15813,
+   "sha256": "46e09b9bb755aa183d6305ab3522797b73d407c6133c503c04df249c1cad7879",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/ista00tur_20250117.log": {
+   "url": "https://files.igs.org/pub/station/log/ista00tur_20250117.log",
+   "version": "site log ista00tur dated 20250117",
+   "bytes": 20510,
+   "sha256": "b330cbcca2cf1e4a99d9b46fb7d6ee9f16eeffd7f06f3c4255b791037dd17f49",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/joze00pol_20240730.log": {
+   "url": "https://files.igs.org/pub/station/log/joze00pol_20240730.log",
+   "version": "site log joze00pol dated 20240730",
+   "bytes": 20572,
+   "sha256": "3fb128e09eb57d0e7aca528d9f5de49567985d1b9fe31ac12b82d1dc7e7d3914",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/kat100aus_20260731.log": {
+   "url": "https://files.igs.org/pub/station/log/kat100aus_20260731.log",
+   "version": "site log kat100aus dated 20260731",
+   "bytes": 19672,
+   "sha256": "f60f7e2ed4fce44908bee84c4ca4521c6992501be607338c274b8409d8aaf027",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/kely00grl_20260820.log": {
+   "url": "https://files.igs.org/pub/station/log/kely00grl_20260820.log",
+   "version": "site log kely00grl dated 20260820",
+   "bytes": 21003,
+   "sha256": "b8e8bea820405067d7dc7d05fc6fd0455dd959b176141a2b331b38b9efa194d7",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/kerg00atf_20250911.log": {
+   "url": "https://files.igs.org/pub/station/log/kerg00atf_20250911.log",
+   "version": "site log kerg00atf dated 20250911",
+   "bytes": 25220,
+   "sha256": "d77ad41306b36c9ebb0029fcddbcc5cce9cdaee8e37fd41002643803f85e2fc0",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/khar00ukr_20171011.log": {
+   "url": "https://files.igs.org/pub/station/log/khar00ukr_20171011.log",
+   "version": "site log khar00ukr dated 20171011",
+   "bytes": 19166,
+   "sha256": "53108470f7dd012b7ffb5a3de2df8e13b2b53d70d7c08eb87183d892c39440e6",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/kir800swe_20250708.log": {
+   "url": "https://files.igs.org/pub/station/log/kir800swe_20250708.log",
+   "version": "site log kir800swe dated 20250708",
+   "bytes": 21468,
+   "sha256": "3ba725b66efb8d364c6046dd5b50aedc8b9107d1b340b4aa9cd1485bd501912e",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/kiru00swe_20251107.log": {
+   "url": "https://files.igs.org/pub/station/log/kiru00swe_20251107.log",
+   "version": "site log kiru00swe dated 20251107",
+   "bytes": 21615,
+   "sha256": "9d2cecbe6fed3632aa1567dd4a0c9eab260f1d3c6bce00706b17414c8cd9d5a0",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/kit300uzb_20230510.log": {
+   "url": "https://files.igs.org/pub/station/log/kit300uzb_20230510.log",
+   "version": "site log kit300uzb dated 20230510",
+   "bytes": 27729,
+   "sha256": "24413c2cb42f385ea5263fa27284f79616f7803a99350120745cc0e842f86ea9",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/klsq00grl_20260327.log": {
+   "url": "https://files.igs.org/pub/station/log/klsq00grl_20260327.log",
+   "version": "site log klsq00grl dated 20260327",
+   "bytes": 19329,
+   "sha256": "bc5abb58c2427f33364469c4debeb7e7322a3880b66aab49ed0accfae3c3ab88",
+   "retrieved": "2026-11-08"
+  },
+  "igs-log/kmnm00twn_20240122.log": {
+   "url": "https://files.igs.org/pub/station/log/kmnm00twn_20240122.log",
+   "version": "site log kmnm00twn dated 20240122",
+   "bytes": 15907,
+   "sha256": "e2b9debc92c1f5618b7ef5efbb718e1fd067de32bbbe0c6fb362a738c2409446",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/kokv00usa_20250218.log": {
+   "url": "https://files.igs.org/pub/station/log/kokv00usa_20250218.log",
+   "version": "site log kokv00usa dated 20250218",
+   "bytes": 20076,
+   "sha256": "eb9f4a23966c013a1b2a6fb581e809431a4e64389382d6c600557e5147f6f8e9",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/kos100nld_20260219.log": {
+   "url": "https://files.igs.org/pub/station/log/kos100nld_20260219.log",
+   "version": "site log kos100nld dated 20260219",
+   "bytes": 17968,
+   "sha256": "64a32abdfa72a1550450677a7298afb471a66c2a3a5eec6c4a73e50486a1aeba",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/kour00guf_20251112.log": {
+   "url": "https://files.igs.org/pub/station/log/kour00guf_20251112.log",
+   "version": "site log kour00guf dated 20251112",
+   "bytes": 29863,
+   "sha256": "f928921f0a1fc77ca9708938939b222a287650852723ccd737c2b709fc2793f1",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/ksu100usa_20261021.log": {
+   "url": "https://files.igs.org/pub/station/log/ksu100usa_20261021.log",
+   "version": "site log ksu100usa dated 20261021",
+   "bytes": 14397,
+   "sha256": "6a6b815cb2f693e015d41e3c2c27d87e429b76dc33bc9b7fb98e3765b86e3a0a",
+   "retrieved": "2026-11-08"
+  },
+  "igs-log/kzn200rus_20230502.log": {
+   "url": "https://files.igs.org/pub/station/log/kzn200rus_20230502.log",
+   "version": "site log kzn200rus dated 20230502",
+   "bytes": 23053,
+   "sha256": "78c3b6a27595c5738373bc0b100d631fdd468c2328ed319fed89308c206893ba",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/lama00pol_20250108.log": {
+   "url": "https://files.igs.org/pub/station/log/lama00pol_20250108.log",
+   "version": "site log lama00pol dated 20250108",
+   "bytes": 26613,
+   "sha256": "f1e380d69faaab3270b52a9127a2d6972004da03cb3cbb365702f943fa85b837",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/lhaz00chn_20251117.log": {
+   "url": "https://files.igs.org/pub/station/log/lhaz00chn_20251117.log",
+   "version": "site log lhaz00chn dated 20251117",
+   "bytes": 30982,
+   "sha256": "05f15ac87844b5b2b4c28d8919986acab33eb51c9dc32e14df2c359ba24fc610",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/licc00gbr_20250811.log": {
+   "url": "https://files.igs.org/pub/station/log/licc00gbr_20250811.log",
+   "version": "site log licc00gbr dated 20250811",
+   "bytes": 9673,
+   "sha256": "a28aecdfe745d29522961f643919e732b3ce4a4d72a3654ceef13e864e2fc7ff",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/lpgs00arg_20250321.log": {
+   "url": "https://files.igs.org/pub/station/log/lpgs00arg_20250321.log",
+   "version": "site log lpgs00arg dated 20250321",
+   "bytes": 31410,
+   "sha256": "89d5d90c93d61fa80006a4d4a2b315ea8edb077934ea5ef394115504b9f9b8dc",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/mag000rus_20250108.log": {
+   "url": "https://files.igs.org/pub/station/log/mag000rus_20250108.log",
+   "version": "site log mag000rus dated 20250108",
+   "bytes": 16260,
+   "sha256": "55fd9b784ec157847a15c5bc4ec2f98501cfbd274178bfed13dacb1c6f8d7c0b",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/maju00mhl_20260730.log": {
+   "url": "https://files.igs.org/pub/station/log/maju00mhl_20260730.log",
+   "version": "site log maju00mhl dated 20260730",
+   "bytes": 21031,
+   "sha256": "85ebb3314d6adcedde45ef42a0068e58bc4749e03b0be2bcda725277d5d0ad14",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/mal200ken_20251112.log": {
+   "url": "https://files.igs.org/pub/station/log/mal200ken_20251112.log",
+   "version": "site log mal200ken dated 20251112",
+   "bytes": 15185,
+   "sha256": "14ff6046a7a689f4052808f70dcf126d2a55d61ae34bcd2e95f487a34864c5c4",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/mana00nic_20250409.log": {
+   "url": "https://files.igs.org/pub/station/log/mana00nic_20250409.log",
+   "version": "site log mana00nic dated 20250409",
+   "bytes": 15693,
+   "sha256": "8705c2c3f57eddbccc834c1a4582e22db90088950ee23d5d6ca817aad629db7f",
+   "retrieved": "2026-11-08"
+  },
+  "igs-log/mar600swe_20260715.log": {
+   "url": "https://files.igs.org/pub/station/log/mar600swe_20260715.log",
+   "version": "site log mar600swe dated 20260715",
+   "bytes": 35722,
+   "sha256": "6acb9935ffdb9e9cede9dea992a61fe4d4e0401c639319fffab479d16a79549f",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/mas100esp_20251107.log": {
+   "url": "https://files.igs.org/pub/station/log/mas100esp_20251107.log",
+   "version": "site log mas100esp dated 20251107",
+   "bytes": 20219,
+   "sha256": "8ae0e7add9a5231d205d3748c890a61da1c44c0d2b8109f1aebf37ca8129f4cf",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/mdvj00rus_20250728.log": {
+   "url": "https://files.igs.org/pub/station/log/mdvj00rus_20250728.log",
+   "version": "site log mdvj00rus dated 20250728",
+   "bytes": 13623,
+   "sha256": "f5a11e39939c7bf68049402392ba60f000b818c9a34dfb7c30828e2812cd35d9",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/meli00esp_20240319.log": {
+   "url": "https://files.igs.org/pub/station/log/meli00esp_20240319.log",
+   "version": "site log meli00esp dated 20240319",
+   "bytes": 15750,
+   "sha256": "c3560e04698e5e14cfe85ec894d8f69763d79f03fbd5d5c22804664e55921c6e",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/met300fin_20260526.log": {
+   "url": "https://files.igs.org/pub/station/log/met300fin_20260526.log",
+   "version": "site log met300fin dated 20260526",
+   "bytes": 19313,
+   "sha256": "cd359da561db14d0d9a49721a6516f16673e009fa9199e10f1ca17bb113df864",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/mgue00arg_20261021.log": {
+   "url": "https://files.igs.org/pub/station/log/mgue00arg_20261021.log",
+   "version": "site log mgue00arg dated 20261021",
+   "bytes": 14851,
+   "sha256": "4d626dc6ae8a7a23b017ff35ab4e7fa6da896e349ff60885dab94aa1748e2bfe",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/mizu00jpn_20260630.log": {
+   "url": "https://files.igs.org/pub/station/log/mizu00jpn_20260630.log",
+   "version": "site log mizu00jpn dated 20260630",
+   "bytes": 34947,
+   "sha256": "3103984ed3d463637ae1cf9bb9cb49f6c5b9e0d17a9c452fd261bc93f6f25861",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/mobs00aus_20260730.log": {
+   "url": "https://files.igs.org/pub/station/log/mobs00aus_20260730.log",
+   "version": "site log mobs00aus dated 20260730",
+   "bytes": 20654,
+   "sha256": "b7adec4ae905deb5cd36936a1684dddf5130cd9aa861bb67cfa8ad7bf41cf800",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/mqzg00nzl_20261027.log": {
+   "url": "https://files.igs.org/pub/station/log/mqzg00nzl_20261027.log",
+   "version": "site log mqzg00nzl dated 20261027",
+   "bytes": 27989,
+   "sha256": "567e370646152918debf69210a562f1316a321c0c988c91322d51fb3d3cdd235",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/mtka00jpn_20170630.log": {
+   "url": "https://files.igs.org/pub/station/log/mtka00jpn_20170630.log",
+   "version": "site log mtka00jpn dated 20170630",
+   "bytes": 11798,
+   "sha256": "c99ca235e497320f682abb8ed61eae382305e7731882aa4350e720c3efe81f31",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/mtv100ury_20260130.log": {
+   "url": "https://files.igs.org/pub/station/log/mtv100ury_20260130.log",
+   "version": "site log mtv100ury dated 20260130",
+   "bytes": 10643,
+   "sha256": "46f268c9b22697ed076ad798d1e70afa6f33365793a6f7459bd095c0ce0bfe17",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/nain00can_20240723.log": {
+   "url": "https://files.igs.org/pub/station/log/nain00can_20240723.log",
+   "version": "site log nain00can dated 20240723",
+   "bytes": 14446,
+   "sha256": "ffbc394b0501ba25a1614a52d0df99de2493aa4e3b1ea6f874dd34cf6ffdf035",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/ncku00twn_20260424.log": {
+   "url": "https://files.igs.org/pub/station/log/ncku00twn_20260424.log",
+   "version": "site log ncku00twn dated 20260424",
+   "bytes": 11819,
+   "sha256": "575e1c01b9b6df3f0a64d72e4df3896cd2e670995b3163a87842639eba2d7915",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/nico00cyp_20251027.log": {
+   "url": "https://files.igs.org/pub/station/log/nico00cyp_20251027.log",
+   "version": "site log nico00cyp dated 20251027",
+   "bytes": 28906,
+   "sha256": "2740b73a695c5a4a3faab3a989407893b4786735587c4c41ee036f9c2f3d719a",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/nist00usa_20260630.log": {
+   "url": "https://files.igs.org/pub/station/log/nist00usa_20260630.log",
+   "version": "site log nist00usa dated 20260630",
+   "bytes": 15492,
+   "sha256": "24d5d25a4fc63ba8755ed23045ebfbdac50d11e3836881a890097e8f893d414b",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/nkay00lao_20240709.log": {
+   "url": "https://files.igs.org/pub/station/log/nkay00lao_20240709.log",
+   "version": "site log nkay00lao dated 20240709",
+   "bytes": 10155,
+   "sha256": "fbc4b82a097f0eef361b90fa4a19195f2152e322b2b7d9c3d54f8e462110a1d4",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/nnor00aus_20251107.log": {
+   "url": "https://files.igs.org/pub/station/log/nnor00aus_20251107.log",
+   "version": "site log nnor00aus dated 20251107",
+   "bytes": 18812,
+   "sha256": "f9c412a5bc9dfb58b7c1eacda984fdf52dacdc3b7447c0c3f875510cec361194",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/novm00rus_20250108.log": {
+   "url": "https://files.igs.org/pub/station/log/novm00rus_20250108.log",
+   "version": "site log novm00rus dated 20250108",
+   "bytes": 11406,
+   "sha256": "2f97a1f4f9a6c6a842be92ac6c8aa23c7d544b7a96372869e4b909509f08bcb2",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/nrc100can_20251121.log": {
+   "url": "https://files.igs.org/pub/station/log/nrc100can_20251121.log",
+   "version": "site log nrc100can dated 20251121",
+   "bytes": 25299,
+   "sha256": "9d64b26d7c61a61c57b2e14927e762415266caf68d6a5420a4bcaf2214cc9787",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/nvsk00rus_20211122.log": {
+   "url": "https://files.igs.org/pub/station/log/nvsk00rus_20211122.log",
+   "version": "site log nvsk00rus dated 20211122",
+   "bytes": 16487,
+   "sha256": "098ea8d0c486c46baf2b5f92e65d271e4a752a47fc2fba395a6669937a71856e",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/nya200nor_20260630.log": {
+   "url": "https://files.igs.org/pub/station/log/nya200nor_20260630.log",
+   "version": "site log nya200nor dated 20260630",
+   "bytes": 27127,
+   "sha256": "578811dd00e6be6cf8ad0ccfbc6e9661044944822d66557d240e70e172a76678",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/ohi200ata_20260319.log": {
+   "url": "https://files.igs.org/pub/station/log/ohi200ata_20260319.log",
+   "version": "site log ohi200ata dated 20260319",
+   "bytes": 41666,
+   "sha256": "e22d32354aa71e6f0fb53f1462b3f03b62117ed3fcfce2b83f58d9dc3a3faafa",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/ohi300ata_20230608.log": {
+   "url": "https://files.igs.org/pub/station/log/ohi300ata_20230608.log",
+   "version": "site log ohi300ata dated 20230608",
+   "bytes": 48353,
+   "sha256": "8441470596db29b39f59805ea32b75c7f724a354bc88be9985656f6ee0c7a4a6",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/orid00mkd_20260820.log": {
+   "url": "https://files.igs.org/pub/station/log/orid00mkd_20260820.log",
+   "version": "site log orid00mkd dated 20260820",
+   "bytes": 28337,
+   "sha256": "e8691daba64149554bfcfdbb15b2693f59531d90e9ca1a426f441da3332a051c",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/osn400kor_20260130.log": {
+   "url": "https://files.igs.org/pub/station/log/osn400kor_20260130.log",
+   "version": "site log osn400kor dated 20260130",
+   "bytes": 11282,
+   "sha256": "93b9e0656c0703fd24c7073f9e4f9b34427139c6157569d3231099f12ab6ab71",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/ous200nzl_20260423.log": {
+   "url": "https://files.igs.org/pub/station/log/ous200nzl_20260423.log",
+   "version": "site log ous200nzl dated 20260423",
+   "bytes": 31363,
+   "sha256": "1578ccdfff5bfbb5157914651f3ee2718f4d68b334851c32f32137e5b04dd6c8",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/p04300usa_20260624.log": {
+   "url": "https://files.igs.org/pub/station/log/p04300usa_20260624.log",
+   "version": "site log p04300usa dated 20260624",
+   "bytes": 16438,
+   "sha256": "e75c9b28936773e2fc99475b2c93ec7e7d0d2e1eec2835b051f8544c2ec05c86",
+   "retrieved": "2026-11-08"
+  },
+  "igs-log/p05100usa_20260624.log": {
+   "url": "https://files.igs.org/pub/station/log/p05100usa_20260624.log",
+   "version": "site log p05100usa dated 20260624",
+   "bytes": 17793,
+   "sha256": "6a504ec984578e6b44f36d5d1dfa7320e5eebf7711f200af904cf031297cbec0",
+   "retrieved": "2026-11-08"
+  },
+  "igs-log/p05300usa_20260624.log": {
+   "url": "https://files.igs.org/pub/station/log/p05300usa_20260624.log",
+   "version": "site log p05300usa dated 20260624",
+   "bytes": 14652,
+   "sha256": "797f7e10f8e45b83395e80f63d3d7caeb38b03c1b8212827814032ca30169122",
+   "retrieved": "2026-11-08"
+  },
+  "igs-log/p38900usa_20260624.log": {
+   "url": "https://files.igs.org/pub/station/log/p38900usa_20260624.log",
+   "version": "site log p38900usa dated 20260624",
+   "bytes": 16029,
+   "sha256": "b014810f6df78ba8c3ae0ea5fc4e9aa3a4665049621a00a01a5eb45d9644fe20",
+   "retrieved": "2026-11-08"
+  },
+  "igs-log/p77900usa_20260724.log": {
+   "url": "https://files.igs.org/pub/station/log/p77900usa_20260724.log",
+   "version": "site log p77900usa dated 20260724",
+   "bytes": 17811,
+   "sha256": "ef599640ffdeda8d340bdc080df6245c4e6d5e560cd793eaf2ed8e74d19e472e",
+   "retrieved": "2026-11-08"
+  },
+  "igs-log/p80200usa_20260624.log": {
+   "url": "https://files.igs.org/pub/station/log/p80200usa_20260624.log",
+   "version": "site log p80200usa dated 20260624",
+   "bytes": 15960,
+   "sha256": "60141a04d0253ef319bc4e18e002e951cc28d9787294f8ab905594beea1ce76d",
+   "retrieved": "2026-11-08"
+  },
+  "igs-log/pad100ita_20260929.log": {
+   "url": "https://files.igs.org/pub/station/log/pad100ita_20260929.log",
+   "version": "site log pad100ita dated 20260929",
+   "bytes": 11272,
+   "sha256": "b2a1a23957bc417d7f903140c4332156cb76223cbe00704a19b8e715c689e136",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/polv00ukr_20250613.log": {
+   "url": "https://files.igs.org/pub/station/log/polv00ukr_20250613.log",
+   "version": "site log polv00ukr dated 20250613",
+   "bytes": 18249,
+   "sha256": "034f67e5154272f9117f422c859879b2836a006d4605a73efccf50236d1a0b87",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/pots00deu_20250321.log": {
+   "url": "https://files.igs.org/pub/station/log/pots00deu_20250321.log",
+   "version": "site log pots00deu dated 20250321",
+   "bytes": 32322,
+   "sha256": "4e871b1e9e486d8d4ffe1b5da44bd001427df34916051917b55fb88a861a696c",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/prds00can_20251121.log": {
+   "url": "https://files.igs.org/pub/station/log/prds00can_20251121.log",
+   "version": "site log prds00can dated 20251121",
+   "bytes": 25753,
+   "sha256": "d12c45a4ee6d853b53b1ba8d5dc23155383f60df8acedcbc5bd58c97b32b313a",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/pre300zaf_20260130.log": {
+   "url": "https://files.igs.org/pub/station/log/pre300zaf_20260130.log",
+   "version": "site log pre300zaf dated 20260130",
+   "bytes": 11372,
+   "sha256": "84d68b1e25f7ff5487d17034a007972b030d0d15a0533d4841decb46cc5dbf47",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/qaq100grl_20260327.log": {
+   "url": "https://files.igs.org/pub/station/log/qaq100grl_20260327.log",
+   "version": "site log qaq100grl dated 20260327",
+   "bytes": 26129,
+   "sha256": "dcf7d18a790845a8648a5056a38ef97f133bfaec3ed24ada027a7b374dc7e4bc",
+   "retrieved": "2026-11-08"
+  },
+  "igs-log/qiki00can_20240723.log": {
+   "url": "https://files.igs.org/pub/station/log/qiki00can_20240723.log",
+   "version": "site log qiki00can dated 20240723",
+   "bytes": 14409,
+   "sha256": "45507868f7db8e740d6e412b5cf5aee6f3b5d186c77380d8ce39e4df735f808d",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/quin00usa_20250902.log": {
+   "url": "https://files.igs.org/pub/station/log/quin00usa_20250902.log",
+   "version": "site log quin00usa dated 20250902",
+   "bytes": 28620,
+   "sha256": "7f5f7f4ef75557bbb36a0f28d714a5b1753290698a9a0e7d376dd15c8f42c600",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/rdsd00dom_20251114.log": {
+   "url": "https://files.igs.org/pub/station/log/rdsd00dom_20251114.log",
+   "version": "site log rdsd00dom dated 20251114",
+   "bytes": 26788,
+   "sha256": "0039510d4431881ddd1b5f2de82423dd8bdd920e1153c39fb0dd5697e0541587",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/redu00bel_20251107.log": {
+   "url": "https://files.igs.org/pub/station/log/redu00bel_20251107.log",
+   "version": "site log redu00bel dated 20251107",
+   "bytes": 17895,
+   "sha256": "24b38e99a638a4defe16a606207ec11a7ec3ba9d3f694158ac00e08c27c3d54a",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/reso00can_20251117.log": {
+   "url": "https://files.igs.org/pub/station/log/reso00can_20251117.log",
+   "version": "site log reso00can dated 20251117",
+   "bytes": 15131,
+   "sha256": "ecc25e1a4dea56a0a2585e9260ec9851ea6dff064cc14192dc39b0c9c1c6f652",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/reyk00isl_20250224.log": {
+   "url": "https://files.igs.org/pub/station/log/reyk00isl_20250224.log",
+   "version": "site log reyk00isl dated 20250224",
+   "bytes": 38282,
+   "sha256": "5e6822856aaff630ef666977630bbdf98c2bbf048ec1c20733766f57c8048061",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/rio200arg_20230510.log": {
+   "url": "https://files.igs.org/pub/station/log/rio200arg_20230510.log",
+   "version": "site log rio200arg dated 20230510",
+   "bytes": 23925,
+   "sha256": "f9c06ce28493e07fdaee03eb9f01d7e5eb02eacc6a12f2c71efa50023c9e9204",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/sch200can_20260615.log": {
+   "url": "https://files.igs.org/pub/station/log/sch200can_20260615.log",
+   "version": "site log sch200can dated 20260615",
+   "bytes": 21568,
+   "sha256": "d393f4ab8157ac322dbc88ef4f16d306e5eb03b2113de190cb91049ebeb6ba02",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/sfer00esp_20250811.log": {
+   "url": "https://files.igs.org/pub/station/log/sfer00esp_20250811.log",
+   "version": "site log sfer00esp dated 20250811",
+   "bytes": 25417,
+   "sha256": "b629b47aa75df38def46e24e02b4a33cad8fb9fddbc4d0d162302220b76f31fb",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/she200can_20260608.log": {
+   "url": "https://files.igs.org/pub/station/log/she200can_20260608.log",
+   "version": "site log she200can dated 20260608",
+   "bytes": 16598,
+   "sha256": "781e3dd159d9e90bd2734cc436df7560a824fd4b133702cf1c3bbaa91f9f1ee2",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/sofi00bgr_20250307.log": {
+   "url": "https://files.igs.org/pub/station/log/sofi00bgr_20250307.log",
+   "version": "site log sofi00bgr dated 20250307",
+   "bytes": 27943,
+   "sha256": "1ed380c81e4a95dd70ad73aa3a17cd5eb0a7a2ec7e92ea2986cec46ecb305068",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/sptu00bra_20200513.log": {
+   "url": "https://files.igs.org/pub/station/log/sptu00bra_20200513.log",
+   "version": "site log sptu00bra dated 20200513",
+   "bytes": 12107,
+   "sha256": "0e24857334277daad14d8c7404b9f9cd9aa85e93aa40fc6273662851bb098501",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/stj300can_20250902.log": {
+   "url": "https://files.igs.org/pub/station/log/stj300can_20250902.log",
+   "version": "site log stj300can dated 20250902",
+   "bytes": 25787,
+   "sha256": "7a8926b97e6a37bda8b775a3017e9d58f183480d01543c8dd83e2d706e3c0666",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/stk200jpn_20250221.log": {
+   "url": "https://files.igs.org/pub/station/log/stk200jpn_20250221.log",
+   "version": "site log stk200jpn dated 20250221",
+   "bytes": 15939,
+   "sha256": "c5fc54c8a53f994d9e868489a3c23fb0aa635a017c208138ba15d284d890b8a9",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/sulp00ukr_20250415.log": {
+   "url": "https://files.igs.org/pub/station/log/sulp00ukr_20250415.log",
+   "version": "site log sulp00ukr dated 20250415",
+   "bytes": 17739,
+   "sha256": "0d0d661600ab7b1141ae73b80fd09681bed66d0aefa937584c18d54f718176d0",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/svtl00rus_20250108.log": {
+   "url": "https://files.igs.org/pub/station/log/svtl00rus_20250108.log",
+   "version": "site log svtl00rus dated 20250108",
+   "bytes": 22883,
+   "sha256": "cf488593d17aa110d59106793ae4a63083c6c3677ddd5a5ad50bbe38fe0f439d",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/tcms00twn_20230428.log": {
+   "url": "https://files.igs.org/pub/station/log/tcms00twn_20230428.log",
+   "version": "site log tcms00twn dated 20230428",
+   "bytes": 13342,
+   "sha256": "5aa055468b1c236b2060f4bfff3b63a7e9d4815bb50bcdcab843d576e7279c73",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/teja00chl_20240108.log": {
+   "url": "https://files.igs.org/pub/station/log/teja00chl_20240108.log",
+   "version": "site log teja00chl dated 20240108",
+   "bytes": 10912,
+   "sha256": "3ad50bca28403b9e0da5855b19029483b924278bbde85b0e809bedb5c53f8bb5",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/toay00lao_20251023.log": {
+   "url": "https://files.igs.org/pub/station/log/toay00lao_20251023.log",
+   "version": "site log toay00lao dated 20251023",
+   "bytes": 10143,
+   "sha256": "cbd247b87a9b7dab39e6c6e0626a4f82d81ce7d2efa2e40ad6513fd12df990c8",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/tro100nor_20260901.log": {
+   "url": "https://files.igs.org/pub/station/log/tro100nor_20260901.log",
+   "version": "site log tro100nor dated 20260901",
+   "bytes": 28432,
+   "sha256": "c979e9cb09aa7fe4e6dfa6552d8d9f309905b449fb4effff8a912762ab144993",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/tsk200jpn_20220912.log": {
+   "url": "https://files.igs.org/pub/station/log/tsk200jpn_20220912.log",
+   "version": "site log tsk200jpn dated 20220912",
+   "bytes": 17189,
+   "sha256": "5d86286bce6b43b9570c7fec860e7002782f74a1ceffbec2991737fec0b6ec59",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/tskb00jpn_20221018.log": {
+   "url": "https://files.igs.org/pub/station/log/tskb00jpn_20221018.log",
+   "version": "site log tskb00jpn dated 20221018",
+   "bytes": 24508,
+   "sha256": "0aefc2404998f6e283267dc56007eb440efa6f1e9d5eaf39c120e6014092781e",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/tubi00tur_20250108.log": {
+   "url": "https://files.igs.org/pub/station/log/tubi00tur_20250108.log",
+   "version": "site log tubi00tur dated 20250108",
+   "bytes": 17543,
+   "sha256": "a910f2e3a8afe0445f822c48f703f432a16abf5cc3e92f096a66be2b4695883a",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/uclu00can_20210420.log": {
+   "url": "https://files.igs.org/pub/station/log/uclu00can_20210420.log",
+   "version": "site log uclu00can dated 20210420",
+   "bytes": 46696,
+   "sha256": "f5901f011011153d56482e7c91fa17ba55fd95ec3c50e0f963bcba819d292823",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/unbd00can_20261021.log": {
+   "url": "https://files.igs.org/pub/station/log/unbd00can_20261021.log",
+   "version": "site log unbd00can dated 20261021",
+   "bytes": 25137,
+   "sha256": "b36d06a46ec220d8c419a6ccc895558675002710fd6cbe828fe2d1d465545f6c",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/unbj00can_20250204.log": {
+   "url": "https://files.igs.org/pub/station/log/unbj00can_20250204.log",
+   "version": "site log unbj00can dated 20250204",
+   "bytes": 24266,
+   "sha256": "839e67f9e2587545d1517a95242205b9eed3b3808c1f3f79da490ada6ecd88cd",
+   "retrieved": "2026-11-08"
+  },
+  "igs-log/ural00rus_20251027.log": {
+   "url": "https://files.igs.org/pub/station/log/ural00rus_20251027.log",
+   "version": "site log ural00rus dated 20251027",
+   "bytes": 11308,
+   "sha256": "48d813358322e90bce513bdd1426f246d9dfeebfdbd2a7d643d3b3cd33ecd554",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/urum00chn_20230119.log": {
+   "url": "https://files.igs.org/pub/station/log/urum00chn_20230119.log",
+   "version": "site log urum00chn dated 20230119",
+   "bytes": 23447,
+   "sha256": "cc382e30d2d27b2b86b152e9709133c9b5f1ebadbe9f9b3e98edcaa9ffa37015",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/usn900usa_20251016.log": {
+   "url": "https://files.igs.org/pub/station/log/usn900usa_20251016.log",
+   "version": "site log usn900usa dated 20251016",
+   "bytes": 17525,
+   "sha256": "9c322d2d50b5c334dfec99134696b1f68bb68bd85af87d1ba991da310ea48503",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/usp100fji_20201124.log": {
+   "url": "https://files.igs.org/pub/station/log/usp100fji_20201124.log",
+   "version": "site log usp100fji dated 20201124",
+   "bytes": 10522,
+   "sha256": "9cf678d96491f0a0078f886e33f0632133db6a9c81e9ef0057e97706821fbd2b",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/utqi00usa_20230119.log": {
+   "url": "https://files.igs.org/pub/station/log/utqi00usa_20230119.log",
+   "version": "site log utqi00usa dated 20230119",
+   "bytes": 16715,
+   "sha256": "d03211fcfe5e0d1add2ea7a1f04a8ccc4cfa48bda4af5b47ba690fc5983f3364",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/uzhl00ukr_20250428.log": {
+   "url": "https://files.igs.org/pub/station/log/uzhl00ukr_20250428.log",
+   "version": "site log uzhl00ukr dated 20250428",
+   "bytes": 17462,
+   "sha256": "c357eaa8345214e2c76a28ae9fc9612b7131e78ad3a20841b04b875c166fcab3",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/vald00can_20190315.log": {
+   "url": "https://files.igs.org/pub/station/log/vald00can_20190315.log",
+   "version": "site log vald00can dated 20190315",
+   "bytes": 20815,
+   "sha256": "853d1d08efeda8ddf62865178a5e24a2a3ced4440b70b2acd594b86400a98883",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/vill00esp_20251107.log": {
+   "url": "https://files.igs.org/pub/station/log/vill00esp_20251107.log",
+   "version": "site log vill00esp dated 20251107",
+   "bytes": 21663,
+   "sha256": "89f9bd514a3542df261568bbcf4027414248be0541da01eaaa4803e69ee6527c",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/wark00nzl_20261027.log": {
+   "url": "https://files.igs.org/pub/station/log/wark00nzl_20261027.log",
+   "version": "site log wark00nzl dated 20261027",
+   "bytes": 23916,
+   "sha256": "919d1c3cb49f7a76b3ec42711f87957f577ee63d818072f67760c8ced1b4a65a",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/wes200usa_20260720.log": {
+   "url": "https://files.igs.org/pub/station/log/wes200usa_20260720.log",
+   "version": "site log wes200usa dated 20260720",
+   "bytes": 45228,
+   "sha256": "3afc9bfee52fe06e76cda8dbb2a75bcb4f68bbbb44f5e44b0ebb9c62f2115d76",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/wgtn00nzl_20261027.log": {
+   "url": "https://files.igs.org/pub/station/log/wgtn00nzl_20261027.log",
+   "version": "site log wgtn00nzl dated 20261027",
+   "bytes": 25905,
+   "sha256": "97d74638942fde8d4ee17a78d4fe49831042ba7d21dfd6d7d19a7ef9783a6a00",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/wind00nam_20230119.log": {
+   "url": "https://files.igs.org/pub/station/log/wind00nam_20230119.log",
+   "version": "site log wind00nam dated 20230119",
+   "bytes": 23043,
+   "sha256": "31dd83b89ed1a68d16bff4b2207bbf7bad9377f582c5be9368b212cf4937368a",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/wsrt00nld_20260416.log": {
+   "url": "https://files.igs.org/pub/station/log/wsrt00nld_20260416.log",
+   "version": "site log wsrt00nld dated 20260416",
+   "bytes": 22576,
+   "sha256": "994a034454b9587dc4fed212726e8548cbee2e2d1ff1e6ad74db2b29f98a3fdc",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/wuhn00chn_20191209.log": {
+   "url": "https://files.igs.org/pub/station/log/wuhn00chn_20191209.log",
+   "version": "site log wuhn00chn dated 20191209",
+   "bytes": 21013,
+   "sha256": "1a2723f637fc11f1a4b85842016bccfe9d1773d83735a470f5f9ae9250a7c536",
+   "retrieved": "2026-11-07"
+  },
+  "igs-log/zim200che_20260507.log": {
+   "url": "https://files.igs.org/pub/station/log/zim200che_20260507.log",
+   "version": "site log zim200che dated 20260507",
+   "bytes": 23680,
+   "sha256": "b6490e1d6a5a10f1e0fb9dcfb84813e7ab55171efecd980663e20c50d581216d",
+   "retrieved": "2026-11-08"
+  },
+  "igs/igs20_2437.atx": {
+   "url": "https://files.igs.org/pub/station/general/igs20_2437.atx",
+   "version": "igs20 ANTEX, GPS week 2437",
+   "bytes": 61579571,
+   "sha256": "0cd58d0d9ee678d5586de6c01f576e5aceb86f4a0735a168f733dfd091c0a614",
+   "retrieved": "2026-11-07"
+  },
+  "igs/igs_satellite_metadata_2441.snx": {
+   "url": "https://files.igs.org/pub/station/general/igs_satellite_metadata_2441.snx",
+   "version": "IGS satellite metadata SINEX, GPS week 2441",
+   "bytes": 277829,
+   "sha256": "ac93d053eac7d8b08ce129b6af98667e1867296e1685417d38c081cd046558ae",
+   "retrieved": "2026-11-07"
+  },
+  "igs/rcvr_ant.tab": {
+   "url": "https://files.igs.org/pub/station/general/rcvr_ant.tab",
+   "version": "rcvr_ant.tab as served on the retrieval date",
+   "bytes": 361565,
+   "sha256": "038e004fe6dbbc3368d10ebff0358e9317cb577466ebdd959801a820441de31c",
+   "retrieved": "2026-11-07"
+  }
+ },
+ "texts": {
+  "icd/BDS-SIS-ICD-B1C-1.0.pdf": {
+   "path": "data/pinned/icd/text/BDS-SIS-ICD-B1C-1.0.txt",
+   "pages": 87,
+   "sha256": "3c82c25608f93712747eeb46a2ee735c4fc76f819be8905a5d18a81f58957ffa",
+   "pdf_sha256": "a297befc287fe4598735ccc99246c58e299375d79770a788538123ed4a20d137",
+   "tool": "pdftotext version 4.00",
+   "tool_sha256": "252d2b345662ba6d3705d79d53dad059aa8ef14f9dcf3afe015facbf1ca995e0",
+   "options": "-layout -enc UTF-8",
+   "made": "2026-11-08"
+  },
+  "icd/BDS-SIS-ICD-B1I-3.0.pdf": {
+   "path": "data/pinned/icd/text/BDS-SIS-ICD-B1I-3.0.txt",
+   "pages": 89,
+   "sha256": "a4ff5c611d73bafe9281a799f1e73163040cc85b816457de003b3b1cf1ae86d6",
+   "pdf_sha256": "7f2de6f69af3eb970627d43e5ad6645e76486e1cbaedfdf5f697210ede9ce2e8",
+   "tool": "pdftotext version 4.00",
+   "tool_sha256": "252d2b345662ba6d3705d79d53dad059aa8ef14f9dcf3afe015facbf1ca995e0",
+   "options": "-layout -enc UTF-8",
+   "made": "2026-11-08"
+  },
+  "icd/BDS-SIS-ICD-B2a-1.0.pdf": {
+   "path": "data/pinned/icd/text/BDS-SIS-ICD-B2a-1.0.txt",
+   "pages": 81,
+   "sha256": "142c82c517303654272b85bd3122a6be622e9bf1ee7c503dea8f9f7abb0b2e1a",
+   "pdf_sha256": "50e1b2b80181dc1d3fe4f8a9b154953d32a8e157316c09fb90e02d2954b11880",
+   "tool": "pdftotext version 4.00",
+   "tool_sha256": "252d2b345662ba6d3705d79d53dad059aa8ef14f9dcf3afe015facbf1ca995e0",
+   "options": "-layout -enc UTF-8",
+   "made": "2026-11-08"
+  },
+  "icd/BDS-SIS-ICD-B2b-1.0.pdf": {
+   "path": "data/pinned/icd/text/BDS-SIS-ICD-B2b-1.0.txt",
+   "pages": 57,
+   "sha256": "c6cc0749cddfc62ec4699cbae1ad639174da389984ee013439013668fbda9cce",
+   "pdf_sha256": "7c99ad37a7153fbeeaadfa395700b54dfc284dc81b296c09bda9aec3853f6a74",
+   "tool": "pdftotext version 4.00",
+   "tool_sha256": "252d2b345662ba6d3705d79d53dad059aa8ef14f9dcf3afe015facbf1ca995e0",
+   "options": "-layout -enc UTF-8",
+   "made": "2026-11-08"
+  },
+  "icd/BDS-SIS-ICD-B3I-1.0.pdf": {
+   "path": "data/pinned/icd/text/BDS-SIS-ICD-B3I-1.0.txt",
+   "pages": 89,
+   "sha256": "52ef0383e389614d2a6ecee4e229253050e68195a90fbe89b778ba6d2aace9cc",
+   "pdf_sha256": "b924b861c79d1e70048dc13ec41c833c3bc231fd92e50b1089f055ce3a7be4a8",
+   "tool": "pdftotext version 4.00",
+   "tool_sha256": "252d2b345662ba6d3705d79d53dad059aa8ef14f9dcf3afe015facbf1ca995e0",
+   "options": "-layout -enc UTF-8",
+   "made": "2026-11-08"
+  },
+  "icd/Galileo_OS_SIS_ICD_v2.1.pdf": {
+   "path": "data/pinned/icd/text/Galileo_OS_SIS_ICD_v2.1.txt",
+   "pages": 128,
+   "sha256": "ddd68674cd65d6f77cada588bdb7141277dd0d0efc586c55bbee8ca11204e0e1",
+   "pdf_sha256": "15b09498518c3c3c802606c26a35fef26d72de8b5941f27f58d8f26d0ca47fc0",
+   "tool": "pdftotext version 4.00",
+   "tool_sha256": "252d2b345662ba6d3705d79d53dad059aa8ef14f9dcf3afe015facbf1ca995e0",
+   "options": "-layout -enc UTF-8",
+   "made": "2026-11-08"
+  },
+  "icd/IRN-IS-200N-003.pdf": {
+   "path": "data/pinned/icd/text/IRN-IS-200N-003.txt",
+   "pages": 49,
+   "sha256": "e23726fd058069652b0af38bed4524bac4e90cb2a8876e44fcc80ad8f958300a",
+   "pdf_sha256": "a12ea313d380eb169d99d95fa1441bcd05e1a76cf1678e0c6a6f7a0524c2b391",
+   "tool": "pdftotext version 4.00",
+   "tool_sha256": "252d2b345662ba6d3705d79d53dad059aa8ef14f9dcf3afe015facbf1ca995e0",
+   "options": "-layout -enc UTF-8",
+   "made": "2026-11-08"
+  },
+  "icd/IRN-IS-200N-004.pdf": {
+   "path": "data/pinned/icd/text/IRN-IS-200N-004.txt",
+   "pages": 55,
+   "sha256": "d194b4b8c5f9dc8e000d60db5bee93f07fd7c4b618838987e3cad915bb516917",
+   "pdf_sha256": "9727534ce2b3f8bd7820b26ef439348098c89e0f4f2c7c95d69f1286ab004ab4",
+   "tool": "pdftotext version 4.00",
+   "tool_sha256": "252d2b345662ba6d3705d79d53dad059aa8ef14f9dcf3afe015facbf1ca995e0",
+   "options": "-layout -enc UTF-8",
+   "made": "2026-11-08"
+  },
+  "icd/IS-GPS-200N.pdf": {
+   "path": "data/pinned/icd/text/IS-GPS-200N.txt",
+   "pages": 248,
+   "sha256": "30fe5f3ebf5406fb2253e8c80fb356e96ed84a85341e2b8bfc789bc6118d8d5c",
+   "pdf_sha256": "54ec544bfe7e6acd97daaa1de0ca248e5abec6b418f23c1a69991e5c7bcf749a",
+   "tool": "pdftotext version 4.00",
+   "tool_sha256": "252d2b345662ba6d3705d79d53dad059aa8ef14f9dcf3afe015facbf1ca995e0",
+   "options": "-layout -enc UTF-8",
+   "made": "2026-11-08"
+  },
+  "icd/NavIC_SPS_ICD_L1_final.pdf": {
+   "path": "data/pinned/icd/text/NavIC_SPS_ICD_L1_final.txt",
+   "pages": 111,
+   "sha256": "6e574bdbcf6b9c68207d7c09f12890d33a39240ff2c498f84e388405bec4c3b4",
+   "pdf_sha256": "ad534a52f5eda610c11c7fbb4af6721680ee1f103f8df121b8d5a0dbd7c523c6",
+   "tool": "pdftotext version 4.00",
+   "tool_sha256": "252d2b345662ba6d3705d79d53dad059aa8ef14f9dcf3afe015facbf1ca995e0",
+   "options": "-layout -enc UTF-8",
+   "made": "2026-11-08"
+  },
+  "icd/irnss_sps_icd_version1.1-2017.pdf": {
+   "path": "data/pinned/icd/text/irnss_sps_icd_version1.1-2017.txt",
+   "pages": 72,
+   "sha256": "0e9860e4ffc5e47ab207ec8af339db1a350b06bb6d1c4bf412fcb857831f9fab",
+   "pdf_sha256": "321573a6903ebc5d7392a1baa26795ccd6997100449cb79836f849498ea8216f",
+   "tool": "pdftotext version 4.00",
+   "tool_sha256": "252d2b345662ba6d3705d79d53dad059aa8ef14f9dcf3afe015facbf1ca995e0",
+   "options": "-layout -enc UTF-8",
+   "made": "2026-11-08"
+  }
+ },
+ "site_logs_missing": {
+  "checked": "2026-11-08",
+  "stations": [
+   "al2h00can",
+   "alb400can",
+   "alg200can",
+   "alg300can",
+   "apo100usa",
+   "chof00jpn",
+   "dra300can",
+   "dra400can",
+   "elba00ita",
+   "es1300deu",
+   "es1400deu",
+   "es1700deu",
+   "esoc00deu",
+   "frtz00bra",
+   "llag00esp",
+   "mao000usa",
+   "myva00isl",
+   "pado00ita",
+   "prd200can",
+   "sin000sgp",
+   "ade3",
+   "ade4",
+   "alg2",
+   "ankr",
+   "asc1",
+   "bahr",
+   "bcov",
+   "bomj",
+   "brus",
+   "bue1",
+   "bzrg",
+   "cagl",
+   "cagz",
+   "casa",
+   "ccjm",
+   "conz",
+   "crar",
+   "dgav",
+   "dubr",
+   "dum1",
+   "dwh1",
+   "eisl",
+   "goug",
+   "harv",
+   "hrm1",
+   "kuuj",
+   "mara",
+   "mets",
+   "metz",
+   "mr6g",
+   "nrl1",
+   "podg",
+   "pre1",
+   "ptal",
+   "ptrf",
+   "sele",
+   "tahb",
+   "takl",
+   "unfe",
+   "usna",
+   "vesl",
+   "wdc1"
+  ],
+  "_doc": "corpus obs stations (9-character name, else 4-character ID) with no log in files.igs.org pub/station/log/ on that date"
+ }
+}

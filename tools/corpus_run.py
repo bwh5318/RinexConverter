@@ -60,6 +60,28 @@ def file_date(name):
     return None
 
 
+def original_files(files):
+    """The manifest entries without an 'added' tag: the converter's 480-file acceptance set."""
+    return [f for f in files if f.get("added", "none") == "none"]
+
+
+def companion_map(files):
+    """{path: the companion files it converts with}: same-day GLONASS channel sources, nav files
+    first (at most 4), then RINEX >= 3.02 obs headers (at most 2). An original file's come from
+    the original 480 files only, so that files added later (Q0b) never change what the
+    converter's acceptance set converts with (RINEX 3 obs additions of 2025/180 would otherwise
+    join 5 of them); an added file's come from the whole manifest. Every corpus tool uses this."""
+    pools = {"none": build_companions(original_files(files)), "all": build_companions(files)}
+    out = {}
+    for f in files:
+        comp = pools["none" if f.get("added", "none") == "none" else "all"]
+        d = file_date(os.path.basename(f["path"]))
+        c = [p for p in comp.get(d, []) if not p.endswith(f["path"].replace("/", os.sep))]
+        navs = [p for p in c if "nav" in p.replace("\\", "/").split("/")[-3:-1][0:1] or "companions" in p]
+        out[f["path"]] = navs[:4] + [p for p in c if p not in navs][:2]
+    return out
+
+
 def build_companions(files):
     """{(year, doy): [paths]} of GLONASS channel sources: nav files with GLONASS
     records first, then RINEX >= 3.02 obs headers."""
@@ -383,23 +405,20 @@ def main():
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--match", default="")
     ap.add_argument("--versions", default="", help="only sources of these versions")
+    ap.add_argument("--added", default="", help="only manifest files with this 'added' tag (Q0b: the QC "
+                    "additions); 'none' for the files without one (the converter's 480-file acceptance set)")
     ap.add_argument("--out", default=str(ROOT / "data" / "out" / "corpus_run"))
     a = ap.parse_args()
     files = json.loads(MANIFEST.read_text(encoding="utf-8"))["files"]
-    comp = build_companions(files)
+    cmap = companion_map(files)
     kinds = set(a.kinds.split(","))
     targets = a.targets.split(",")
     sel = [f for f in files if f["kind"] in kinds and a.match in f["path"]
-           and (not a.versions or f["version"] in a.versions.split(","))]
+           and (not a.versions or f["version"] in a.versions.split(","))
+           and (not a.added or f.get("added", "none") == a.added)]
     if a.limit:
         sel = sel[:a.limit]
-    tasks = []
-    for f in sel:
-        d = file_date(os.path.basename(f["path"]))
-        c = [p for p in comp.get(d, []) if not p.endswith(f["path"].replace("/", os.sep))]
-        navs = [p for p in c if "nav" in p.replace("\\", "/").split("/")[-3:-1][0:1] or "companions" in p]
-        c = (navs[:4] + [p for p in c if p not in navs][:2])
-        tasks.append((f["path"], f["kind"], targets, c))
+    tasks = [(f["path"], f["kind"], targets, cmap[f["path"]]) for f in sel]
     out = Path(a.out)
     out.mkdir(parents=True, exist_ok=True)
     t0 = time.time()

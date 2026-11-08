@@ -1,7 +1,7 @@
 {
- "_doc": "Which rinexqc result fields may change when a file is converted by rinexconv, and how (PLAN.md rev. 4 §5.1 item 4; docs/QC_METRICS.md §7 gate E3). Written in Q0a from the specs, the loss table (tests/expectations/allowed_losses.json) and the converter's report categories (rinexconv/report.py: losses, repairs, normalisations, assumptions; plus the rule and warning names that change data), before any rinexqc code. The Q1 test runs rinexqc on a file and on each rinexconv conversion of it, with the same inputs, and compares: every metric in 'physical' must be equal on the scopes both results hold; any other difference must be allowed by an entry below for a category present in that conversion's report. A category the report holds that this file does not list fails the test: a new converter category needs an entry here first.",
+ "_doc": "Which rinexqc result fields may change when a file is converted by rinexconv, and how (PLAN.md rev. 4 §5.1 item 4; docs/QC_METRICS.md §7 gate E3). Written in Q0a from the specs, the loss table (tests/expectations/allowed_losses.json) and the converter's report categories (rinexconv/report.py: losses, repairs, normalisations, assumptions; plus the rule and warning names that change data), before any rinexqc code. The Q1 test runs rinexqc on a file and on each rinexconv conversion of it, with the same inputs, and compares: every metric in 'physical' must be equal on the scopes both results hold; any other difference must be allowed by an entry below for a category present in that conversion's report, or by the 'comparison', 'version_rules' or 'unreported' rules, which need no report category. A category the report holds that this file does not list fails the test: a new converter category needs an entry here first.",
  "schema": "qc-invariance/0",
- "status": "v0, Q0a, 2026-11-06 (revised after review rounds 1 and 2): signed off by the user with Q1's gates on 2026-11-06; frozen with the commit that records it",
+ "status": "v0, Q0a, 2026-11-06 (revised after review rounds 1 and 2): signed off by the user with Q1's gates on 2026-11-06; frozen with the commit that records it; revised after review round 3 (2026-11-07): version_rules, unreported, HDR.INTERVAL, phase effects on code_jumps",
  "comparison": {
   "inputs": "Both runs get the same inputs (the same nav companion, --glo-fcn, --overrides, SNR receiver table) and the same options. If the source can be read only with --lenient, both runs use --lenient, so lenient_read is true in both. A difference caused only by an input or option one run lacked is a test error, not an allowed change. When a conversion drops GLONASS SLOT / FRQ #, the target run gets the source's channels as --glo-fcn, so both runs know the same channels.",
   "epochs": "Data epochs are matched by time, after the shift a 'time' effect below names (OBS.TIME-SYSTEM.BDT-TO-GPS: +14 s).",
@@ -9,7 +9,8 @@
   "scopes": "The source run is restricted with --select to the systems and signals the target holds (QC_SCHEMA §1), so every per-scope value, file-level aggregate and detector (whose common estimates are medians over satellites) is computed on identical support in both runs. A scope present in one result only must still be explained by an 'absent' effect; removing it from the source run is what --select does for the comparison.",
   "reals": "Integers and classes exactly. Reals within 1e-9 relative (or 1e-12 absolute near zero), unless an effect gives a bound. Under a category with a bound: (1) a detector event may be present in one run only if its test statistic in the other run is within the propagated bound of the threshold (the test computes the margin); (2) a value that the rounding brings to exactly 0.000 becomes missing, so counts, coverage, arcs and detector support may change at exactly those observations, which the test finds from the source values.",
   "out_of_scope": "Conversions with several inputs (--merge) and refusals; the invariance test covers single-file conversions that end converted, converted-with-assumptions or converted-with-removal.",
-  "support_changes": "Retired: with the source run restricted by --select (comparison.scopes), systems, codes or channels removed by the conversion no longer change detector support, so their 'support' effects below hold only for an unrestricted run (a user comparing results by hand)."
+  "support_changes": "Retired: with the source run restricted by --select (comparison.scopes), systems, codes or channels removed by the conversion no longer change detector support, so their 'support' effects below hold only for an unrestricted run (a user comparing results by hand).",
+  "zero_scopes": "A per-scope entry with nothing in it (count 0: no value and no flag) in one run and absent in the other counts as equal. Scopes follow the type lists (QC_SCHEMA §3), and the layouts declare differently: a RINEX 2 list is global, so every system declares every type (R:C5 in a GPS+GLONASS file), while rinexconv's RINEX 3/4 lists hold per system only what that system uses, and the reverse conversion brings one system's codes into the global list."
  },
  "change_kinds": {
   "none": "No QC field may change because of this category.",
@@ -644,9 +645,11 @@
     {
      "change": "value",
      "fields": [
-      "obs.clock.phase_jumps"
+      "obs.clock.phase_jumps",
+      "obs.clock.code_jumps",
+      "obs.clock.class"
      ],
-     "how": "--align-phases: each phase is shifted by a constant and rounded; epoch differences change by at most 1e-3 cycles",
+     "how": "--align-phases: each phase is shifted by a constant and rounded; epoch differences change by at most 1e-3 cycles (T1, code minus phase, reads the phase too)",
      "bound_cycles": 0.001
     }
    ],
@@ -659,9 +662,11 @@
     {
      "change": "value",
      "fields": [
-      "obs.clock.phase_jumps"
+      "obs.clock.phase_jumps",
+      "obs.clock.code_jumps",
+      "obs.clock.class"
      ],
-     "how": "as phase-unalign-precision",
+     "how": "as phase-unalign-precision (T1, code minus phase, reads the phase too)",
      "bound_cycles": 0.001
     }
    ],
@@ -1267,16 +1272,7 @@
      "fields": [
       "obs.header.interval: declared, agree"
      ],
-     "how": "declared becomes the measured spacing, or absent if unreadable; the delta QC uses does not change (it used the inferred one when they disagreed)"
-    },
-    {
-     "change": "status",
-     "fields": [
-      "obs.header.interval"
-     ],
-     "from": "ok",
-     "to": "not-applicable(no-record)",
-     "how": "only when the unreadable INTERVAL is dropped"
+     "how": "declared becomes the measured spacing, or null if the unreadable INTERVAL is dropped; the delta every metric uses does not change (it is always the inferred one, QC_METRICS §3)"
     }
    ]
   },
@@ -1382,9 +1378,11 @@
     {
      "change": "value",
      "fields": [
-      "obs.clock.phase_jumps"
+      "obs.clock.phase_jumps",
+      "obs.clock.code_jumps",
+      "obs.clock.class"
      ],
-     "how": "a constant shift per signal cancels in epoch differences; bounds of phase-align-precision"
+     "how": "a constant shift per signal cancels in epoch differences; bounds of phase-align-precision (T1, code minus phase, reads the phase too)"
     }
    ]
   },
@@ -1394,9 +1392,11 @@
     {
      "change": "value",
      "fields": [
-      "obs.clock.phase_jumps"
+      "obs.clock.phase_jumps",
+      "obs.clock.code_jumps",
+      "obs.clock.class"
      ],
-     "how": "as phase-shift-applied"
+     "how": "as phase-shift-applied (T1, code minus phase, reads the phase too)"
     }
    ]
   },
@@ -2331,5 +2331,49 @@
   "half-cycle": "obs.avail.flags counts a canonical half-cycle observation as: RINEX 2, a GPS L1/L2 phase whose effective wavelength factor that epoch is 2 (the header or event factor, flipped by LLI bit 1), and any other phase with LLI bit 1 ([P8], an interpretation: rinexconv copies bit 1 there verbatim); RINEX 3/4, a phase with LLI bit 1. The raw bit-1 counts are reported beside it.",
   "overflow-clip": "overflow-clip-candidate: LLI bit 0 and a phase change of 1e9 cycles to within 1e7 cycles; a subset of lost-lock, which keeps counting it (QC_METRICS §1.2)."
  },
- "rule_or_warning_doc": "Every rule and warning name the converter records (rinexconv/*.py, rinexcore/*.py: .rule() and .warn() calls, listed 2026-11-06), '*' for a name built from values. Most carry no effect of their own; they are listed so that the Q1 test can fail on a name that is not here. A name listed under repair (NAV.GLO.TK-DAY-BASIS, NAV.HDR.TIMECORR.LAYOUT) also covers its use as a warning. The validator's own finding names (VAL.*) are not report entries: they fall under always_differ (compliance)."
+ "rule_or_warning_doc": "Every rule and warning name the converter records (rinexconv/*.py, rinexcore/*.py: .rule() and .warn() calls, listed 2026-11-06), '*' for a name built from values. Most carry no effect of their own; they are listed so that the Q1 test can fail on a name that is not here. A name listed under repair (NAV.GLO.TK-DAY-BASIS, NAV.HDR.TIMECORR.LAYOUT) also covers its use as a warning. The validator's own finding names (VAL.*) are not report entries: they fall under always_differ (compliance).",
+ "version_rules": {
+  "_doc": "Fields whose value is a function of version-independent counts and the file's version, with no report category: the test recomputes the target's value from the source's counts under the target version's rule, and compares that.",
+  "rules": [
+   {
+    "fields": [
+     "obs.avail.flags: LLI where the version allows none"
+    ],
+    "how": "recomputed from the source's raw counts by (observation type, bit) under the target version's LLI scope (QC_METRICS §1.1 row 2, §1.2): 2.x bits 0-1 on code, Doppler or S; 3.00-3.04 bit 0 on a non-phase type; 3.05 and 4.x any bit on a non-phase type. rinexconv copies LLI as written (a 3.04 bit 1 on C1C becomes a 3.05 wrong-type flag)"
+   },
+   {
+    "fields": [
+     "obs.avail.flags: raw counts by (type, bit)"
+    ],
+    "how": "compared by bit number, not by label: the labels (opposite-wavelength-factor / half-cycle for bit 1; as / undefined / boc for bit 2) follow each file's version; changes to the bits themselves are the categories' (OBS.V2V3.WAVELENGTH-TO-LLI; the loss lli-bit2-meaning-differs)"
+   },
+   {
+    "fields": [
+     "status of per-scope entries of C, J and I satellites"
+    ],
+    "from": "degraded(non-standard-system)",
+    "to": "ok",
+    "how": "a RINEX 2 source holds them as non-standard ([P1]); a RINEX 3/4 target holds them as standard; values equal"
+   }
+  ]
+ },
+ "unreported": {
+  "_doc": "Converter behaviour that changes what QC sees and has no report entry. The test recognises each from the source file itself.",
+  "rules": [
+   {
+    "name": "always-blank-type-dropped",
+    "when": "source and target in different layouts (RINEX 2 <-> RINEX 3/4), for one (type list, system, type): no satellite of that system has a non-missing value (blank or 0.0 is missing) or a flag (LLI or SSI on a missing value) for that type in any data epoch or flag-6 record that uses the list. A type list that no data epoch uses keeps every declared type, and same-layout conversions keep them all",
+    "effects": [
+     {
+      "change": "absent",
+      "fields": [
+       "obs.header.blank_types: that (system, type)",
+       "every per-scope entry of that (system, type)"
+      ],
+      "how": "rinexconv keeps across layouts only the types a system uses (rinexconv/obsconv.py: survey's 'used', from the data and slip-record counts and flag-only fields, per type list and system; map_state 'have = used'); found in review round 3: a 2.11 'L1 C1 P2 C5' with C5 always blank converts to 3.05 'L1C C1C C2W', while an L5 present only in a flag-6 record is kept (Sol, round 3 verify). Fixtures: blank in data only, set only in a flag-6 record, set only as a flag, and a list no data epoch uses"
+     }
+    ]
+   }
+  ]
+ }
 }

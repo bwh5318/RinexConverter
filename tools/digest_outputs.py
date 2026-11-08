@@ -14,6 +14,8 @@ recorded by its outcome and message.
     python tools/digest_outputs.py --kinds nav --match BRD4 --out x.jsonl        (a subset)
     python tools/digest_outputs.py --compare before.jsonl x.jsonl --subset       (only x's keys)
     python tools/digest_outputs.py --out data/out/digests_before.jsonl --resume  (after an interrupted run)
+    python tools/digest_outputs.py --added none --out x.jsonl     (only the original 480 files: the
+                                                                  set data/out/digests_final.jsonl holds)
 
 Standard library only.
 """
@@ -89,20 +91,19 @@ def digest_one(task):
     return rows
 
 
-def tasks(kinds="obs,nav,met", match=""):
+def tasks(kinds="obs,nav,met", match="", added=""):
     # companions always come from the whole manifest, so that a --kinds/--match subset converts
-    # with exactly the companions of a full run (found by the obs optimiser, 2026-11-03)
+    # with exactly the companions of a full run (found by the obs optimiser, 2026-11-03), by the
+    # corpus run's own rule (an original file's from the original 480 only: Q0b)
     files = json.loads(corpus_run.MANIFEST.read_text(encoding="utf-8"))["files"]
-    comp = corpus_run.build_companions(files)
+    cmap = corpus_run.companion_map(files)
     out = []
     for f in files:
         if f["kind"] not in kinds.split(",") or match not in f["path"]:
             continue
-        d = corpus_run.file_date(os.path.basename(f["path"]))
-        c = [p for p in comp.get(d, []) if not p.endswith(f["path"].replace("/", os.sep))]
-        navs = [p for p in c if "nav" in p.replace("\\", "/").split("/")[-3:-1][0:1] or "companions" in p]
-        c = navs[:4] + [p for p in c if p not in navs][:2]
-        out.append((f["path"], f["kind"], c))
+        if added and f.get("added", "none") != added:
+            continue
+        out.append((f["path"], f["kind"], cmap[f["path"]]))
     # largest first, so the long ones do not finish last
     out.sort(key=lambda t: -(corpus_run.CORPUS / t[0]).stat().st_size)
     return out
@@ -160,12 +161,14 @@ def main():
     ap.add_argument("--kinds", default="obs,nav,met")
     ap.add_argument("--match", default="")
     ap.add_argument("--resume", action="store_true", help="keep the files --out already holds in full; digest the rest")
+    ap.add_argument("--added", default="", help="only manifest files with this 'added' tag; 'none' for the "
+                    "original 480 files, the set data/out/digests_final.jsonl holds (tools/corpus_run.py --added)")
     a = ap.parse_args()
     if a.compare:
         return compare(*a.compare, subset=a.subset)
     t0 = time.time()
     n = 0
-    todo = tasks(a.kinds, a.match)
+    todo = tasks(a.kinds, a.match, a.added)
     mode = "w"
     if a.resume and os.path.exists(a.out):
         todo, kept = _resume(a.out, todo)

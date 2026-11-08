@@ -55,6 +55,19 @@ class ImportPurity(unittest.TestCase):
                     bad.append(f"{p.relative_to(ROOT)}:{line} imports {mod}")
         self.assertEqual(bad, [])
 
+    def test_qc_does_not_import_the_converter(self):
+        """PLAN §3.9: rinexqc imports rinexcore, never rinexconv, so a QC result cannot depend on
+        a conversion rule; it may import numpy, scipy, matplotlib, plotly and jinja2 (PLAN §0)."""
+        if not (ROOT / "rinexqc").is_dir():
+            self.skipTest("rinexqc is not written yet (milestone Q1)")
+        bad = []
+        for p in sorted((ROOT / "rinexqc").rglob("*.py")):
+            for mod, line in imports(p):
+                if mod == "rinexconv":
+                    bad.append(f"{p.relative_to(ROOT)}:{line} imports rinexconv")
+        self.assertEqual(bad, [])
+        self.check("rinexqc", frozenset({"numpy", "scipy", "matplotlib", "plotly", "jinja2"}))
+
     def test_independent_checks_do_not_import_the_converter(self):
         """PLAN §3.7: the token comparator has no imports from rinexcore/rinexconv."""
         bad = []

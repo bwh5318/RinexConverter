@@ -579,7 +579,13 @@ def main():
         if "error" in r:
             print(f"  FAILED {r['name']}: {r['error']}", flush=True)
     MANIFEST.parent.mkdir(parents=True, exist_ok=True)
-    MANIFEST.write_text(json.dumps({"base_url": BASE, "files": kept}, indent=1),
+    # files added by later tools (an "added" tag: tools/build_qc_additions.py) are kept
+    later = []
+    if MANIFEST.exists():
+        mine = {k["path"] for k in kept}
+        later = [f for f in json.loads(MANIFEST.read_text(encoding="utf-8"))["files"]
+                 if f.get("added") and f["path"] not in mine]
+    MANIFEST.write_text(json.dumps({"base_url": BASE, "files": kept + later}, indent=1),
                         encoding="utf-8")
     write_summary(kept)
     print(f"Kept {len(kept)} files. See data/corpus/CORPUS.md", flush=True)

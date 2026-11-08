@@ -14,7 +14,7 @@ never NaN or Infinity: a value that cannot be a finite number is `null` with a r
 ```json
 {
   "schema": "rinexqc-result/0",
-  "tool": {"name": "rinexqc", "version": "0.1.0", "commit": "<git hash>"},
+  "tool": {"name": "rinexqc", "version": "0.1.0", "commit": "<git hash>", "milestone": "Q1"},
   "run": {
     "started_utc": "2026-11-20T10:00:00Z",
     "options": {"lenient": false, "fetch": false, "elevation_mask_deg": null, "select": null},
@@ -46,6 +46,8 @@ never NaN or Infinity: a value that cannot be a finite number is `null` with a r
 }
 ```
 
+- `tool.milestone`: the last Q milestone this release implements; it sets which catalogue metrics a
+  result holds (§3).
 - `input.reader`: `default` or `lenient` (`--lenient` given). `input.read`: `ok` or
   `refused-corrupt`. `input.refusal` is `null` or `{"source", "rule", "line", "column", "message"}`,
   with `source` `reader` (rinexcore's `CorruptError`) or `validator` (a data-damage finding the
@@ -90,9 +92,19 @@ refusal. The validator runs as its own pass on every file the decoder can decode
 
 ## 3. The metric record
 
-Every metric of the catalogue (QC_METRICS §4) for the file's kind appears once in `metrics`, in
-catalogue order, whatever happened (gate E4). A metric with per-scope results carries them in `per`;
-the fields of the parent (`unit`, `method`, `thresholds`, `inputs`, `nature`) apply to each entry.
+Every metric of the catalogue (QC_METRICS §4) for the file's kind that `tool.milestone` implements
+(Q1: §4.1-4.3) appears once in `metrics`, in catalogue order, whatever happened (gate E4); metrics of
+later milestones are absent, not listed with a status. A metric with per-scope results carries them
+in `per`; the fields of the parent (`unit`, `method`, `thresholds`, `inputs`, `nature`) apply to each
+entry. Per-scope entries are written for every scope the file declares (each signal of a type list,
+for each satellite seen of that list's system: in RINEX 2 the list is global, so every system
+declares every type), also when its count is 0; scopes the file does not declare are not written.
+The version-invariance test treats an empty entry and an absent one as equal (qc_invariance.json
+`comparison.zero_scopes`), since the layouts declare differently.
+
+The `*.compliance` metrics hold the counts of the top-level `compliance` block (§2) as their value:
+`{"refused": false, "reader_repairs": 2, "header_only": 0, "data_level": 0, "damage": 0}`; the
+findings themselves are in that block.
 
 ```json
 {
@@ -134,7 +146,7 @@ the fields of the parent (`unit`, `method`, `thresholds`, `inputs`, `nature`) ap
 | `support` | object | `epochs`, `satellites`, `arcs`, `observations`, `trials` (whichever apply; integers) and `excluded`: a list of `{reason, count}`. Untestable epochs are an `excluded` entry, never negatives |
 | `method.section` | string | The section of QC_METRICS.md that defines the metric |
 | `method.estimator` | string | `exact`, `approx-0.01` (quantile histogram), or the named estimator (`arc-median`, …) |
-| `thresholds` | object | The set, its commit, and `used`: the tuned values this metric applied (`{"T-clk": 6.0}`) |
+| `thresholds` | object | The set, its commit, and `used`: the tuned values this metric applied, keyed by their names in QC_METRICS §6 verbatim (`{"T-clk": 7.0, "W-σ": 101}`; the one exception to the lower-case key rule, so a key can be looked up in that table) |
 | `inputs` | list of input ids | Each id resolves to an entry of the top-level `inputs`, which holds the name and sha256. By reference, so per-satellite results do not repeat the hashes; the validator fails a dangling id |
 | `lenient_read` | boolean | §1 |
 | `detection_limit` | object or null | For detectors: `{"value": 3.1, "unit": "m", "test": "code-only"}` (QC_METRICS §4.1.1) |
@@ -158,7 +170,7 @@ Rules:
 |---|---|
 | `refused-corrupt` | The file was refused (D1): the reader's `CorruptError`, or a validator data-damage finding ([P6], QC_METRICS §3) |
 | `missing-<role>` | A needed input is absent: `missing-nav`, `missing-sp3`, `missing-clk`, `missing-atx`, `missing-rcvr_ant`, `missing-sat_meta`, `missing-bias`, `missing-crd`, `missing-sitelog`, `missing-icd` |
-| `no-record` | A header record the metric reads is absent (e.g. no `INTERVAL`, no `PRN / # OF OBS`) |
+| `no-record` | A header record the metric reads is absent (e.g. no `PRN / # OF OBS`). Not used by `obs.header.interval`: without `INTERVAL` it is `ok` with `declared: null`, since the inferred Δ is still a result |
 | `not-in-version` | The file's version defines no such item (e.g. `SIGNAL STRENGTH UNIT` in RINEX 2) |
 | `no-channel` | GLONASS FDMA k unknown for the satellite |
 | `no-phase`, `no-code`, `no-doppler`, `single-frequency` | The observables the test needs are absent |
@@ -186,7 +198,8 @@ A new reason is added to this list (and to the validator) before code uses it.
                         "message": "values off their F7.1 columns; --lenient reads them by pattern"}},
   "lenient_read": false,
   "metrics": [
-    {"id": "met.compliance", "value": {"reader": 1, "header_only": 0, "data_level": 1},
+    {"id": "met.compliance",
+     "value": {"refused": true, "reader_repairs": 0, "header_only": 0, "data_level": 1, "damage": 0},
      "unit": "count", "status": {"code": "ok", "reason": null, "detail": null}, "…": "…"},
     {"id": "met.time", "value": null, "unit": "s",
      "status": {"code": "cannot-compute", "reason": "refused-corrupt", "detail": "line 23"},

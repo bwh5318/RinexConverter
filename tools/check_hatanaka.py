@@ -26,7 +26,8 @@ rnx2crx  RNX2CRX 4.2.0 (tools/oracles/rnxcmp, ORACLES.md) against our encoder, o
 profile  cProfile our decoder and encoder on one file and print MB/s.
 
 Every sub-command takes --start/--stop (indices into the sorted CRX list) so
-long runs can be done in chunks, and --match to select files by substring.
+long runs can be done in chunks, --match to select files by substring, and --added to
+select manifest files by their 'added' tag (oracle and rnx2crx merge into the archives).
 
 CRX2RNX.exe on Windows writes its stdout in text mode, so every LF it writes
 becomes CRLF; our decoder writes LF. The archive stores sha256_raw (the exe's
@@ -157,6 +158,8 @@ def digest_exe_output(path):
 def select(entries, args):
     if args.match:
         entries = [e for e in entries if args.match in e["path"]]
+    if args.added:
+        entries = [e for e in entries if e.get("added", "none") == args.added]
     return entries[args.start:args.stop]
 
 
@@ -486,13 +489,10 @@ def cmd_rnx2crx(args):
         },
     })
     files = arch.setdefault("files", {})
-    entries = _obs_entries()
-    if args.match:
-        entries = [e for e in entries if args.match in e["path"]]
-    entries = entries[args.start:args.stop]
+    entries = select(_obs_entries(), args)
     bad = 0
     with tempfile.TemporaryDirectory(dir=args.tmp) as work:
-        if args.start == 0 and not args.match:
+        if args.start == 0 and not args.match and not args.added:
             rnx = th.make_rinex402_fixture()
             code, err, crx, lone = run_rnx2crx(exe, rnx, work)
             ours = hatanaka.rnx_to_crx(rnx, program="rinexcore fixture", date=th.DATE)
@@ -594,6 +594,8 @@ def main(argv=None):
     ap.add_argument("--start", type=int, default=0)
     ap.add_argument("--stop", type=int, default=None)
     ap.add_argument("--match", default="")
+    ap.add_argument("--added", default="", help="only manifest files with this 'added' tag (Q0b: the QC "
+                    "additions, merged into the archives); 'none' for the converter's 480 files")
     ap.add_argument("--file", default="")
     ap.add_argument("--out", default="", help="rnx2crx: write the archive here (chunked runs)")
     ap.add_argument("--tmp", default=None, help="directory for temporary files")

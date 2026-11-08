@@ -36,6 +36,7 @@ def _num(text):
     return Decimal(t)
 
 from rinexcore.spec import obsheader
+from rinexcore.glonass import format_glonass_slots, parse_glonass_slots  # (moved in Q0b: PLAN §3.9)
 
 from . import codemap
 
@@ -2678,38 +2679,6 @@ def _phase_lines(s, code, value, sats):
         else:
             head = " " * 18
         out.append(HeaderRecord("SYS / PHASE SHIFT", head + "".join(f" {x}" for x in chunk)))
-    return out
-
-
-def parse_glonass_slots(records):
-    """{'R01': fcn} from GLONASS SLOT / FRQ # records (format I3,1X,8(A1,I2.2,1X,I2,1X):
-    rinex305.txt Table A2). Each entry must sit in its columns: an event's record is not
-    checked by the validator, and one a column off read 'R02-4' as channel +4 (round 25)."""
-    out = {}
-    for r in records:
-        c = r.content.ljust(60)
-        for k in range(8):
-            item = c[4 + 7 * k:4 + 7 * k + 7]
-            if not item.strip():
-                continue
-            sat, sep, fr, end = item[0:3], item[3], item[4:6], item[6]
-            num = sat[1:3].strip()
-            if sat[0] != "R" or not num.isdigit() or sep != " " or end != " " \
-                    or not re.fullmatch(r" ?-?\d|-?\d\d", fr):
-                raise CorruptError(f"bad GLONASS SLOT / FRQ # entry {item!r} (A1,I2.2,1X,I2,1X)",
-                                   line=r.lineno, rule="HDR.GLOSLOT")
-            out[f"R{int(num):02d}"] = int(fr)
-    return out
-
-
-def format_glonass_slots(fcn):
-    sats = sorted(fcn)
-    out = []
-    for k in range(0, max(1, len(sats)), 8):
-        chunk = sats[k:k + 8]
-        head = f"{len(sats):3d} " if k == 0 else " " * 4
-        out.append(HeaderRecord("GLONASS SLOT / FRQ #",
-                                head + "".join(f"{s} {fcn[s]:2d} " for s in chunk)))
     return out
 
 

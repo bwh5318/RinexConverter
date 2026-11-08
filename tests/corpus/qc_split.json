@@ -1,0 +1,6661 @@
+{
+ "_doc": "Frozen station split for rinexqc calibration and validation (docs/QC_METRICS.md §8; tools/qc_split.py). Calibration code reads only calibration files; acceptance numbers come from the held-out half after the thresholds are frozen; files added to the corpus after the freeze join neither half.",
+ "rule": "qc-split/1",
+ "salt": "qc-split/1:",
+ "manifest_sha256": "72ae640d2e6215ca63204c1e880e45530c7801ace6f116bed294ed94b08721d4",
+ "totals": {
+  "calibration": {
+   "files": 232,
+   "stations": 130
+  },
+  "held-out": {
+   "files": 231,
+   "stations": 131
+  }
+ },
+ "stations": {
+  "ABMF": "held-out",
+  "ABPO": "calibration",
+  "AC23": "held-out",
+  "AC24": "calibration",
+  "ACRG": "calibration",
+  "ACSO": "held-out",
+  "ADE3": "held-out",
+  "ADE4": "held-out",
+  "ADIS": "calibration",
+  "AGGO": "calibration",
+  "AIRA": "calibration",
+  "AJAC": "calibration",
+  "AL2H": "calibration",
+  "ALAC": "held-out",
+  "ALB4": "held-out",
+  "ALBH": "held-out",
+  "ALG2": "held-out",
+  "ALG3": "held-out",
+  "ALGO": "calibration",
+  "ALIC": "held-out",
+  "ALRT": "held-out",
+  "AMC4": "held-out",
+  "ANK2": "held-out",
+  "ANKR": "held-out",
+  "ANTF": "held-out",
+  "APO1": "calibration",
+  "AREQ": "calibration",
+  "ARHT": "held-out",
+  "ARUC": "calibration",
+  "ASC1": "held-out",
+  "ASCG": "calibration",
+  "AUCK": "held-out",
+  "BADG": "held-out",
+  "BAHR": "calibration",
+  "BAIE": "calibration",
+  "BAKE": "held-out",
+  "BAKO": "held-out",
+  "BAUT": "calibration",
+  "BCOV": "calibration",
+  "BHPL": "calibration",
+  "BHR3": "held-out",
+  "BHR4": "calibration",
+  "BIK0": "held-out",
+  "BILL": "calibration",
+  "BJNM": "calibration",
+  "BLYT": "calibration",
+  "BNEU": "calibration",
+  "BOGI": "calibration",
+  "BOGT": "calibration",
+  "BOMJ": "held-out",
+  "BOR1": "calibration",
+  "BRAZ": "calibration",
+  "BREW": "calibration",
+  "BRMG": "calibration",
+  "BRUS": "calibration",
+  "BRUX": "calibration",
+  "BSHM": "held-out",
+  "BUCU": "calibration",
+  "BUE1": "calibration",
+  "BZR2": "calibration",
+  "BZRG": "calibration",
+  "CACE": "calibration",
+  "CAGL": "held-out",
+  "CAGZ": "held-out",
+  "CANT": "calibration",
+  "CASA": "held-out",
+  "CCJM": "held-out",
+  "CEBR": "held-out",
+  "CHAN": "held-out",
+  "CHOF": "calibration",
+  "CHUM": "calibration",
+  "CHUR": "calibration",
+  "CHWK": "held-out",
+  "CIBG": "held-out",
+  "CKIS": "held-out",
+  "CMP9": "held-out",
+  "CMUM": "calibration",
+  "CONZ": "held-out",
+  "COYQ": "calibration",
+  "CRAR": "held-out",
+  "CRO1": "held-out",
+  "CUIB": "calibration",
+  "CUSV": "calibration",
+  "DAE2": "calibration",
+  "DAEJ": "calibration",
+  "DGAV": "held-out",
+  "DLF1": "held-out",
+  "DRA3": "held-out",
+  "DRA4": "held-out",
+  "DRAG": "held-out",
+  "DRAO": "calibration",
+  "DRDN": "held-out",
+  "DUBO": "held-out",
+  "DUBR": "calibration",
+  "DUM1": "calibration",
+  "DUMG": "held-out",
+  "DWH1": "held-out",
+  "EBRE": "calibration",
+  "EIL3": "calibration",
+  "EIL4": "calibration",
+  "EISL": "calibration",
+  "ELBA": "held-out",
+  "ES13": "calibration",
+  "ES14": "calibration",
+  "ES17": "calibration",
+  "ESOC": "held-out",
+  "EUR2": "held-out",
+  "FRDN": "calibration",
+  "FRTZ": "held-out",
+  "FTNA": "held-out",
+  "GAMB": "calibration",
+  "GANP": "calibration",
+  "GLSV": "held-out",
+  "GODN": "calibration",
+  "GOL2": "held-out",
+  "GOLD": "calibration",
+  "GOP6": "held-out",
+  "GOUG": "held-out",
+  "GRAC": "held-out",
+  "HARV": "held-out",
+  "HERS": "held-out",
+  "HERT": "held-out",
+  "HKSL": "calibration",
+  "HKWS": "held-out",
+  "HOFN": "held-out",
+  "HOLB": "held-out",
+  "HOLP": "held-out",
+  "HRAG": "calibration",
+  "HRM1": "calibration",
+  "HYDE": "held-out",
+  "IMPZ": "calibration",
+  "INEG": "calibration",
+  "INVK": "held-out",
+  "IRKJ": "held-out",
+  "ISHI": "held-out",
+  "ISTA": "calibration",
+  "JOZE": "held-out",
+  "KAT1": "calibration",
+  "KELY": "calibration",
+  "KERG": "calibration",
+  "KHAR": "calibration",
+  "KIR8": "held-out",
+  "KIRU": "calibration",
+  "KIT3": "calibration",
+  "KLSQ": "calibration",
+  "KMNM": "calibration",
+  "KOKV": "held-out",
+  "KOS1": "held-out",
+  "KOUR": "calibration",
+  "KSU1": "calibration",
+  "KUUJ": "calibration",
+  "KZN2": "calibration",
+  "LAMA": "calibration",
+  "LHAZ": "held-out",
+  "LICC": "held-out",
+  "LLAG": "held-out",
+  "LPGS": "calibration",
+  "MAG0": "held-out",
+  "MAJU": "calibration",
+  "MAL2": "calibration",
+  "MANA": "held-out",
+  "MAO0": "held-out",
+  "MAR6": "calibration",
+  "MARA": "held-out",
+  "MAS1": "held-out",
+  "MDVJ": "calibration",
+  "MELI": "held-out",
+  "MET3": "held-out",
+  "METS": "held-out",
+  "METZ": "held-out",
+  "MGUE": "held-out",
+  "MIZU": "calibration",
+  "MOBS": "calibration",
+  "MQZG": "calibration",
+  "MR6G": "calibration",
+  "MTKA": "held-out",
+  "MTV1": "calibration",
+  "MYVA": "calibration",
+  "NAIN": "held-out",
+  "NCKU": "held-out",
+  "NICO": "calibration",
+  "NIST": "held-out",
+  "NKAY": "held-out",
+  "NNOR": "held-out",
+  "NOVM": "calibration",
+  "NRC1": "calibration",
+  "NRL1": "calibration",
+  "NVSK": "held-out",
+  "NYA2": "held-out",
+  "OHI2": "calibration",
+  "OHI3": "held-out",
+  "ORID": "held-out",
+  "OSN4": "held-out",
+  "OUS2": "calibration",
+  "P043": "calibration",
+  "P051": "held-out",
+  "P053": "held-out",
+  "P389": "held-out",
+  "P779": "held-out",
+  "P802": "calibration",
+  "PAD1": "calibration",
+  "PADO": "held-out",
+  "PODG": "calibration",
+  "POLV": "held-out",
+  "POTS": "held-out",
+  "PRD2": "calibration",
+  "PRDS": "held-out",
+  "PRE1": "held-out",
+  "PRE3": "held-out",
+  "PTAL": "held-out",
+  "PTRF": "calibration",
+  "QAQ1": "calibration",
+  "QIKI": "held-out",
+  "QUIN": "calibration",
+  "RDSD": "calibration",
+  "REDU": "calibration",
+  "RESO": "held-out",
+  "REYK": "calibration",
+  "RIO2": "calibration",
+  "SCH2": "calibration",
+  "SELE": "held-out",
+  "SFER": "calibration",
+  "SHE2": "calibration",
+  "SIN0": "held-out",
+  "SOFI": "held-out",
+  "SPTU": "held-out",
+  "STJ3": "held-out",
+  "STK2": "held-out",
+  "SULP": "calibration",
+  "SVTL": "calibration",
+  "TAHB": "held-out",
+  "TAKL": "calibration",
+  "TCMS": "held-out",
+  "TEJA": "calibration",
+  "TOAY": "held-out",
+  "TRO1": "held-out",
+  "TSK2": "calibration",
+  "TSKB": "calibration",
+  "TUBI": "held-out",
+  "UCLU": "held-out",
+  "UNBD": "calibration",
+  "UNBJ": "calibration",
+  "UNFE": "held-out",
+  "URAL": "calibration",
+  "URUM": "held-out",
+  "USN9": "held-out",
+  "USNA": "held-out",
+  "USP1": "calibration",
+  "UTQI": "calibration",
+  "UZHL": "held-out",
+  "VALD": "held-out",
+  "VESL": "calibration",
+  "VILL": "held-out",
+  "WARK": "calibration",
+  "WDC1": "calibration",
+  "WES2": "calibration",
+  "WGTN": "calibration",
+  "WIND": "calibration",
+  "WSRT": "held-out",
+  "WUHN": "held-out",
+  "ZIM2": "calibration"
+ },
+ "files": {
+  "obs/v2.00/algo1800.98d.Z": {
+   "half": "calibration",
+   "station": "ALGO",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "ROGUE",
+   "receiver": "ROGUE SNR-8000",
+   "systems": "G",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.00/alic1800.98o.Z": {
+   "half": "held-out",
+   "station": "ALIC",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "ROGUE",
+   "receiver": "ROGUE SNR-8100",
+   "systems": "G",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.00/ankr1800.03d.Z": {
+   "half": "held-out",
+   "station": "ANKR",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "AOA",
+   "receiver": "AOA SNR-8000 ACT",
+   "systems": "G",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.00/bako1800.98d.Z": {
+   "half": "held-out",
+   "station": "BAKO",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "TRIMBLE",
+   "receiver": "TRIMBLE 4000SSE",
+   "systems": "G",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.00/bogi1800.10d.Z": {
+   "half": "calibration",
+   "station": "BOGI",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "JAVAD",
+   "receiver": "JAVAD TRE_G3T DELTA",
+   "systems": "GR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.00/brus1800.98d.Z": {
+   "half": "calibration",
+   "station": "BRUS",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "ROGUE",
+   "receiver": "ROGUE SNR-12 RM",
+   "systems": "G",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.00/cagl1800.98d.Z": {
+   "half": "held-out",
+   "station": "CAGL",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "ROGUE",
+   "receiver": "ROGUE SNR-8100",
+   "systems": "G",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.00/cagz1800.03d.Z": {
+   "half": "held-out",
+   "station": "CAGZ",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "JPS",
+   "receiver": "JPS EUROCARD",
+   "systems": "GR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.00/conz1800.03d.Z": {
+   "half": "held-out",
+   "station": "CONZ",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "JPS",
+   "receiver": "JPS LEGACY",
+   "systems": "GR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.00/dubr1800.10d.Z": {
+   "half": "calibration",
+   "station": "DUBR",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "TRIMBLE",
+   "receiver": "TRIMBLE NETR5",
+   "systems": "GR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.00/dum11800.98o.Z": {
+   "half": "calibration",
+   "station": "DUM1",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "ASHTECH",
+   "receiver": "ASHTECH Z-XII3",
+   "systems": "G",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.00/ebre1800.98d.Z": {
+   "half": "calibration",
+   "station": "EBRE",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "TRIMBLE",
+   "receiver": "TRIMBLE 4000SSI",
+   "systems": "G",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.00/ebre1800.98o.Z": {
+   "half": "calibration",
+   "station": "EBRE",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "TRIMBLE",
+   "receiver": "TRIMBLE 4000SSI",
+   "systems": "G",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.00/goug1800.03d.Z": {
+   "half": "held-out",
+   "station": "GOUG",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "TRIMBLE",
+   "receiver": "TRIMBLE 4000SSI",
+   "systems": "G",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.00/hers1800.03d.Z": {
+   "half": "held-out",
+   "station": "HERS",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "ASHTECH",
+   "receiver": "ASHTECH Z-XII3",
+   "systems": "G",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.00/hert1800.17d.Z": {
+   "half": "held-out",
+   "station": "HERT",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "LEICA",
+   "receiver": "LEICA GRX1200GGPRO",
+   "systems": "GR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.00/hofn1800.98d.Z": {
+   "half": "held-out",
+   "station": "HOFN",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "TRIMBLE",
+   "receiver": "TRIMBLE 4000SSI",
+   "systems": "G",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.00/irkj1800.23d.gz": {
+   "half": "held-out",
+   "station": "IRKJ",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "JPS",
+   "receiver": "JPS LEGACY",
+   "systems": "GR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.00/irkj2740.26d.gz": {
+   "half": "held-out",
+   "station": "IRKJ",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "JAVAD",
+   "receiver": "JAVAD TRE_G3TH SIGMA",
+   "systems": "EGR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.00/kerg1800.98d.Z": {
+   "half": "calibration",
+   "station": "KERG",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "ROGUE",
+   "receiver": "ROGUE SNR-8C",
+   "systems": "G",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.00/lama1800.10d.Z": {
+   "half": "calibration",
+   "station": "LAMA",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "LEICA",
+   "receiver": "LEICA GRX1200GGPRO",
+   "systems": "GR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.00/mag01800.98d.Z": {
+   "half": "held-out",
+   "station": "MAG0",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "ASHTECH",
+   "receiver": "ASHTECH Z-XII3",
+   "systems": "G",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.00/mdvj1800.10d.Z": {
+   "half": "calibration",
+   "station": "MDVJ",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "TPS",
+   "receiver": "TPS NETG3",
+   "systems": "GR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.00/mdvj1800.15d.Z": {
+   "half": "calibration",
+   "station": "MDVJ",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "TPS",
+   "receiver": "TPS NETG3",
+   "systems": "GR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.00/mdvj1800.23d.gz": {
+   "half": "calibration",
+   "station": "MDVJ",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "TPS",
+   "receiver": "TPS NETG3",
+   "systems": "GR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.00/mr6g1800.03d.Z": {
+   "half": "calibration",
+   "station": "MR6G",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "JPS",
+   "receiver": "JPS LEGACY",
+   "systems": "GR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.00/mtka1800.10d.Z": {
+   "half": "held-out",
+   "station": "MTKA",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "ASHTECH",
+   "receiver": "ASHTECH Z18",
+   "systems": "GR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.00/novm1800.17d.Z": {
+   "half": "calibration",
+   "station": "NOVM",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "JPS",
+   "receiver": "JPS LEGACY",
+   "systems": "GR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.00/novm2740.26d.gz": {
+   "half": "calibration",
+   "station": "NOVM",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "JPS",
+   "receiver": "JPS LEGACY",
+   "systems": "GR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.00/ohi21800.03d.Z": {
+   "half": "calibration",
+   "station": "OHI2",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "AOA",
+   "receiver": "AOA SNR-8000 ACT",
+   "systems": "G",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.00/ohi31800.03d.Z": {
+   "half": "held-out",
+   "station": "OHI3",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "ASHTECH",
+   "receiver": "ASHTECH Z18",
+   "systems": "GR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.00/ous21800.03d.Z": {
+   "half": "calibration",
+   "station": "OUS2",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "AOA",
+   "receiver": "AOA BENCHMARK ACT",
+   "systems": "G",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.00/tcms1800.10d.Z": {
+   "half": "held-out",
+   "station": "TCMS",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "LEICA",
+   "receiver": "LEICA RS500",
+   "systems": "G",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.00/tubi1800.03d.gz": {
+   "half": "held-out",
+   "station": "TUBI",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "TRIMBLE",
+   "receiver": "TRIMBLE 4700",
+   "systems": "G",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.00/unfe1800.10d.Z": {
+   "half": "held-out",
+   "station": "UNFE",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "ASHTECH",
+   "receiver": "ASHTECH Z18",
+   "systems": "GR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.10/asc11800.03d.Z": {
+   "half": "held-out",
+   "station": "ASC1",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "AOA",
+   "receiver": "AOA SNR-8000 ACT",
+   "systems": "G",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.10/bahr1800.03d.Z": {
+   "half": "calibration",
+   "station": "BAHR",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "ASHTECH",
+   "receiver": "ASHTECH Z-XII3",
+   "systems": "G",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.10/bake1800.03d.Z": {
+   "half": "held-out",
+   "station": "BAKE",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "AOA",
+   "receiver": "AOA BENCHMARK ACT",
+   "systems": "G",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.10/casa1800.03d.Z": {
+   "half": "held-out",
+   "station": "CASA",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "ROGUE",
+   "receiver": "ROGUE SNR-8000",
+   "systems": "G",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.10/ccjm1800.03d.Z": {
+   "half": "held-out",
+   "station": "CCJM",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "TRIMBLE",
+   "receiver": "TRIMBLE 5700",
+   "systems": "G",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.10/ccjm1800.98d.Z": {
+   "half": "held-out",
+   "station": "CCJM",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "TOPCON",
+   "receiver": "TOPCON GP-R1DY",
+   "systems": "G",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.10/crar1800.03d.Z": {
+   "half": "held-out",
+   "station": "CRAR",
+   "cadence": "2-15 s",
+   "version": "2.x",
+   "maker": "TPS",
+   "receiver": "TPS LEGACY",
+   "systems": "GR",
+   "delta_s": 15.0,
+   "read": "default"
+  },
+  "obs/v2.10/crar1800.10d.Z": {
+   "half": "held-out",
+   "station": "CRAR",
+   "cadence": "2-15 s",
+   "version": "2.x",
+   "maker": "TPS",
+   "receiver": "TPS ODYSSEY_E",
+   "systems": "GR",
+   "delta_s": 15.0,
+   "read": "default"
+  },
+  "obs/v2.10/dwh11800.03d.Z": {
+   "half": "held-out",
+   "station": "DWH1",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "JPS",
+   "receiver": "JPS LEGACY",
+   "systems": "GRS",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.10/ebre1800.03d.Z": {
+   "half": "calibration",
+   "station": "EBRE",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "TRIMBLE",
+   "receiver": "TRIMBLE 4000SSI",
+   "systems": "G",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.10/ebre1800.10d.Z": {
+   "half": "calibration",
+   "station": "EBRE",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "TRIMBLE",
+   "receiver": "TRIMBLE NETRS",
+   "systems": "G",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.10/eisl1800.03d.Z": {
+   "half": "calibration",
+   "station": "EISL",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "ASHTECH",
+   "receiver": "ASHTECH UZ-12",
+   "systems": "G",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.10/hrm11800.03d.Z": {
+   "half": "calibration",
+   "station": "HRM1",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "ZY12",
+   "receiver": "ZY12",
+   "systems": "G",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.10/joze1800.10d.Z": {
+   "half": "held-out",
+   "station": "JOZE",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "TRIMBLE",
+   "receiver": "TRIMBLE 4000SSI",
+   "systems": "G",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.10/mets1800.10d.Z": {
+   "half": "held-out",
+   "station": "METS",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "ASHTECH",
+   "receiver": "ASHTECH Z-XII3",
+   "systems": "G",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.10/metz1800.10d.Z": {
+   "half": "held-out",
+   "station": "METZ",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "JPS",
+   "receiver": "JPS EUROCARD",
+   "systems": "GR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.10/nist1800.15d.Z": {
+   "half": "held-out",
+   "station": "NIST",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "NOV",
+   "receiver": "NOV OEM4-G2",
+   "systems": "G",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.10/nrc11800.03d.Z": {
+   "half": "calibration",
+   "station": "NRC1",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "AOA",
+   "receiver": "AOA SNR-12 ACT",
+   "systems": "G",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.10/nrl11800.10d.Z": {
+   "half": "calibration",
+   "station": "NRL1",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "ASHTECH",
+   "receiver": "ASHTECH Z-XII3T",
+   "systems": "G",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.10/podg1800.03d.Z": {
+   "half": "calibration",
+   "station": "PODG",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "TRIMBLE",
+   "receiver": "TRIMBLE 4000SSE",
+   "systems": "G",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.10/polv1800.03d.Z": {
+   "half": "held-out",
+   "station": "POLV",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "TRIMBLE",
+   "receiver": "TRIMBLE 4700",
+   "systems": "G",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.10/pre11800.03d.Z": {
+   "half": "held-out",
+   "station": "PRE1",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "ZY12",
+   "receiver": "ZY12",
+   "systems": "G",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.10/quin1800.03d.Z": {
+   "half": "calibration",
+   "station": "QUIN",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "ROGUE",
+   "receiver": "ROGUE SNR-8000",
+   "systems": "G",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.10/sele1800.03d.Z": {
+   "half": "held-out",
+   "station": "SELE",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "ROGUE",
+   "receiver": "ROGUE SNR-8000",
+   "systems": "G",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.10/sulp1800.10d.Z": {
+   "half": "calibration",
+   "station": "SULP",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "TRIMBLE",
+   "receiver": "TRIMBLE 4700",
+   "systems": "G",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.10/takl1800.03d.Z": {
+   "half": "calibration",
+   "station": "TAKL",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "LEICA",
+   "receiver": "LEICA CRS1000",
+   "systems": "G",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.10/uclu1800.03d.Z": {
+   "half": "held-out",
+   "station": "UCLU",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "LEICA",
+   "receiver": "LEICA CRS1000",
+   "systems": "G",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.10/usna1800.03d.Z": {
+   "half": "held-out",
+   "station": "USNA",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "ROGUE",
+   "receiver": "ROGUE SNR-8000",
+   "systems": "G",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.10/wdc11800.03d.Z": {
+   "half": "calibration",
+   "station": "WDC1",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "ZY12",
+   "receiver": "ZY12",
+   "systems": "G",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.10/wes21800.03d.Z": {
+   "half": "calibration",
+   "station": "WES2",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "ROGUE",
+   "receiver": "ROGUE SNR-8000",
+   "systems": "G",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.10/wsrt1800.10d.Z": {
+   "half": "held-out",
+   "station": "WSRT",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "AOA",
+   "receiver": "AOA SNR-12 ACT",
+   "systems": "G",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.10/wsrt1800.15d.Z": {
+   "half": "held-out",
+   "station": "WSRT",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "AOA",
+   "receiver": "AOA SNR-12 ACT",
+   "systems": "G",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.11/abpo1800.10d.Z": {
+   "half": "calibration",
+   "station": "ABPO",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "ASHTECH",
+   "receiver": "ASHTECH UZ-12",
+   "systems": "G",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.11/abpo1800.15d.Z": {
+   "half": "calibration",
+   "station": "ABPO",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "ASHTECH",
+   "receiver": "ASHTECH UZ-12",
+   "systems": "G",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.11/abpo1800.20d.Z": {
+   "half": "calibration",
+   "station": "ABPO",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX5",
+   "systems": "EGR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.11/ade32740.26d.gz": {
+   "half": "held-out",
+   "station": "ADE3",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "NOV",
+   "receiver": "NOV OEM6",
+   "systems": "G",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.11/ade42740.26d.gz": {
+   "half": "held-out",
+   "station": "ADE4",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "NOV",
+   "receiver": "NOV OEM6",
+   "systems": "G",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.11/ajac1800.15d.Z": {
+   "half": "calibration",
+   "station": "AJAC",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "LEICA",
+   "receiver": "LEICA GR25",
+   "systems": "GR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.11/albh1800.10d.Z": {
+   "half": "held-out",
+   "station": "ALBH",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "AOA",
+   "receiver": "AOA BENCHMARK ACT",
+   "systems": "G",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.11/alg21800.15d.Z": {
+   "half": "held-out",
+   "station": "ALG2",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "TPS",
+   "receiver": "TPS NET-G3A",
+   "systems": "GR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.11/auck1800.10d.Z": {
+   "half": "held-out",
+   "station": "AUCK",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "TRIMBLE",
+   "receiver": "TRIMBLE NETRS",
+   "systems": "G",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.11/baie1800.10d.Z": {
+   "half": "calibration",
+   "station": "BAIE",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "AOA",
+   "receiver": "AOA BENCHMARK ACT",
+   "systems": "G",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.11/baie274a.26d.gz": {
+   "half": "calibration",
+   "station": "BAIE",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "TPS",
+   "receiver": "TPS NET-G5",
+   "systems": "GR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.11/bake1800.17d.Z": {
+   "half": "held-out",
+   "station": "BAKE",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "TPS",
+   "receiver": "TPS NET-G3A",
+   "systems": "GR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.11/bcov1800.10d.Z": {
+   "half": "calibration",
+   "station": "BCOV",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "LEICA",
+   "receiver": "LEICA GRX1200PRO",
+   "systems": "G",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.11/bhr31800.20d.Z": {
+   "half": "held-out",
+   "station": "BHR3",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "ITT",
+   "receiver": "ITT 3750300",
+   "systems": "G",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.11/bhr41800.23d.gz": {
+   "half": "calibration",
+   "station": "BHR4",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "NOV",
+   "receiver": "NOV OEM6",
+   "systems": "G",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.11/bjnm1800.20d.Z": {
+   "half": "calibration",
+   "station": "BJNM",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX3ETR",
+   "systems": "EGR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.11/bogi1800.15d.Z": {
+   "half": "calibration",
+   "station": "BOGI",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "JAVAD",
+   "receiver": "JAVAD TRE_G3T DELTA",
+   "systems": "EGR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.11/bomj1800.98d.Z": {
+   "half": "held-out",
+   "station": "BOMJ",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "TRIMBLE",
+   "receiver": "TRIMBLE 4000SSI",
+   "systems": "G",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.11/bshm1800.15d.Z": {
+   "half": "held-out",
+   "station": "BSHM",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "JAVAD",
+   "receiver": "JAVAD TRE_G3TH DELTA",
+   "systems": "EGR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.11/bucu1800.15d.Z": {
+   "half": "calibration",
+   "station": "BUCU",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "LEICA",
+   "receiver": "LEICA GRX1200GGPRO",
+   "systems": "GR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.11/bue11800.10d.Z": {
+   "half": "calibration",
+   "station": "BUE1",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "ASHTECH",
+   "receiver": "ASHTECH Z-XII3",
+   "systems": "G",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.11/bzrg1800.10d.Z": {
+   "half": "calibration",
+   "station": "BZRG",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "LEICA",
+   "receiver": "LEICA GRX1200GGPRO",
+   "systems": "GR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.11/chan274a00.26d.gz": {
+   "half": "held-out",
+   "station": "CHAN",
+   "cadence": "1 s",
+   "version": "2.x",
+   "maker": "ASHTECH",
+   "receiver": "ASHTECH UZ-12",
+   "systems": "G",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v2.11/chum274a.26d.gz": {
+   "half": "calibration",
+   "station": "CHUM",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "TRIMBLE",
+   "receiver": "TRIMBLE NETRS",
+   "systems": "G",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.11/cuib1800.98o.Z": {
+   "half": "calibration",
+   "station": "CUIB",
+   "cadence": "2-15 s",
+   "version": "2.x",
+   "maker": "TRIMBLE",
+   "receiver": "TRIMBLE 4000SSI",
+   "systems": "G",
+   "delta_s": 15.0,
+   "read": "default"
+  },
+  "obs/v2.11/dgav1800.10d.Z": {
+   "half": "held-out",
+   "station": "DGAV",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "JPS",
+   "receiver": "JPS EGGDT",
+   "systems": "GR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.11/drag2740.26d.gz": {
+   "half": "held-out",
+   "station": "DRAG",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "JAVAD",
+   "receiver": "JAVAD TRE_3 DELTA",
+   "systems": "GR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.11/eil31800.17d.Z": {
+   "half": "calibration",
+   "station": "EIL3",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "ITT",
+   "receiver": "ITT 3750300",
+   "systems": "G",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.11/eil42740.26d.gz": {
+   "half": "calibration",
+   "station": "EIL4",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "NOV",
+   "receiver": "NOV OEM6",
+   "systems": "G",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.11/frdn274a00.26d.gz": {
+   "half": "calibration",
+   "station": "FRDN",
+   "cadence": "1 s",
+   "version": "2.x",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX5",
+   "systems": "GR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v2.11/ganp1800.10d.Z": {
+   "half": "calibration",
+   "station": "GANP",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "TRIMBLE",
+   "receiver": "TRIMBLE NETR8",
+   "systems": "GR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.11/glsv1800.10d.Z": {
+   "half": "held-out",
+   "station": "GLSV",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "NOV",
+   "receiver": "NOV OEMV3",
+   "systems": "GR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.11/glsv1800.17d.Z": {
+   "half": "held-out",
+   "station": "GLSV",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "NOV",
+   "receiver": "NOV OEMV3",
+   "systems": "GR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.11/gol2274a.26d.gz": {
+   "half": "held-out",
+   "station": "GOL2",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "ASHTECH",
+   "receiver": "ASHTECH UZ-12",
+   "systems": "G",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.11/harv1800.10d.Z": {
+   "half": "held-out",
+   "station": "HARV",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "AOA",
+   "receiver": "AOA SNR-8000 ACT",
+   "systems": "G",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.11/holb274a00.26d.gz": {
+   "half": "held-out",
+   "station": "HOLB",
+   "cadence": "1 s",
+   "version": "2.x",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX5",
+   "systems": "EGR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v2.11/hyde2740.26d.gz": {
+   "half": "held-out",
+   "station": "HYDE",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "LEICA",
+   "receiver": "LEICA GRX1200GGPRO",
+   "systems": "GR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.11/impz1800.03d.Z": {
+   "half": "calibration",
+   "station": "IMPZ",
+   "cadence": "2-15 s",
+   "version": "2.x",
+   "maker": "TRIMBLE",
+   "receiver": "TRIMBLE 4000SSI",
+   "systems": "G",
+   "delta_s": 15.0,
+   "read": "default"
+  },
+  "obs/v2.11/kat11800.17d.Z": {
+   "half": "calibration",
+   "station": "KAT1",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX5",
+   "systems": "EGR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.11/khar1800.15d.Z": {
+   "half": "calibration",
+   "station": "KHAR",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "NOV",
+   "receiver": "NOV OEMV3",
+   "systems": "GR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.11/klsq2740.26d.gz": {
+   "half": "calibration",
+   "station": "KLSQ",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX5",
+   "systems": "EGR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.11/kour1800.10d.Z": {
+   "half": "calibration",
+   "station": "KOUR",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "JPS",
+   "receiver": "JPS LEGACY",
+   "systems": "GR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.11/kuuj1800.10d.Z": {
+   "half": "calibration",
+   "station": "KUUJ",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "AOA",
+   "receiver": "AOA BENCHMARK ACT",
+   "systems": "G",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.11/lhaz1800.15d.Z": {
+   "half": "held-out",
+   "station": "LHAZ",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "TPS",
+   "receiver": "TPS E_GGD",
+   "systems": "GR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.11/mar61800.10d.Z": {
+   "half": "calibration",
+   "station": "MAR6",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "JPS",
+   "receiver": "JPS E_GGD",
+   "systems": "GR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.11/mara1800.98d.Z": {
+   "half": "held-out",
+   "station": "MARA",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "LEICA",
+   "receiver": "LEICA SR9500",
+   "systems": "G",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.11/mqzg1800.03d.Z": {
+   "half": "calibration",
+   "station": "MQZG",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "ASHTECH",
+   "receiver": "ASHTECH Z-XII3",
+   "systems": "G",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.11/mtv11800.17d.Z": {
+   "half": "calibration",
+   "station": "MTV1",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "ITT",
+   "receiver": "ITT 3750300",
+   "systems": "G",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.11/nnor1800.17d.Z": {
+   "half": "held-out",
+   "station": "NNOR",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX4",
+   "systems": "GR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.11/nrc11800.10d.Z": {
+   "half": "calibration",
+   "station": "NRC1",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "ASHTECH",
+   "receiver": "ASHTECH Z-XII3T",
+   "systems": "G",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.11/osn41800.17d.Z": {
+   "half": "held-out",
+   "station": "OSN4",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "ITT",
+   "receiver": "ITT 3750300",
+   "systems": "G",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.11/pre31800.17d.Z": {
+   "half": "held-out",
+   "station": "PRE3",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "ITT",
+   "receiver": "ITT 3750300",
+   "systems": "G",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.11/ptal274a00.26d.gz": {
+   "half": "held-out",
+   "station": "PTAL",
+   "cadence": "1 s",
+   "version": "2.x",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX5",
+   "systems": "EGR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v2.11/ptrf274a00.26d.gz": {
+   "half": "calibration",
+   "station": "PTRF",
+   "cadence": "1 s",
+   "version": "2.x",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX5",
+   "systems": "EGR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v2.11/qaq12740.26d.gz": {
+   "half": "calibration",
+   "station": "QAQ1",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX5",
+   "systems": "EGR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.11/stj31800.17d.Z": {
+   "half": "held-out",
+   "station": "STJ3",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX4TR",
+   "systems": "EGRS",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.11/svtl274a.26d.gz": {
+   "half": "calibration",
+   "station": "SVTL",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "JAVAD",
+   "receiver": "JAVAD TRE_3 DELTA",
+   "systems": "EGR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.11/tahb274a00.26d.gz": {
+   "half": "held-out",
+   "station": "TAHB",
+   "cadence": "1 s",
+   "version": "2.x",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX5",
+   "systems": "EGR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v2.11/tskb1800.10d.Z": {
+   "half": "calibration",
+   "station": "TSKB",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "AOA",
+   "receiver": "AOA BENCHMARK ACT",
+   "systems": "G",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.11/unbj2740.26d.gz": {
+   "half": "calibration",
+   "station": "UNBJ",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "TPS",
+   "receiver": "TPS NETG3",
+   "systems": "GRS",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.11/urum1800.10d.Z": {
+   "half": "held-out",
+   "station": "URUM",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "TPS",
+   "receiver": "TPS NETG3",
+   "systems": "GR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.11/vesl1800.10d.Z": {
+   "half": "calibration",
+   "station": "VESL",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "TPS",
+   "receiver": "TPS GB-1000",
+   "systems": "GR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v2.11/zim22740.26d.gz": {
+   "half": "calibration",
+   "station": "ZIM2",
+   "cadence": "30 s",
+   "version": "2.x",
+   "maker": "LEICA",
+   "receiver": "LEICA GR50",
+   "systems": "EGRS",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.00/SPTU00BRA_R_20171800000_01D_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "SPTU",
+   "cadence": "30 s",
+   "version": "3.00-3.03",
+   "maker": "TRIMBLE",
+   "receiver": "TRIMBLE NETR9",
+   "systems": "CEGR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.00/STK200JPN_R_20171800000_01D_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "STK2",
+   "cadence": "30 s",
+   "version": "3.00-3.03",
+   "maker": "TRIMBLE",
+   "receiver": "TRIMBLE NETR9",
+   "systems": "EGJR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.01/KOKV00USA_R_20171800000_01D_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "KOKV",
+   "cadence": "30 s",
+   "version": "3.00-3.03",
+   "maker": "JAVAD",
+   "receiver": "JAVAD TRE_G3TH DELTA",
+   "systems": "CEGR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.01/USN900USA_R_20171800000_01D_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "USN9",
+   "cadence": "30 s",
+   "version": "3.00-3.03",
+   "maker": "NOV",
+   "receiver": "NOV OEM6",
+   "systems": "EGRS",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.01/WUHN00CHN_R_20201800000_01D_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "WUHN",
+   "cadence": "30 s",
+   "version": "3.00-3.03",
+   "maker": "TRIMBLE",
+   "receiver": "TRIMBLE NETR9",
+   "systems": "CGR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.02/ABMF00GLP_R_20151800000_01D_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "ABMF",
+   "cadence": "30 s",
+   "version": "3.00-3.03",
+   "maker": "LEICA",
+   "receiver": "LEICA GR25",
+   "systems": "CEGR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.02/AIRA00JPN_R_20261000300_01H_30S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "AIRA",
+   "cadence": "30 s",
+   "version": "3.00-3.03",
+   "maker": "TRIMBLE",
+   "receiver": "TRIMBLE ALLOY",
+   "systems": "EGJR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.02/AIRA00JPN_R_20261500600_15M_01S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "AIRA",
+   "cadence": "1 s",
+   "version": "3.00-3.03",
+   "maker": "TRIMBLE",
+   "receiver": "TRIMBLE ALLOY",
+   "systems": "EGJR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.02/AIRA00JPN_R_20261500615_15M_01S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "AIRA",
+   "cadence": "1 s",
+   "version": "3.00-3.03",
+   "maker": "TRIMBLE",
+   "receiver": "TRIMBLE ALLOY",
+   "systems": "EGJR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.02/AIRA00JPN_R_20261500630_15M_01S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "AIRA",
+   "cadence": "1 s",
+   "version": "3.00-3.03",
+   "maker": "TRIMBLE",
+   "receiver": "TRIMBLE ALLOY",
+   "systems": "EGJR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.02/AIRA00JPN_R_20261500645_15M_01S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "AIRA",
+   "cadence": "1 s",
+   "version": "3.00-3.03",
+   "maker": "TRIMBLE",
+   "receiver": "TRIMBLE ALLOY",
+   "systems": "EGJR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.02/AIRA00JPN_R_20262000300_01H_30S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "AIRA",
+   "cadence": "30 s",
+   "version": "3.00-3.03",
+   "maker": "TRIMBLE",
+   "receiver": "TRIMBLE ALLOY",
+   "systems": "EGJR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.02/AIRA00JPN_R_20262500600_15M_01S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "AIRA",
+   "cadence": "1 s",
+   "version": "3.00-3.03",
+   "maker": "TRIMBLE",
+   "receiver": "TRIMBLE ALLOY",
+   "systems": "EGJR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.02/AIRA00JPN_R_20262500615_15M_01S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "AIRA",
+   "cadence": "1 s",
+   "version": "3.00-3.03",
+   "maker": "TRIMBLE",
+   "receiver": "TRIMBLE ALLOY",
+   "systems": "EGJR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.02/AIRA00JPN_R_20262500630_15M_01S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "AIRA",
+   "cadence": "1 s",
+   "version": "3.00-3.03",
+   "maker": "TRIMBLE",
+   "receiver": "TRIMBLE ALLOY",
+   "systems": "EGJR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.02/AIRA00JPN_R_20262500645_15M_01S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "AIRA",
+   "cadence": "1 s",
+   "version": "3.00-3.03",
+   "maker": "TRIMBLE",
+   "receiver": "TRIMBLE ALLOY",
+   "systems": "EGJR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.02/AIRA00JPN_R_20263000600_15M_01S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "AIRA",
+   "cadence": "1 s",
+   "version": "3.00-3.03",
+   "maker": "TRIMBLE",
+   "receiver": "TRIMBLE ALLOY",
+   "systems": "EGJR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.02/AIRA00JPN_R_20263000615_15M_01S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "AIRA",
+   "cadence": "1 s",
+   "version": "3.00-3.03",
+   "maker": "TRIMBLE",
+   "receiver": "TRIMBLE ALLOY",
+   "systems": "EGJR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.02/AIRA00JPN_R_20263000630_15M_01S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "AIRA",
+   "cadence": "1 s",
+   "version": "3.00-3.03",
+   "maker": "TRIMBLE",
+   "receiver": "TRIMBLE ALLOY",
+   "systems": "EGJR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.02/AIRA00JPN_R_20263000645_15M_01S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "AIRA",
+   "cadence": "1 s",
+   "version": "3.00-3.03",
+   "maker": "TRIMBLE",
+   "receiver": "TRIMBLE ALLOY",
+   "systems": "EGJR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.02/BIK000KGZ_R_20151800000_01D_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "BIK0",
+   "cadence": "30 s",
+   "version": "3.00-3.03",
+   "maker": "JAVAD",
+   "receiver": "JAVAD TRE_G3TH DELTA",
+   "systems": "EGR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.02/BOR100POL_R_20171800000_01D_30S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "BOR1",
+   "cadence": "30 s",
+   "version": "3.00-3.03",
+   "maker": "TRIMBLE",
+   "receiver": "TRIMBLE NETR9",
+   "systems": "CEGJRS",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.02/BRUX00BEL_R_20151800000_01D_30S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "BRUX",
+   "cadence": "30 s",
+   "version": "3.00-3.03",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX4TR",
+   "systems": "CEGR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.02/CHOF00JPN_R_20151800000_01D_00U_MO.crx.gz": {
+   "half": "calibration",
+   "station": "CHOF",
+   "cadence": "30 s",
+   "version": "3.00-3.03",
+   "maker": "JAVAD",
+   "receiver": "JAVAD TRE_G3TH DELTA",
+   "systems": "EGJRS",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.02/CMUM00THA_R_20231800000_01D_30S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "CMUM",
+   "cadence": "30 s",
+   "version": "3.00-3.03",
+   "maker": "TRIMBLE",
+   "receiver": "TRIMBLE NETR9",
+   "systems": "CEGJR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.02/DAEJ00KOR_R_20171800000_01D_30S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "DAEJ",
+   "cadence": "30 s",
+   "version": "3.00-3.03",
+   "maker": "TRIMBLE",
+   "receiver": "TRIMBLE NETR9",
+   "systems": "CEGJR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.02/DUMG00ATA_R_20241310000_01D_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "DUMG",
+   "cadence": "30 s",
+   "version": "3.00-3.03",
+   "maker": "LEICA",
+   "receiver": "LEICA GR50",
+   "systems": "CEGJRS",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.02/DUMG00ATA_R_20241320000_01D_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "DUMG",
+   "cadence": "30 s",
+   "version": "3.00-3.03",
+   "maker": "LEICA",
+   "receiver": "LEICA GR50",
+   "systems": "CEGJRS",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.02/EBRE00ESP_R_20201800000_01D_30S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "EBRE",
+   "cadence": "30 s",
+   "version": "3.00-3.03",
+   "maker": "LEICA",
+   "receiver": "LEICA GR50",
+   "systems": "CEGR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.02/FRTZ00BRA_R_20151800000_01D_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "FRTZ",
+   "cadence": "30 s",
+   "version": "3.00-3.03",
+   "maker": "SEPT",
+   "receiver": "SEPT SSRC3",
+   "systems": "CEGRS",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.02/GRAC00FRA_R_20171800000_01D_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "GRAC",
+   "cadence": "30 s",
+   "version": "3.00-3.03",
+   "maker": "LEICA",
+   "receiver": "LEICA GR25",
+   "systems": "CEGRS",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.02/HKSL00HKG_R_20262740000_01D_30S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "HKSL",
+   "cadence": "30 s",
+   "version": "3.00-3.03",
+   "maker": "LEICA",
+   "receiver": "LEICA GR50",
+   "systems": "CEGJR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.02/HKSL00HKG_R_20262740000_01H_30S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "HKSL",
+   "cadence": "30 s",
+   "version": "3.00-3.03",
+   "maker": "LEICA",
+   "receiver": "LEICA GR50",
+   "systems": "CEGJR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.02/HKWS00HKG_R_20231800000_01D_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "HKWS",
+   "cadence": "30 s",
+   "version": "3.00-3.03",
+   "maker": "LEICA",
+   "receiver": "LEICA GR50",
+   "systems": "CEGJR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.02/HRAG00ZAF_R_20151800000_01D_00U_MO.crx.gz": {
+   "half": "calibration",
+   "station": "HRAG",
+   "cadence": "30 s",
+   "version": "3.00-3.03",
+   "maker": "JAVAD",
+   "receiver": "JAVAD TRE_G2T DELTA",
+   "systems": "EGS",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.02/ISHI00JPN_R_20201800000_01D_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "ISHI",
+   "cadence": "30 s",
+   "version": "3.00-3.03",
+   "maker": "TRIMBLE",
+   "receiver": "TRIMBLE NETR9",
+   "systems": "EGJR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.02/KMNM00TWN_S_20201800000_01D_30S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "KMNM",
+   "cadence": "30 s",
+   "version": "3.00-3.03",
+   "maker": "TRIMBLE",
+   "receiver": "TRIMBLE ALLOY",
+   "systems": "CEGJR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.02/KOUR00GUF_R_20151800000_01D_30S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "KOUR",
+   "cadence": "30 s",
+   "version": "3.00-3.03",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX4",
+   "systems": "CEGR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.02/KZN200RUS_R_20151800000_01D_00U_MO.crx.gz": {
+   "half": "calibration",
+   "station": "KZN2",
+   "cadence": "30 s",
+   "version": "3.00-3.03",
+   "maker": "TRIMBLE",
+   "receiver": "TRIMBLE NETR9",
+   "systems": "CEGJRS",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.02/LLAG00ESP_R_20151800000_01D_00U_MO.crx.gz": {
+   "half": "held-out",
+   "station": "LLAG",
+   "cadence": "30 s",
+   "version": "3.00-3.03",
+   "maker": "JAVAD",
+   "receiver": "JAVAD TRE_G2T DELTA",
+   "systems": "EGS",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.02/MAJU00MHL_R_20201800000_01D_30S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "MAJU",
+   "cadence": "30 s",
+   "version": "3.00-3.03",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX4TR",
+   "systems": "CEGJR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.02/MAS100ESP_R_20151800000_01D_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "MAS1",
+   "cadence": "30 s",
+   "version": "3.00-3.03",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX4",
+   "systems": "CEGRS",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.02/MELI00ESP_R_20171800000_01D_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "MELI",
+   "cadence": "30 s",
+   "version": "3.00-3.03",
+   "maker": "LEICA",
+   "receiver": "LEICA GR10",
+   "systems": "EGR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.02/MOBS00AUS_R_20171800000_01D_30S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "MOBS",
+   "cadence": "30 s",
+   "version": "3.00-3.03",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX4TR",
+   "systems": "CEGJR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.02/NICO00CYP_R_20151800000_01D_30S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "NICO",
+   "cadence": "30 s",
+   "version": "3.00-3.03",
+   "maker": "LEICA",
+   "receiver": "LEICA GR25",
+   "systems": "EGRS",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.02/OHI200ATA_R_20151800000_01D_30S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "OHI2",
+   "cadence": "30 s",
+   "version": "3.00-3.03",
+   "maker": "JAVAD",
+   "receiver": "JAVAD TRE_G3TH DELTA",
+   "systems": "EGRS",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.02/OHI300ATA_R_20151800000_01D_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "OHI3",
+   "cadence": "30 s",
+   "version": "3.00-3.03",
+   "maker": "LEICA",
+   "receiver": "LEICA GR25",
+   "systems": "CEGRS",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.02/REYK00ISL_R_20151800000_01D_30S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "REYK",
+   "cadence": "30 s",
+   "version": "3.00-3.03",
+   "maker": "LEICA",
+   "receiver": "LEICA GR25",
+   "systems": "CEGRS",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.02/SIN000SGP_R_20151800000_01D_00U_MO.crx.gz": {
+   "half": "held-out",
+   "station": "SIN0",
+   "cadence": "30 s",
+   "version": "3.00-3.03",
+   "maker": "JAVAD",
+   "receiver": "JAVAD TRE_G3TH DELTA",
+   "systems": "EGJRS",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.02/STJ300CAN_R_20151800000_01D_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "STJ3",
+   "cadence": "30 s",
+   "version": "3.00-3.03",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX4TR",
+   "systems": "CEGRS",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.02/STK200JPN_R_20231800000_01D_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "STK2",
+   "cadence": "30 s",
+   "version": "3.00-3.03",
+   "maker": "TRIMBLE",
+   "receiver": "TRIMBLE ALLOY",
+   "systems": "EGJR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.02/TSK200JPN_R_20262740000_15M_01S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "TSK2",
+   "cadence": "1 s",
+   "version": "3.00-3.03",
+   "maker": "TRIMBLE",
+   "receiver": "TRIMBLE ALLOY",
+   "systems": "EGJR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.02/WARK00NZL_R_20151800000_01D_30S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "WARK",
+   "cadence": "30 s",
+   "version": "3.00-3.03",
+   "maker": "TRIMBLE",
+   "receiver": "TRIMBLE NETR9",
+   "systems": "CEGR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.03/ABPO00MDG_R_20201800000_01D_30S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "ABPO",
+   "cadence": "30 s",
+   "version": "3.00-3.03",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX5",
+   "systems": "CEGJR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.03/ALB400CAN_R_20262740000_01D_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "ALB4",
+   "cadence": "30 s",
+   "version": "3.00-3.03",
+   "maker": "JAVAD",
+   "receiver": "JAVAD TRE_G3TH DELTA",
+   "systems": "EGR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.03/ALB400CAN_R_20262740000_01H_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "ALB4",
+   "cadence": "30 s",
+   "version": "3.00-3.03",
+   "maker": "JAVAD",
+   "receiver": "JAVAD TRE_G3TH DELTA",
+   "systems": "EGR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.03/ALBH00CAN_R_20262740000_15M_01S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "ALBH",
+   "cadence": "1 s",
+   "version": "3.00-3.03",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX5",
+   "systems": "EGR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.03/ALG200CAN_R_20171800000_01D_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "ALG2",
+   "cadence": "30 s",
+   "version": "3.00-3.03",
+   "maker": "TPS",
+   "receiver": "TPS NET-G3A",
+   "systems": "GR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.03/ALG300CAN_R_20241310000_01D_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "ALG3",
+   "cadence": "30 s",
+   "version": "3.00-3.03",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX5",
+   "systems": "EGR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.03/ALG300CAN_R_20241320000_01D_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "ALG3",
+   "cadence": "30 s",
+   "version": "3.00-3.03",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX5",
+   "systems": "EGR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.03/ARUC00ARM_R_20171800000_01D_30S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "ARUC",
+   "cadence": "30 s",
+   "version": "3.00-3.03",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX5",
+   "systems": "CEGJRS",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.03/AUCK00NZL_R_20171800000_01D_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "AUCK",
+   "cadence": "30 s",
+   "version": "3.00-3.03",
+   "maker": "TRIMBLE",
+   "receiver": "TRIMBLE NETR9",
+   "systems": "CEGJR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.03/BAIE00CAN_R_20261500600_15M_01S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "BAIE",
+   "cadence": "1 s",
+   "version": "3.00-3.03",
+   "maker": "TPS",
+   "receiver": "TPS NET-G5",
+   "systems": "GR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.03/BAIE00CAN_R_20261500615_15M_01S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "BAIE",
+   "cadence": "1 s",
+   "version": "3.00-3.03",
+   "maker": "TPS",
+   "receiver": "TPS NET-G5",
+   "systems": "GR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.03/BAIE00CAN_R_20261500630_15M_01S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "BAIE",
+   "cadence": "1 s",
+   "version": "3.00-3.03",
+   "maker": "TPS",
+   "receiver": "TPS NET-G5",
+   "systems": "GR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.03/BAIE00CAN_R_20261500645_15M_01S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "BAIE",
+   "cadence": "1 s",
+   "version": "3.00-3.03",
+   "maker": "TPS",
+   "receiver": "TPS NET-G5",
+   "systems": "GR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.03/BAIE00CAN_R_20262500600_15M_01S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "BAIE",
+   "cadence": "1 s",
+   "version": "3.00-3.03",
+   "maker": "TPS",
+   "receiver": "TPS NET-G5",
+   "systems": "GR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.03/BAIE00CAN_R_20262500615_15M_01S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "BAIE",
+   "cadence": "1 s",
+   "version": "3.00-3.03",
+   "maker": "TPS",
+   "receiver": "TPS NET-G5",
+   "systems": "GR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.03/BAIE00CAN_R_20262500630_15M_01S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "BAIE",
+   "cadence": "1 s",
+   "version": "3.00-3.03",
+   "maker": "TPS",
+   "receiver": "TPS NET-G5",
+   "systems": "GR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.03/BAIE00CAN_R_20262500645_15M_01S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "BAIE",
+   "cadence": "1 s",
+   "version": "3.00-3.03",
+   "maker": "TPS",
+   "receiver": "TPS NET-G5",
+   "systems": "GR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.03/BAIE00CAN_R_20262740000_01D_30S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "BAIE",
+   "cadence": "30 s",
+   "version": "3.00-3.03",
+   "maker": "TPS",
+   "receiver": "TPS NET-G5",
+   "systems": "GR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.03/BAKE00CAN_R_20201800000_01D_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "BAKE",
+   "cadence": "30 s",
+   "version": "3.00-3.03",
+   "maker": "TPS",
+   "receiver": "TPS NET-G3A",
+   "systems": "GR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.03/BAKO00IDN_R_20201800000_01D_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "BAKO",
+   "cadence": "30 s",
+   "version": "3.00-3.03",
+   "maker": "LEICA",
+   "receiver": "LEICA GR50",
+   "systems": "CEGJRS",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.03/BREW00USA_R_20201800000_01D_30S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "BREW",
+   "cadence": "30 s",
+   "version": "3.00-3.03",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX5TR",
+   "systems": "CEGJR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.03/BRUX00BEL_R_20171800000_01D_30S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "BRUX",
+   "cadence": "30 s",
+   "version": "3.00-3.03",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX4TR",
+   "systems": "CEGR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.03/CHUR00CAN_R_20231800000_01D_30S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "CHUR",
+   "cadence": "30 s",
+   "version": "3.00-3.03",
+   "maker": "TPS",
+   "receiver": "TPS NET-G3A",
+   "systems": "GR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.03/CIBG00IDN_R_20171800000_01D_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "CIBG",
+   "cadence": "30 s",
+   "version": "3.00-3.03",
+   "maker": "LEICA",
+   "receiver": "LEICA GR10",
+   "systems": "CEGJRS",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.03/CKIS00COK_R_20151800000_01D_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "CKIS",
+   "cadence": "30 s",
+   "version": "3.00-3.03",
+   "maker": "TRIMBLE",
+   "receiver": "TRIMBLE NETR9",
+   "systems": "CEGJR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.03/DLF100NLD_R_20201800000_01D_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "DLF1",
+   "cadence": "30 s",
+   "version": "3.00-3.03",
+   "maker": "TRIMBLE",
+   "receiver": "TRIMBLE NETR9",
+   "systems": "CEGJRS",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.03/DRA300CAN_R_20241310000_01D_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "DRA3",
+   "cadence": "30 s",
+   "version": "3.00-3.03",
+   "maker": "TPS",
+   "receiver": "TPS NET-G5",
+   "systems": "GR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.03/DRA300CAN_R_20241320000_01D_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "DRA3",
+   "cadence": "30 s",
+   "version": "3.00-3.03",
+   "maker": "TPS",
+   "receiver": "TPS NET-G5",
+   "systems": "GR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.03/DRA300CAN_R_20261000300_01H_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "DRA3",
+   "cadence": "30 s",
+   "version": "3.00-3.03",
+   "maker": "TPS",
+   "receiver": "TPS NET-G5",
+   "systems": "GR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.03/DRA300CAN_R_20262000300_01H_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "DRA3",
+   "cadence": "30 s",
+   "version": "3.00-3.03",
+   "maker": "TPS",
+   "receiver": "TPS NET-G5",
+   "systems": "GR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.03/DRA400CAN_R_20201800000_01D_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "DRA4",
+   "cadence": "30 s",
+   "version": "3.00-3.03",
+   "maker": "TPS",
+   "receiver": "TPS NET-G5",
+   "systems": "GR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.03/DRAO00CAN_R_20231800000_01D_30S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "DRAO",
+   "cadence": "30 s",
+   "version": "3.00-3.03",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX5",
+   "systems": "EGR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.03/DUBO00CAN_R_20262740000_15M_01S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "DUBO",
+   "cadence": "1 s",
+   "version": "3.00-3.03",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX5",
+   "systems": "EGR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.03/ELBA00ITA_R_20201800000_01D_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "ELBA",
+   "cadence": "30 s",
+   "version": "3.00-3.03",
+   "maker": "LEICA",
+   "receiver": "LEICA GR30",
+   "systems": "CEGRS",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.03/EUR200CAN_R_20262740000_15M_01S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "EUR2",
+   "cadence": "1 s",
+   "version": "3.00-3.03",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX5",
+   "systems": "EGR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.03/LHAZ00CHN_R_20201800000_01D_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "LHAZ",
+   "cadence": "30 s",
+   "version": "3.00-3.03",
+   "maker": "LEICA",
+   "receiver": "LEICA GR25",
+   "systems": "CEGR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.03/LLAG00ESP_S_20171800000_01D_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "LLAG",
+   "cadence": "30 s",
+   "version": "3.00-3.03",
+   "maker": "JAVAD",
+   "receiver": "JAVAD TRE_G2T DELTA",
+   "systems": "EGS",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.03/MET300FIN_R_20201800000_01D_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "MET3",
+   "cadence": "30 s",
+   "version": "3.00-3.03",
+   "maker": "JAVAD",
+   "receiver": "JAVAD TRE_3 DELTA",
+   "systems": "CEGRS",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.03/MYVA00ISL_R_20201800000_01D_30S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "MYVA",
+   "cadence": "30 s",
+   "version": "3.00-3.03",
+   "maker": "LEICA",
+   "receiver": "LEICA GR10",
+   "systems": "EGRS",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.03/NICO00CYP_R_20171800000_01D_30S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "NICO",
+   "cadence": "30 s",
+   "version": "3.00-3.03",
+   "maker": "LEICA",
+   "receiver": "LEICA GR25",
+   "systems": "CEGRS",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.03/NRC100CAN_R_20262740000_01H_30S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "NRC1",
+   "cadence": "30 s",
+   "version": "3.00-3.03",
+   "maker": "JAVAD",
+   "receiver": "JAVAD TRE_G3TH DELTA",
+   "systems": "EGR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.03/NRC100CAN_R_20262740000_15M_01S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "NRC1",
+   "cadence": "1 s",
+   "version": "3.00-3.03",
+   "maker": "JAVAD",
+   "receiver": "JAVAD TRE_G3TH DELTA",
+   "systems": "EGR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.03/NVSK00RUS_R_20262740000_01D_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "NVSK",
+   "cadence": "30 s",
+   "version": "3.00-3.03",
+   "maker": "TRIMBLE",
+   "receiver": "TRIMBLE R9S",
+   "systems": "GR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.03/NYA200NOR_R_20171800000_01D_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "NYA2",
+   "cadence": "30 s",
+   "version": "3.00-3.03",
+   "maker": "JAVAD",
+   "receiver": "JAVAD TRE_G3TH DELTA",
+   "systems": "EGJR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.03/PRD200CAN_R_20262000300_01H_30S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "PRD2",
+   "cadence": "30 s",
+   "version": "3.00-3.03",
+   "maker": "TPS",
+   "receiver": "TPS NET-G5",
+   "systems": "GR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.03/PRDS00CAN_R_20262740000_15M_01S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "PRDS",
+   "cadence": "1 s",
+   "version": "3.00-3.03",
+   "maker": "JAVAD",
+   "receiver": "JAVAD TRE_3N DELTA",
+   "systems": "EGR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.03/RDSD00DOM_R_20251800000_01D_15S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "RDSD",
+   "cadence": "2-15 s",
+   "version": "3.00-3.03",
+   "maker": "TRIMBLE",
+   "receiver": "TRIMBLE NETR9",
+   "systems": "CEGR",
+   "delta_s": 15.0,
+   "read": "default"
+  },
+  "obs/v3.03/RDSD00DOM_R_20262000000_01D_15S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "RDSD",
+   "cadence": "2-15 s",
+   "version": "3.00-3.03",
+   "maker": "TRIMBLE",
+   "receiver": "TRIMBLE NETR9",
+   "systems": "CEGR",
+   "delta_s": 15.0,
+   "read": "default"
+  },
+  "obs/v3.03/RDSD00DOM_R_20262740000_01D_15S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "RDSD",
+   "cadence": "2-15 s",
+   "version": "3.00-3.03",
+   "maker": "TRIMBLE",
+   "receiver": "TRIMBLE NETR9",
+   "systems": "CEGR",
+   "delta_s": 15.0,
+   "read": "default"
+  },
+  "obs/v3.03/RESO00CAN_R_20262740000_01H_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "RESO",
+   "cadence": "30 s",
+   "version": "3.00-3.03",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX5",
+   "systems": "EGR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.03/SCH200CAN_R_20201800000_01D_30S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "SCH2",
+   "cadence": "30 s",
+   "version": "3.00-3.03",
+   "maker": "JAVAD",
+   "receiver": "JAVAD TRE_3N DELTA",
+   "systems": "EGR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.03/SCH200CAN_R_20231800000_01D_30S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "SCH2",
+   "cadence": "30 s",
+   "version": "3.00-3.03",
+   "maker": "JAVAD",
+   "receiver": "JAVAD TRE_3N DELTA",
+   "systems": "EGR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.03/URAL00RUS_R_20231800000_01D_30S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "URAL",
+   "cadence": "30 s",
+   "version": "3.00-3.03",
+   "maker": "TRIMBLE",
+   "receiver": "TRIMBLE R9S",
+   "systems": "EGRS",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.03/VALD00CAN_R_20231800000_01D_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "VALD",
+   "cadence": "30 s",
+   "version": "3.00-3.03",
+   "maker": "TPS",
+   "receiver": "TPS NET-G5",
+   "systems": "GR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.03/VALD00CAN_R_20262740000_01H_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "VALD",
+   "cadence": "30 s",
+   "version": "3.00-3.03",
+   "maker": "TPS",
+   "receiver": "TPS NET-G5",
+   "systems": "GR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.03/VALD00CAN_R_20263000600_15M_01S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "VALD",
+   "cadence": "1 s",
+   "version": "3.00-3.03",
+   "maker": "TPS",
+   "receiver": "TPS NET-G5",
+   "systems": "GR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.03/VALD00CAN_R_20263000615_15M_01S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "VALD",
+   "cadence": "1 s",
+   "version": "3.00-3.03",
+   "maker": "TPS",
+   "receiver": "TPS NET-G5",
+   "systems": "GR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.03/VALD00CAN_R_20263000630_15M_01S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "VALD",
+   "cadence": "1 s",
+   "version": "3.00-3.03",
+   "maker": "TPS",
+   "receiver": "TPS NET-G5",
+   "systems": "GR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.03/VALD00CAN_R_20263000645_15M_01S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "VALD",
+   "cadence": "1 s",
+   "version": "3.00-3.03",
+   "maker": "TPS",
+   "receiver": "TPS NET-G5",
+   "systems": "GR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.03/VILL00ESP_R_20171800000_01D_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "VILL",
+   "cadence": "30 s",
+   "version": "3.00-3.03",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX4",
+   "systems": "CEGRS",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.04/ABMF00GLP_R_20262740000_01D_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "ABMF",
+   "cadence": "30 s",
+   "version": "3.04-3.05",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX5",
+   "systems": "CEGRS",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.04/ABMF00GLP_R_20262740000_01H_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "ABMF",
+   "cadence": "30 s",
+   "version": "3.04-3.05",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX5",
+   "systems": "CEGRS",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.04/AC2300USA_R_20231800000_01D_15S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "AC23",
+   "cadence": "2-15 s",
+   "version": "3.04-3.05",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX5",
+   "systems": "CEGJRS",
+   "delta_s": 15.0,
+   "read": "default"
+  },
+  "obs/v3.04/AC2400USA_R_20262000000_01D_15S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "AC24",
+   "cadence": "2-15 s",
+   "version": "3.04-3.05",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX5",
+   "systems": "CEGJRS",
+   "delta_s": 15.0,
+   "read": "default"
+  },
+  "obs/v3.04/ACSO00USA_R_20262000000_01D_15S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "ACSO",
+   "cadence": "2-15 s",
+   "version": "3.04-3.05",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX5",
+   "systems": "CEGRS",
+   "delta_s": 15.0,
+   "read": "default"
+  },
+  "obs/v3.04/ADIS00ETH_R_20262740000_01D_30S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "ADIS",
+   "cadence": "30 s",
+   "version": "3.04-3.05",
+   "maker": "LEICA",
+   "receiver": "LEICA GR50",
+   "systems": "CEGRS",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.04/AJAC00FRA_R_20201800000_01D_30S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "AJAC",
+   "cadence": "30 s",
+   "version": "3.04-3.05",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX5",
+   "systems": "CEGRS",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.04/AMC400USA_R_20261000300_01H_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "AMC4",
+   "cadence": "30 s",
+   "version": "3.04-3.05",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX5TR",
+   "systems": "CEGR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.04/AMC400USA_R_20261500600_15M_01S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "AMC4",
+   "cadence": "1 s",
+   "version": "3.04-3.05",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX5TR",
+   "systems": "CEGR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.04/AMC400USA_R_20261500615_15M_01S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "AMC4",
+   "cadence": "1 s",
+   "version": "3.04-3.05",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX5TR",
+   "systems": "CEGR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.04/AMC400USA_R_20261500630_15M_01S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "AMC4",
+   "cadence": "1 s",
+   "version": "3.04-3.05",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX5TR",
+   "systems": "CEGR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.04/AMC400USA_R_20261500645_15M_01S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "AMC4",
+   "cadence": "1 s",
+   "version": "3.04-3.05",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX5TR",
+   "systems": "CEGR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.04/AMC400USA_R_20262000300_01H_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "AMC4",
+   "cadence": "30 s",
+   "version": "3.04-3.05",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX5TR",
+   "systems": "CEGR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.04/ANK200TUR_S_20262740000_01D_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "ANK2",
+   "cadence": "30 s",
+   "version": "3.04-3.05",
+   "maker": "TRIMBLE",
+   "receiver": "TRIMBLE NETR9",
+   "systems": "CEGR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.04/ANTF00CHL_R_20251800000_01D_15S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "ANTF",
+   "cadence": "2-15 s",
+   "version": "3.04-3.05",
+   "maker": "STONEX",
+   "receiver": "STONEX SC2200",
+   "systems": "CEGR",
+   "delta_s": 15.0,
+   "read": "default"
+  },
+  "obs/v3.04/ANTF00CHL_R_20262000000_01D_15S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "ANTF",
+   "cadence": "2-15 s",
+   "version": "3.04-3.05",
+   "maker": "STONEX",
+   "receiver": "STONEX SC2200",
+   "systems": "CEGR",
+   "delta_s": 15.0,
+   "read": "default"
+  },
+  "obs/v3.04/ANTF00CHL_R_20262740000_01D_15S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "ANTF",
+   "cadence": "2-15 s",
+   "version": "3.04-3.05",
+   "maker": "STONEX",
+   "receiver": "STONEX SC2200",
+   "systems": "CEGR",
+   "delta_s": 15.0,
+   "read": "default"
+  },
+  "obs/v3.04/APO100USA_R_20261000300_01H_30S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "APO1",
+   "cadence": "30 s",
+   "version": "3.04-3.05",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX5",
+   "systems": "CEGR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.04/APO100USA_R_20262000300_01H_30S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "APO1",
+   "cadence": "30 s",
+   "version": "3.04-3.05",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX5",
+   "systems": "CEGR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.04/APO100USA_R_20262500600_15M_01S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "APO1",
+   "cadence": "1 s",
+   "version": "3.04-3.05",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX5",
+   "systems": "CEGR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.04/APO100USA_R_20262500615_15M_01S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "APO1",
+   "cadence": "1 s",
+   "version": "3.04-3.05",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX5",
+   "systems": "CEGR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.04/APO100USA_R_20262500630_15M_01S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "APO1",
+   "cadence": "1 s",
+   "version": "3.04-3.05",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX5",
+   "systems": "CEGR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.04/APO100USA_R_20262500645_15M_01S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "APO1",
+   "cadence": "1 s",
+   "version": "3.04-3.05",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX5",
+   "systems": "CEGR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.04/APO100USA_R_20263000600_15M_01S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "APO1",
+   "cadence": "1 s",
+   "version": "3.04-3.05",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX5",
+   "systems": "CEGR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.04/APO100USA_R_20263000615_15M_01S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "APO1",
+   "cadence": "1 s",
+   "version": "3.04-3.05",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX5",
+   "systems": "CEGR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.04/APO100USA_R_20263000630_15M_01S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "APO1",
+   "cadence": "1 s",
+   "version": "3.04-3.05",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX5",
+   "systems": "CEGR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.04/APO100USA_R_20263000645_15M_01S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "APO1",
+   "cadence": "1 s",
+   "version": "3.04-3.05",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX5",
+   "systems": "CEGR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.04/AREQ00PER_R_20201800000_01D_30S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "AREQ",
+   "cadence": "30 s",
+   "version": "3.04-3.05",
+   "maker": "JAVAD",
+   "receiver": "JAVAD TRE_G3TH DELTA",
+   "systems": "CEGR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.04/AREQ00PER_R_20262740000_15M_01S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "AREQ",
+   "cadence": "1 s",
+   "version": "3.04-3.05",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX5",
+   "systems": "CEGR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.04/ARHT00ATA_R_20241310000_01D_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "ARHT",
+   "cadence": "30 s",
+   "version": "3.04-3.05",
+   "maker": "JAVAD",
+   "receiver": "JAVAD TRE_3 DELTA",
+   "systems": "CEGIJR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.04/ARHT00ATA_R_20241320000_01D_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "ARHT",
+   "cadence": "30 s",
+   "version": "3.04-3.05",
+   "maker": "JAVAD",
+   "receiver": "JAVAD TRE_3 DELTA",
+   "systems": "CEGIJR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.04/ARHT00ATA_R_20261000300_01H_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "ARHT",
+   "cadence": "30 s",
+   "version": "3.04-3.05",
+   "maker": "JAVAD",
+   "receiver": "JAVAD TRE_3 DELTA",
+   "systems": "CEGIJR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.04/ARHT00ATA_R_20261500600_15M_01S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "ARHT",
+   "cadence": "1 s",
+   "version": "3.04-3.05",
+   "maker": "JAVAD",
+   "receiver": "JAVAD TRE_3 DELTA",
+   "systems": "CEGIJR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.04/ARHT00ATA_R_20261500615_15M_01S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "ARHT",
+   "cadence": "1 s",
+   "version": "3.04-3.05",
+   "maker": "JAVAD",
+   "receiver": "JAVAD TRE_3 DELTA",
+   "systems": "CEGIJR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.04/ARHT00ATA_R_20261500630_15M_01S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "ARHT",
+   "cadence": "1 s",
+   "version": "3.04-3.05",
+   "maker": "JAVAD",
+   "receiver": "JAVAD TRE_3 DELTA",
+   "systems": "CEGIJR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.04/ARHT00ATA_R_20261500645_15M_01S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "ARHT",
+   "cadence": "1 s",
+   "version": "3.04-3.05",
+   "maker": "JAVAD",
+   "receiver": "JAVAD TRE_3 DELTA",
+   "systems": "CEGIJR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.04/ARHT00ATA_R_20262000300_01H_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "ARHT",
+   "cadence": "30 s",
+   "version": "3.04-3.05",
+   "maker": "JAVAD",
+   "receiver": "JAVAD TRE_3 DELTA",
+   "systems": "CEGIJR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.04/ARHT00ATA_R_20262500600_15M_01S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "ARHT",
+   "cadence": "1 s",
+   "version": "3.04-3.05",
+   "maker": "JAVAD",
+   "receiver": "JAVAD TRE_3 DELTA",
+   "systems": "CEGIJR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.04/ARHT00ATA_R_20262500615_15M_01S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "ARHT",
+   "cadence": "1 s",
+   "version": "3.04-3.05",
+   "maker": "JAVAD",
+   "receiver": "JAVAD TRE_3 DELTA",
+   "systems": "CEGIJR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.04/ARHT00ATA_R_20262500630_15M_01S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "ARHT",
+   "cadence": "1 s",
+   "version": "3.04-3.05",
+   "maker": "JAVAD",
+   "receiver": "JAVAD TRE_3 DELTA",
+   "systems": "CEGIJR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.04/ARHT00ATA_R_20262500645_15M_01S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "ARHT",
+   "cadence": "1 s",
+   "version": "3.04-3.05",
+   "maker": "JAVAD",
+   "receiver": "JAVAD TRE_3 DELTA",
+   "systems": "CEGIJR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.04/ARHT00ATA_R_20263000600_15M_01S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "ARHT",
+   "cadence": "1 s",
+   "version": "3.04-3.05",
+   "maker": "JAVAD",
+   "receiver": "JAVAD TRE_3 DELTA",
+   "systems": "CEGJR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.04/ARHT00ATA_R_20263000615_15M_01S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "ARHT",
+   "cadence": "1 s",
+   "version": "3.04-3.05",
+   "maker": "JAVAD",
+   "receiver": "JAVAD TRE_3 DELTA",
+   "systems": "CEGJR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.04/ARHT00ATA_R_20263000630_15M_01S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "ARHT",
+   "cadence": "1 s",
+   "version": "3.04-3.05",
+   "maker": "JAVAD",
+   "receiver": "JAVAD TRE_3 DELTA",
+   "systems": "CEGJR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.04/ARHT00ATA_R_20263000645_15M_01S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "ARHT",
+   "cadence": "1 s",
+   "version": "3.04-3.05",
+   "maker": "JAVAD",
+   "receiver": "JAVAD TRE_3 DELTA",
+   "systems": "CEGJR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.04/ASCG00SHN_R_20201800000_01D_30S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "ASCG",
+   "cadence": "30 s",
+   "version": "3.04-3.05",
+   "maker": "TRIMBLE",
+   "receiver": "TRIMBLE NETR9",
+   "systems": "CEGRS",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.04/ASCG00SHN_R_20231800000_01D_30S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "ASCG",
+   "cadence": "30 s",
+   "version": "3.04-3.05",
+   "maker": "TRIMBLE",
+   "receiver": "TRIMBLE ALLOY",
+   "systems": "CEGRS",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.04/ASCG00SHN_R_20262740000_01D_30S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "ASCG",
+   "cadence": "30 s",
+   "version": "3.04-3.05",
+   "maker": "TRIMBLE",
+   "receiver": "TRIMBLE ALLOY",
+   "systems": "CEGRS",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.04/BADG00RUS_R_20261000300_01H_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "BADG",
+   "cadence": "30 s",
+   "version": "3.04-3.05",
+   "maker": "JAVAD",
+   "receiver": "JAVAD TRE_3 DELTA",
+   "systems": "EGR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.04/BADG00RUS_R_20262000300_01H_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "BADG",
+   "cadence": "30 s",
+   "version": "3.04-3.05",
+   "maker": "JAVAD",
+   "receiver": "JAVAD TRE_3 DELTA",
+   "systems": "EGR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.04/BHPL00IND_R_20262740000_15M_01S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "BHPL",
+   "cadence": "1 s",
+   "version": "3.04-3.05",
+   "maker": "TRIMBLE",
+   "receiver": "TRIMBLE ALLOY",
+   "systems": "EGIJRS",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.04/BILL00USA_R_20262000000_01D_15S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "BILL",
+   "cadence": "2-15 s",
+   "version": "3.04-3.05",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX5",
+   "systems": "CEGJRS",
+   "delta_s": 15.0,
+   "read": "default"
+  },
+  "obs/v3.04/BLYT00USA_R_20262000000_01D_15S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "BLYT",
+   "cadence": "2-15 s",
+   "version": "3.04-3.05",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX5",
+   "systems": "CEGJRS",
+   "delta_s": 15.0,
+   "read": "default"
+  },
+  "obs/v3.04/BOGI00POL_R_20201800000_01D_30S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "BOGI",
+   "cadence": "30 s",
+   "version": "3.04-3.05",
+   "maker": "JAVAD",
+   "receiver": "JAVAD TRE_G3T DELTA",
+   "systems": "EGR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.04/BOGT00COL_R_20201800000_01D_30S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "BOGT",
+   "cadence": "30 s",
+   "version": "3.04-3.05",
+   "maker": "JAVAD",
+   "receiver": "JAVAD TRE_3 DELTA",
+   "systems": "CEGJR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.04/BRUX00BEL_R_20201800000_01D_30S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "BRUX",
+   "cadence": "30 s",
+   "version": "3.04-3.05",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX5TR",
+   "systems": "CEGIJR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.04/BRUX00BEL_R_20231800000_01D_30S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "BRUX",
+   "cadence": "30 s",
+   "version": "3.04-3.05",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX5TR",
+   "systems": "CEGIJR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.04/BUCU00ROU_R_20231800000_01D_30S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "BUCU",
+   "cadence": "30 s",
+   "version": "3.04-3.05",
+   "maker": "LEICA",
+   "receiver": "LEICA GR50",
+   "systems": "CEGRS",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.04/BZR200ITA_R_20262740000_01D_30S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "BZR2",
+   "cadence": "30 s",
+   "version": "3.04-3.05",
+   "maker": "LEICA",
+   "receiver": "LEICA GR30",
+   "systems": "CEGR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.04/BZR200ITA_R_20262740000_01H_30S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "BZR2",
+   "cadence": "30 s",
+   "version": "3.04-3.05",
+   "maker": "LEICA",
+   "receiver": "LEICA GR30",
+   "systems": "CEGR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.04/CMP900USA_R_20262000000_01D_15S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "CMP9",
+   "cadence": "2-15 s",
+   "version": "3.04-3.05",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX5",
+   "systems": "CEGJRS",
+   "delta_s": 15.0,
+   "read": "default"
+  },
+  "obs/v3.04/CRO100VIR_R_20262740000_15M_01S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "CRO1",
+   "cadence": "1 s",
+   "version": "3.04-3.05",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX5TR",
+   "systems": "CEGR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.04/CUSV00THA_R_20261500600_15M_01S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "CUSV",
+   "cadence": "1 s",
+   "version": "3.04-3.05",
+   "maker": "JAVAD",
+   "receiver": "JAVAD TRE_3 DELTA",
+   "systems": "CEGIJR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.04/CUSV00THA_R_20261500615_15M_01S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "CUSV",
+   "cadence": "1 s",
+   "version": "3.04-3.05",
+   "maker": "JAVAD",
+   "receiver": "JAVAD TRE_3 DELTA",
+   "systems": "CEGIJR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.04/CUSV00THA_R_20261500630_15M_01S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "CUSV",
+   "cadence": "1 s",
+   "version": "3.04-3.05",
+   "maker": "JAVAD",
+   "receiver": "JAVAD TRE_3 DELTA",
+   "systems": "CEGIJR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.04/CUSV00THA_R_20261500645_15M_01S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "CUSV",
+   "cadence": "1 s",
+   "version": "3.04-3.05",
+   "maker": "JAVAD",
+   "receiver": "JAVAD TRE_3 DELTA",
+   "systems": "CEGIJR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.04/CUSV00THA_R_20262500600_15M_01S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "CUSV",
+   "cadence": "1 s",
+   "version": "3.04-3.05",
+   "maker": "JAVAD",
+   "receiver": "JAVAD TRE_3 DELTA",
+   "systems": "CEGIJR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.04/CUSV00THA_R_20262500615_15M_01S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "CUSV",
+   "cadence": "1 s",
+   "version": "3.04-3.05",
+   "maker": "JAVAD",
+   "receiver": "JAVAD TRE_3 DELTA",
+   "systems": "CEGIJR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.04/CUSV00THA_R_20262500630_15M_01S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "CUSV",
+   "cadence": "1 s",
+   "version": "3.04-3.05",
+   "maker": "JAVAD",
+   "receiver": "JAVAD TRE_3 DELTA",
+   "systems": "CEGIJR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.04/CUSV00THA_R_20262500645_15M_01S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "CUSV",
+   "cadence": "1 s",
+   "version": "3.04-3.05",
+   "maker": "JAVAD",
+   "receiver": "JAVAD TRE_3 DELTA",
+   "systems": "CEGIJR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.04/CUSV00THA_R_20263000600_15M_01S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "CUSV",
+   "cadence": "1 s",
+   "version": "3.04-3.05",
+   "maker": "JAVAD",
+   "receiver": "JAVAD TRE_3 DELTA",
+   "systems": "CEGIJR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.04/CUSV00THA_R_20263000615_15M_01S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "CUSV",
+   "cadence": "1 s",
+   "version": "3.04-3.05",
+   "maker": "JAVAD",
+   "receiver": "JAVAD TRE_3 DELTA",
+   "systems": "CEGIJR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.04/CUSV00THA_R_20263000630_15M_01S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "CUSV",
+   "cadence": "1 s",
+   "version": "3.04-3.05",
+   "maker": "JAVAD",
+   "receiver": "JAVAD TRE_3 DELTA",
+   "systems": "CEGIJR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.04/CUSV00THA_R_20263000645_15M_01S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "CUSV",
+   "cadence": "1 s",
+   "version": "3.04-3.05",
+   "maker": "JAVAD",
+   "receiver": "JAVAD TRE_3 DELTA",
+   "systems": "CEGIJR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.04/DRDN00IND_R_20262740000_15M_01S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "DRDN",
+   "cadence": "1 s",
+   "version": "3.04-3.05",
+   "maker": "TRIMBLE",
+   "receiver": "TRIMBLE ALLOY",
+   "systems": "EGIJRS",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.04/FTNA00WLF_R_20262740000_01H_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "FTNA",
+   "cadence": "30 s",
+   "version": "3.04-3.05",
+   "maker": "TRIMBLE",
+   "receiver": "TRIMBLE ALLOY",
+   "systems": "CEGJRS",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.04/GAMB00PYF_R_20231800000_01D_30S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "GAMB",
+   "cadence": "30 s",
+   "version": "3.04-3.05",
+   "maker": "TRIMBLE",
+   "receiver": "TRIMBLE NETR9",
+   "systems": "CEGRS",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.04/GODN00USA_R_20262740000_15M_01S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "GODN",
+   "cadence": "1 s",
+   "version": "3.04-3.05",
+   "maker": "JAVAD",
+   "receiver": "JAVAD TRE_3 DELTA",
+   "systems": "CEGR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.04/GOLD00USA_R_20262740000_01H_30S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "GOLD",
+   "cadence": "30 s",
+   "version": "3.04-3.05",
+   "maker": "JAVAD",
+   "receiver": "JAVAD TRE_G3TH DELTA",
+   "systems": "EGR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.04/HERT00GBR_R_20262740000_01D_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "HERT",
+   "cadence": "30 s",
+   "version": "3.04-3.05",
+   "maker": "LEICA",
+   "receiver": "LEICA GRX1200GGPRO",
+   "systems": "GR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.04/HOLP00USA_R_20262000000_01D_15S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "HOLP",
+   "cadence": "2-15 s",
+   "version": "3.04-3.05",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX5",
+   "systems": "CEGRS",
+   "delta_s": 15.0,
+   "read": "default"
+  },
+  "obs/v3.04/ISTA00TUR_R_20262740000_01D_30S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "ISTA",
+   "cadence": "30 s",
+   "version": "3.04-3.05",
+   "maker": "LEICA",
+   "receiver": "LEICA GR25",
+   "systems": "CEGRS",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.04/KIR800SWE_R_20201800000_01D_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "KIR8",
+   "cadence": "30 s",
+   "version": "3.04-3.05",
+   "maker": "TRIMBLE",
+   "receiver": "TRIMBLE ALLOY",
+   "systems": "CEGRS",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.04/KSU100USA_R_20262000000_01D_15S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "KSU1",
+   "cadence": "2-15 s",
+   "version": "3.04-3.05",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX5",
+   "systems": "CEGRS",
+   "delta_s": 15.0,
+   "read": "default"
+  },
+  "obs/v3.04/LHAZ00CHN_R_20231800000_01D_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "LHAZ",
+   "cadence": "30 s",
+   "version": "3.04-3.05",
+   "maker": "LEICA",
+   "receiver": "LEICA GR25",
+   "systems": "CEGR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.04/LICC00GBR_R_20241310000_01D_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "LICC",
+   "cadence": "30 s",
+   "version": "3.04-3.05",
+   "maker": "CHC",
+   "receiver": "CHC P5E",
+   "systems": "CEGRS",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.04/LICC00GBR_R_20241320000_01D_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "LICC",
+   "cadence": "30 s",
+   "version": "3.04-3.05",
+   "maker": "CHC",
+   "receiver": "CHC P5E",
+   "systems": "CEGRS",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.04/LICC00GBR_R_20261000300_01H_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "LICC",
+   "cadence": "30 s",
+   "version": "3.04-3.05",
+   "maker": "CHC",
+   "receiver": "CHC P5E",
+   "systems": "CEGRS",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.04/LICC00GBR_R_20262000300_01H_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "LICC",
+   "cadence": "30 s",
+   "version": "3.04-3.05",
+   "maker": "CHC",
+   "receiver": "CHC P5E",
+   "systems": "CEGRS",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.04/LICC00GBR_R_20262740000_01D_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "LICC",
+   "cadence": "30 s",
+   "version": "3.04-3.05",
+   "maker": "CHC",
+   "receiver": "CHC P5E",
+   "systems": "CEGRS",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.04/LLAG00ESP_S_20201800000_01D_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "LLAG",
+   "cadence": "30 s",
+   "version": "3.04-3.05",
+   "maker": "JAVAD",
+   "receiver": "JAVAD TRE_G2T DELTA",
+   "systems": "EGS",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.04/MANA00NIC_R_20251800000_01D_15S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "MANA",
+   "cadence": "2-15 s",
+   "version": "3.04-3.05",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX5",
+   "systems": "CEGRS",
+   "delta_s": 15.0,
+   "read": "default"
+  },
+  "obs/v3.04/MIZU00JPN_R_20201800000_01D_30S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "MIZU",
+   "cadence": "30 s",
+   "version": "3.04-3.05",
+   "maker": "SEPT",
+   "receiver": "SEPT ASTERX4",
+   "systems": "CEGIJRS",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.04/ORID00MKD_R_20201800000_01D_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "ORID",
+   "cadence": "30 s",
+   "version": "3.04-3.05",
+   "maker": "LEICA",
+   "receiver": "LEICA GR30",
+   "systems": "CEGRS",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.04/P04300USA_R_20251800000_01D_15S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "P043",
+   "cadence": "2-15 s",
+   "version": "3.04-3.05",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX5",
+   "systems": "CEGJRS",
+   "delta_s": 15.0,
+   "read": "default"
+  },
+  "obs/v3.04/P05100USA_R_20251800000_01D_15S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "P051",
+   "cadence": "2-15 s",
+   "version": "3.04-3.05",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX5",
+   "systems": "CEGJRS",
+   "delta_s": 15.0,
+   "read": "default"
+  },
+  "obs/v3.04/P05300USA_R_20251800000_01D_15S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "P053",
+   "cadence": "2-15 s",
+   "version": "3.04-3.05",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX5",
+   "systems": "CEGJRS",
+   "delta_s": 15.0,
+   "read": "default"
+  },
+  "obs/v3.04/P38900USA_R_20251800000_01D_15S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "P389",
+   "cadence": "2-15 s",
+   "version": "3.04-3.05",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX5",
+   "systems": "CEGJRS",
+   "delta_s": 15.0,
+   "read": "default"
+  },
+  "obs/v3.04/P77900USA_R_20251800000_01D_15S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "P779",
+   "cadence": "2-15 s",
+   "version": "3.04-3.05",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX5",
+   "systems": "CEGRS",
+   "delta_s": 15.0,
+   "read": "default"
+  },
+  "obs/v3.04/P80200USA_R_20251800000_01D_15S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "P802",
+   "cadence": "2-15 s",
+   "version": "3.04-3.05",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX5",
+   "systems": "CEGJRS",
+   "delta_s": 15.0,
+   "read": "default"
+  },
+  "obs/v3.04/PADO00ITA_R_20231800000_01D_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "PADO",
+   "cadence": "30 s",
+   "version": "3.04-3.05",
+   "maker": "STONEX",
+   "receiver": "STONEX SC2200",
+   "systems": "CEGIR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.04/PADO00ITA_R_20241310000_01D_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "PADO",
+   "cadence": "30 s",
+   "version": "3.04-3.05",
+   "maker": "STONEX",
+   "receiver": "STONEX SC2200",
+   "systems": "CEGIR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.04/PADO00ITA_R_20241320000_01D_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "PADO",
+   "cadence": "30 s",
+   "version": "3.04-3.05",
+   "maker": "STONEX",
+   "receiver": "STONEX SC2200",
+   "systems": "CEGIR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.04/POTS00DEU_R_20201800000_01D_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "POTS",
+   "cadence": "30 s",
+   "version": "3.04-3.05",
+   "maker": "JAVAD",
+   "receiver": "JAVAD TRE_3",
+   "systems": "CEGIJRS",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.04/RIO200ARG_R_20201800000_01D_30S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "RIO2",
+   "cadence": "30 s",
+   "version": "3.04-3.05",
+   "maker": "JAVAD",
+   "receiver": "JAVAD TRE_G3TH",
+   "systems": "EGR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.04/SPTU00BRA_R_20262740000_15M_01S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "SPTU",
+   "cadence": "1 s",
+   "version": "3.04-3.05",
+   "maker": "TRIMBLE",
+   "receiver": "TRIMBLE NETR9",
+   "systems": "CEGR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.04/TEJA00CHL_R_20251800000_01D_15S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "TEJA",
+   "cadence": "2-15 s",
+   "version": "3.04-3.05",
+   "maker": "STONEX",
+   "receiver": "STONEX SC2200",
+   "systems": "CEGR",
+   "delta_s": 15.0,
+   "read": "default"
+  },
+  "obs/v3.04/TEJA00CHL_R_20262000000_01D_15S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "TEJA",
+   "cadence": "2-15 s",
+   "version": "3.04-3.05",
+   "maker": "STONEX",
+   "receiver": "STONEX SC2200",
+   "systems": "CEGR",
+   "delta_s": 15.0,
+   "read": "default"
+  },
+  "obs/v3.04/TEJA00CHL_R_20262740000_01D_15S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "TEJA",
+   "cadence": "2-15 s",
+   "version": "3.04-3.05",
+   "maker": "STONEX",
+   "receiver": "STONEX SC2200",
+   "systems": "CEGR",
+   "delta_s": 15.0,
+   "read": "default"
+  },
+  "obs/v3.04/UTQI00USA_R_20201800000_01D_30S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "UTQI",
+   "cadence": "30 s",
+   "version": "3.04-3.05",
+   "maker": "JAVAD",
+   "receiver": "JAVAD TR_G3TH",
+   "systems": "EGR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.05/ACRG00GHA_R_20231800000_01D_30S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "ACRG",
+   "cadence": "30 s",
+   "version": "3.04-3.05",
+   "maker": "JAVAD",
+   "receiver": "JAVAD TRE_3S",
+   "systems": "CEGIRS",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.05/ACRG00GHA_R_20262740000_01D_30S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "ACRG",
+   "cadence": "30 s",
+   "version": "3.04-3.05",
+   "maker": "JAVAD",
+   "receiver": "JAVAD TRE_3S",
+   "systems": "CEGIRS",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.05/AGGO00ARG_S_20262740000_15M_01S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "AGGO",
+   "cadence": "1 s",
+   "version": "3.04-3.05",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX5TR",
+   "systems": "CEGR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.05/AL2H00CAN_R_20262740000_01D_30S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "AL2H",
+   "cadence": "30 s",
+   "version": "3.04-3.05",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX5",
+   "systems": "CEGR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.05/ALAC00ESP_R_20261000300_01H_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "ALAC",
+   "cadence": "30 s",
+   "version": "3.04-3.05",
+   "maker": "LEICA",
+   "receiver": "LEICA GR50",
+   "systems": "CEGRS",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.05/ALAC00ESP_R_20262000300_01H_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "ALAC",
+   "cadence": "30 s",
+   "version": "3.04-3.05",
+   "maker": "LEICA",
+   "receiver": "LEICA GR50",
+   "systems": "CEGRS",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.05/ALAC00ESP_S_20261500600_15M_01S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "ALAC",
+   "cadence": "1 s",
+   "version": "3.04-3.05",
+   "maker": "LEICA",
+   "receiver": "LEICA GR50",
+   "systems": "CEGR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.05/ALAC00ESP_S_20261500615_15M_01S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "ALAC",
+   "cadence": "1 s",
+   "version": "3.04-3.05",
+   "maker": "LEICA",
+   "receiver": "LEICA GR50",
+   "systems": "CEGR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.05/ALAC00ESP_S_20261500630_15M_01S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "ALAC",
+   "cadence": "1 s",
+   "version": "3.04-3.05",
+   "maker": "LEICA",
+   "receiver": "LEICA GR50",
+   "systems": "CEGR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.05/ALAC00ESP_S_20261500645_15M_01S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "ALAC",
+   "cadence": "1 s",
+   "version": "3.04-3.05",
+   "maker": "LEICA",
+   "receiver": "LEICA GR50",
+   "systems": "CEGR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.05/ALAC00ESP_S_20262500600_15M_01S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "ALAC",
+   "cadence": "1 s",
+   "version": "3.04-3.05",
+   "maker": "LEICA",
+   "receiver": "LEICA GR50",
+   "systems": "CEGR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.05/ALAC00ESP_S_20262500615_15M_01S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "ALAC",
+   "cadence": "1 s",
+   "version": "3.04-3.05",
+   "maker": "LEICA",
+   "receiver": "LEICA GR50",
+   "systems": "CEGR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.05/ALAC00ESP_S_20262500630_15M_01S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "ALAC",
+   "cadence": "1 s",
+   "version": "3.04-3.05",
+   "maker": "LEICA",
+   "receiver": "LEICA GR50",
+   "systems": "CEGR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.05/ALAC00ESP_S_20262500645_15M_01S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "ALAC",
+   "cadence": "1 s",
+   "version": "3.04-3.05",
+   "maker": "LEICA",
+   "receiver": "LEICA GR50",
+   "systems": "CEGR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.05/ALAC00ESP_S_20263000600_15M_01S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "ALAC",
+   "cadence": "1 s",
+   "version": "3.04-3.05",
+   "maker": "LEICA",
+   "receiver": "LEICA GR50",
+   "systems": "CEGR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.05/ALAC00ESP_S_20263000615_15M_01S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "ALAC",
+   "cadence": "1 s",
+   "version": "3.04-3.05",
+   "maker": "LEICA",
+   "receiver": "LEICA GR50",
+   "systems": "CEGR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.05/ALAC00ESP_S_20263000630_15M_01S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "ALAC",
+   "cadence": "1 s",
+   "version": "3.04-3.05",
+   "maker": "LEICA",
+   "receiver": "LEICA GR50",
+   "systems": "CEGR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.05/ALAC00ESP_S_20263000645_15M_01S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "ALAC",
+   "cadence": "1 s",
+   "version": "3.04-3.05",
+   "maker": "LEICA",
+   "receiver": "LEICA GR50",
+   "systems": "CEGR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.05/AUCK00NZL_R_20262740000_01D_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "AUCK",
+   "cadence": "30 s",
+   "version": "3.04-3.05",
+   "maker": "TRIMBLE",
+   "receiver": "TRIMBLE ALLOY",
+   "systems": "CEGJR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.05/AUCK00NZL_R_20262740000_01D_30S_MO.rnx.gz": {
+   "half": "held-out",
+   "station": "AUCK",
+   "cadence": "30 s",
+   "version": "3.04-3.05",
+   "maker": "TRIMBLE",
+   "receiver": "TRIMBLE ALLOY",
+   "systems": "CEGJR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.05/AUCK00NZL_S_20262740000_15M_01S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "AUCK",
+   "cadence": "1 s",
+   "version": "3.04-3.05",
+   "maker": "TRIMBLE",
+   "receiver": "TRIMBLE ALLOY",
+   "systems": "CEGJR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.05/BAUT00DEU_R_20262740000_01D_30S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "BAUT",
+   "cadence": "30 s",
+   "version": "3.04-3.05",
+   "maker": "JAVAD",
+   "receiver": "JAVAD TRE_3S DELTA",
+   "systems": "CEGRS",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.05/BAUT00DEU_R_20262740000_01H_30S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "BAUT",
+   "cadence": "30 s",
+   "version": "3.04-3.05",
+   "maker": "JAVAD",
+   "receiver": "JAVAD TRE_3S DELTA",
+   "systems": "CEGRS",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.05/BNEU00LAO_R_20261000300_01H_30S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "BNEU",
+   "cadence": "30 s",
+   "version": "3.04-3.05",
+   "maker": "CHC",
+   "receiver": "CHC P5E",
+   "systems": "CEGR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.05/BOGI00POL_R_20262740000_01D_30S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "BOGI",
+   "cadence": "30 s",
+   "version": "3.04-3.05",
+   "maker": "TPS",
+   "receiver": "TPS NET-G5",
+   "systems": "CEGR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.05/BRAZ00BRA_R_20231800000_01D_30S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "BRAZ",
+   "cadence": "30 s",
+   "version": "3.04-3.05",
+   "maker": "TRIMBLE",
+   "receiver": "TRIMBLE NETR9",
+   "systems": "EGR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.05/BRMG00DEU_R_20231800000_01D_30S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "BRMG",
+   "cadence": "30 s",
+   "version": "3.04-3.05",
+   "maker": "JAVAD",
+   "receiver": "JAVAD TRE_3 DELTA",
+   "systems": "CEGRS",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.05/CACE00ESP_S_20262740000_15M_01S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "CACE",
+   "cadence": "1 s",
+   "version": "3.04-3.05",
+   "maker": "LEICA",
+   "receiver": "LEICA GR50",
+   "systems": "CEGR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.05/CANT00ESP_R_20261000300_01H_30S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "CANT",
+   "cadence": "30 s",
+   "version": "3.04-3.05",
+   "maker": "LEICA",
+   "receiver": "LEICA GR50",
+   "systems": "CEGR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.05/CANT00ESP_R_20262000300_01H_30S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "CANT",
+   "cadence": "30 s",
+   "version": "3.04-3.05",
+   "maker": "LEICA",
+   "receiver": "LEICA GR50",
+   "systems": "CEGR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.05/CANT00ESP_S_20261500600_15M_01S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "CANT",
+   "cadence": "1 s",
+   "version": "3.04-3.05",
+   "maker": "LEICA",
+   "receiver": "LEICA GR50",
+   "systems": "CEGR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.05/CANT00ESP_S_20261500615_15M_01S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "CANT",
+   "cadence": "1 s",
+   "version": "3.04-3.05",
+   "maker": "LEICA",
+   "receiver": "LEICA GR50",
+   "systems": "CEGR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.05/CANT00ESP_S_20261500630_15M_01S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "CANT",
+   "cadence": "1 s",
+   "version": "3.04-3.05",
+   "maker": "LEICA",
+   "receiver": "LEICA GR50",
+   "systems": "CEGR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.05/CANT00ESP_S_20261500645_15M_01S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "CANT",
+   "cadence": "1 s",
+   "version": "3.04-3.05",
+   "maker": "LEICA",
+   "receiver": "LEICA GR50",
+   "systems": "CEGR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.05/CANT00ESP_S_20262500600_15M_01S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "CANT",
+   "cadence": "1 s",
+   "version": "3.04-3.05",
+   "maker": "LEICA",
+   "receiver": "LEICA GR50",
+   "systems": "CEGR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.05/CANT00ESP_S_20262500615_15M_01S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "CANT",
+   "cadence": "1 s",
+   "version": "3.04-3.05",
+   "maker": "LEICA",
+   "receiver": "LEICA GR50",
+   "systems": "CEGR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.05/CANT00ESP_S_20262500630_15M_01S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "CANT",
+   "cadence": "1 s",
+   "version": "3.04-3.05",
+   "maker": "LEICA",
+   "receiver": "LEICA GR50",
+   "systems": "CEGR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.05/CANT00ESP_S_20262500645_15M_01S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "CANT",
+   "cadence": "1 s",
+   "version": "3.04-3.05",
+   "maker": "LEICA",
+   "receiver": "LEICA GR50",
+   "systems": "CEGR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.05/CANT00ESP_S_20263000600_15M_01S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "CANT",
+   "cadence": "1 s",
+   "version": "3.04-3.05",
+   "maker": "LEICA",
+   "receiver": "LEICA GR50",
+   "systems": "CEGR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.05/CANT00ESP_S_20263000615_15M_01S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "CANT",
+   "cadence": "1 s",
+   "version": "3.04-3.05",
+   "maker": "LEICA",
+   "receiver": "LEICA GR50",
+   "systems": "CEGR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.05/CANT00ESP_S_20263000630_15M_01S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "CANT",
+   "cadence": "1 s",
+   "version": "3.04-3.05",
+   "maker": "LEICA",
+   "receiver": "LEICA GR50",
+   "systems": "CEGR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.05/CANT00ESP_S_20263000645_15M_01S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "CANT",
+   "cadence": "1 s",
+   "version": "3.04-3.05",
+   "maker": "LEICA",
+   "receiver": "LEICA GR50",
+   "systems": "CEGR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.05/CHWK00CAN_R_20262740000_01H_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "CHWK",
+   "cadence": "30 s",
+   "version": "3.04-3.05",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX5",
+   "systems": "CEGR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.05/COYQ00CHL_R_20262740000_01D_30S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "COYQ",
+   "cadence": "30 s",
+   "version": "3.04-3.05",
+   "maker": "TRIMBLE",
+   "receiver": "TRIMBLE NETR9",
+   "systems": "CEGR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.05/CUIB00BRA_R_20231800000_01D_30S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "CUIB",
+   "cadence": "30 s",
+   "version": "3.04-3.05",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX5S",
+   "systems": "CEGRS",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.05/EBRE00ESP_R_20262740000_01D_30S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "EBRE",
+   "cadence": "30 s",
+   "version": "3.04-3.05",
+   "maker": "LEICA",
+   "receiver": "LEICA GR50",
+   "systems": "CEGR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.05/HRAG00ZAF_S_20262740000_01D_30S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "HRAG",
+   "cadence": "30 s",
+   "version": "3.04-3.05",
+   "maker": "JAVAD",
+   "receiver": "JAVAD TRE_G3TH DELTA",
+   "systems": "EGIRS",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.05/INEG00MEX_R_20231800000_01D_30S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "INEG",
+   "cadence": "30 s",
+   "version": "3.04-3.05",
+   "maker": "TRIMBLE",
+   "receiver": "TRIMBLE ALLOY",
+   "systems": "CEGRS",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.05/KELY00GRL_R_20262740000_01D_30S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "KELY",
+   "cadence": "30 s",
+   "version": "3.04-3.05",
+   "maker": "ALERTGEO",
+   "receiver": "ALERTGEO RESOLUTE",
+   "systems": "EG",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.05/KIT300UZB_R_20231800000_01D_30S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "KIT3",
+   "cadence": "30 s",
+   "version": "3.04-3.05",
+   "maker": "SEPT",
+   "receiver": "SEPT ASTERX4",
+   "systems": "CEGIRS",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.05/KIT300UZB_R_20262740000_01D_30S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "KIT3",
+   "cadence": "30 s",
+   "version": "3.04-3.05",
+   "maker": "SEPT",
+   "receiver": "SEPT ASTERX4",
+   "systems": "CEGIRS",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.05/KOS100NLD_R_20231800000_01D_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "KOS1",
+   "cadence": "30 s",
+   "version": "3.04-3.05",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX5E",
+   "systems": "CEGIJRS",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.05/LICC00GBR_S_20261500600_15M_01S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "LICC",
+   "cadence": "1 s",
+   "version": "3.04-3.05",
+   "maker": "CHC",
+   "receiver": "CHC P5E",
+   "systems": "CEGR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.05/LICC00GBR_S_20261500615_15M_01S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "LICC",
+   "cadence": "1 s",
+   "version": "3.04-3.05",
+   "maker": "CHC",
+   "receiver": "CHC P5E",
+   "systems": "CEGR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.05/LICC00GBR_S_20261500630_15M_01S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "LICC",
+   "cadence": "1 s",
+   "version": "3.04-3.05",
+   "maker": "CHC",
+   "receiver": "CHC P5E",
+   "systems": "CEGR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.05/LICC00GBR_S_20261500645_15M_01S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "LICC",
+   "cadence": "1 s",
+   "version": "3.04-3.05",
+   "maker": "CHC",
+   "receiver": "CHC P5E",
+   "systems": "CEGR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.05/LICC00GBR_S_20262500600_15M_01S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "LICC",
+   "cadence": "1 s",
+   "version": "3.04-3.05",
+   "maker": "CHC",
+   "receiver": "CHC P5E",
+   "systems": "CEGR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.05/LICC00GBR_S_20262500615_15M_01S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "LICC",
+   "cadence": "1 s",
+   "version": "3.04-3.05",
+   "maker": "CHC",
+   "receiver": "CHC P5E",
+   "systems": "CEGR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.05/LICC00GBR_S_20262500630_15M_01S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "LICC",
+   "cadence": "1 s",
+   "version": "3.04-3.05",
+   "maker": "CHC",
+   "receiver": "CHC P5E",
+   "systems": "CEGR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.05/LICC00GBR_S_20262500645_15M_01S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "LICC",
+   "cadence": "1 s",
+   "version": "3.04-3.05",
+   "maker": "CHC",
+   "receiver": "CHC P5E",
+   "systems": "CEGR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.05/LICC00GBR_S_20263000600_15M_01S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "LICC",
+   "cadence": "1 s",
+   "version": "3.04-3.05",
+   "maker": "CHC",
+   "receiver": "CHC P5E",
+   "systems": "CEGR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.05/LICC00GBR_S_20263000615_15M_01S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "LICC",
+   "cadence": "1 s",
+   "version": "3.04-3.05",
+   "maker": "CHC",
+   "receiver": "CHC P5E",
+   "systems": "CEGR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.05/LICC00GBR_S_20263000630_15M_01S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "LICC",
+   "cadence": "1 s",
+   "version": "3.04-3.05",
+   "maker": "CHC",
+   "receiver": "CHC P5E",
+   "systems": "CEGR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.05/LICC00GBR_S_20263000645_15M_01S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "LICC",
+   "cadence": "1 s",
+   "version": "3.04-3.05",
+   "maker": "CHC",
+   "receiver": "CHC P5E",
+   "systems": "CEGR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.05/LPGS00ARG_R_20262740000_15M_01S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "LPGS",
+   "cadence": "1 s",
+   "version": "3.04-3.05",
+   "maker": "JAVAD",
+   "receiver": "JAVAD TRE_3",
+   "systems": "CEGR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.05/MAO000USA_R_20231800000_01D_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "MAO0",
+   "cadence": "30 s",
+   "version": "3.04-3.05",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX5",
+   "systems": "CEGJRS",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.05/NICO00CYP_R_20231800000_01D_30S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "NICO",
+   "cadence": "30 s",
+   "version": "3.04-3.05",
+   "maker": "LEICA",
+   "receiver": "LEICA GR50",
+   "systems": "CEGRS",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.05/NICO00CYP_R_20262740000_01D_30S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "NICO",
+   "cadence": "30 s",
+   "version": "3.04-3.05",
+   "maker": "LEICA",
+   "receiver": "LEICA GR50",
+   "systems": "CEGRS",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.05/NKAY00LAO_R_20262740000_01D_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "NKAY",
+   "cadence": "30 s",
+   "version": "3.04-3.05",
+   "maker": "CHC",
+   "receiver": "CHC P5E",
+   "systems": "CEGR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.05/ORID00MKD_S_20262740000_15M_01S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "ORID",
+   "cadence": "1 s",
+   "version": "3.04-3.05",
+   "maker": "LEICA",
+   "receiver": "LEICA GR30",
+   "systems": "CEGR",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v3.05/PAD100ITA_R_20262740000_01D_30S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "PAD1",
+   "cadence": "30 s",
+   "version": "3.04-3.05",
+   "maker": "STONEX",
+   "receiver": "STONEX SC2200",
+   "systems": "CEGIRS",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.05/PAD100ITA_R_20262740000_01H_30S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "PAD1",
+   "cadence": "30 s",
+   "version": "3.04-3.05",
+   "maker": "STONEX",
+   "receiver": "STONEX SC2200",
+   "systems": "CEGIRS",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.05/POLV00UKR_R_20262740000_01D_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "POLV",
+   "cadence": "30 s",
+   "version": "3.04-3.05",
+   "maker": "LEICA",
+   "receiver": "LEICA GR50",
+   "systems": "CEGR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.05/POTS00DEU_R_20231800000_01D_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "POTS",
+   "cadence": "30 s",
+   "version": "3.04-3.05",
+   "maker": "JAVAD",
+   "receiver": "JAVAD TRE_3",
+   "systems": "CEGIJRS",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.05/SOFI00BGR_S_20262740000_01D_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "SOFI",
+   "cadence": "30 s",
+   "version": "3.04-3.05",
+   "maker": "LEICA",
+   "receiver": "LEICA GR50",
+   "systems": "CEGR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.05/TOAY00LAO_R_20262740000_01D_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "TOAY",
+   "cadence": "30 s",
+   "version": "3.04-3.05",
+   "maker": "CHC",
+   "receiver": "CHC P5E",
+   "systems": "CEGR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.05/TRO100NOR_S_20262740000_01D_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "TRO1",
+   "cadence": "30 s",
+   "version": "3.04-3.05",
+   "maker": "LEICA",
+   "receiver": "LEICA GR50",
+   "systems": "CEGR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.05/USP100FJI_R_20262740000_01D_30S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "USP1",
+   "cadence": "30 s",
+   "version": "3.04-3.05",
+   "maker": "PANDA",
+   "receiver": "PANDA PD51A",
+   "systems": "CGR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.05/UZHL00UKR_S_20262740000_01D_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "UZHL",
+   "cadence": "30 s",
+   "version": "3.04-3.05",
+   "maker": "TRIMBLE",
+   "receiver": "TRIMBLE BD970",
+   "systems": "CEGR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.05/WGTN00NZL_R_20262740000_01H_30S_MO.rnx.gz": {
+   "half": "calibration",
+   "station": "WGTN",
+   "cadence": "30 s",
+   "version": "3.04-3.05",
+   "maker": "TRIMBLE",
+   "receiver": "TRIMBLE ALLOY",
+   "systems": "CEGJR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v3.05/WIND00NAM_R_20262740000_15M_01S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "WIND",
+   "cadence": "1 s",
+   "version": "3.04-3.05",
+   "maker": "JAVAD",
+   "receiver": "JAVAD TRE_3",
+   "systems": "CEGIRS",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v4.00/DAE200KOR_R_20262740000_01D_30S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "DAE2",
+   "cadence": "30 s",
+   "version": "4.x",
+   "maker": "JAVAD",
+   "receiver": "JAVAD TRE_3S DELTA",
+   "systems": "CEGJR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v4.00/GOP600CZE_R_20262740000_01D_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "GOP6",
+   "cadence": "30 s",
+   "version": "4.x",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX5",
+   "systems": "CEGIRS",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v4.00/NCKU00TWN_R_20262740000_01D_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "NCKU",
+   "cadence": "30 s",
+   "version": "4.x",
+   "maker": "JAVAD",
+   "receiver": "JAVAD TRE_3S DELTA",
+   "systems": "CEGJR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v4.00/SFER00ESP_R_20262740000_01D_30S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "SFER",
+   "cadence": "30 s",
+   "version": "4.x",
+   "maker": "LEICA",
+   "receiver": "LEICA GR30",
+   "systems": "CEGRS",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v4.01/ALRT00CAN_R_20262740000_01D_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "ALRT",
+   "cadence": "30 s",
+   "version": "4.x",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX5",
+   "systems": "CEGJR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v4.01/BRUX00BEL_R_20262740000_01D_30S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "BRUX",
+   "cadence": "30 s",
+   "version": "4.x",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX5TR",
+   "systems": "CEGIR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v4.01/BRUX00BEL_R_20262740000_01H_30S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "BRUX",
+   "cadence": "30 s",
+   "version": "4.x",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX5TR",
+   "systems": "CEGIR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v4.01/CEBR00ESP_R_20262740000_01D_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "CEBR",
+   "cadence": "30 s",
+   "version": "4.x",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX5TR",
+   "systems": "CEGIRS",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v4.01/CEBR00ESP_R_20262740000_01H_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "CEBR",
+   "cadence": "30 s",
+   "version": "4.x",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX5TR",
+   "systems": "CEGIRS",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v4.01/INVK00CAN_R_20262740000_01D_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "INVK",
+   "cadence": "30 s",
+   "version": "4.x",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX5",
+   "systems": "CEGJR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v4.01/KIRU00SWE_R_20262740000_01D_30S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "KIRU",
+   "cadence": "30 s",
+   "version": "4.x",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX5TR",
+   "systems": "CEGIJRS",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v4.01/KOUR00GUF_R_20262740000_01D_30S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "KOUR",
+   "cadence": "30 s",
+   "version": "4.x",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX5TR",
+   "systems": "CEGRS",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v4.01/MAL200KEN_R_20262740000_01D_30S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "MAL2",
+   "cadence": "30 s",
+   "version": "4.x",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX5",
+   "systems": "CEGIJR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v4.01/MAS100ESP_R_20262740000_01D_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "MAS1",
+   "cadence": "30 s",
+   "version": "4.x",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX5",
+   "systems": "CEGIRS",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v4.01/MGUE00ARG_R_20262740000_01D_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "MGUE",
+   "cadence": "30 s",
+   "version": "4.x",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX5TR",
+   "systems": "CEGRS",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v4.01/NAIN00CAN_R_20262740000_01D_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "NAIN",
+   "cadence": "30 s",
+   "version": "4.x",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX5S",
+   "systems": "CEGR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v4.01/NNOR00AUS_R_20262740000_01D_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "NNOR",
+   "cadence": "30 s",
+   "version": "4.x",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX5TR",
+   "systems": "CEGIJRS",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v4.01/QIKI00CAN_R_20262740000_01D_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "QIKI",
+   "cadence": "30 s",
+   "version": "4.x",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX5",
+   "systems": "CEGR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v4.01/REDU00BEL_R_20262740000_01D_30S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "REDU",
+   "cadence": "30 s",
+   "version": "4.x",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX5TR",
+   "systems": "CEGIRS",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v4.01/RESO00CAN_R_20262740000_01D_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "RESO",
+   "cadence": "30 s",
+   "version": "4.x",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX5",
+   "systems": "CEGJRS",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v4.01/SHE200CAN_R_20262740000_01D_30S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "SHE2",
+   "cadence": "30 s",
+   "version": "4.x",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX5",
+   "systems": "CEGR",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v4.01/VILL00ESP_R_20262740000_01D_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "VILL",
+   "cadence": "30 s",
+   "version": "4.x",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX5",
+   "systems": "CEGIRS",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v4.01/VILL00ESP_R_20262740000_01H_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "VILL",
+   "cadence": "30 s",
+   "version": "4.x",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX5",
+   "systems": "CEGIRS",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v4.01/VILL00ESP_R_20262740000_15M_01S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "VILL",
+   "cadence": "1 s",
+   "version": "4.x",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX5",
+   "systems": "CEGIRS",
+   "delta_s": 1.0,
+   "read": "default"
+  },
+  "obs/v4.02/ES1300DEU_R_20262740000_01D_30S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "ES13",
+   "cadence": "30 s",
+   "version": "4.x",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX5TR",
+   "systems": "CEGIJRS",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v4.02/ES1400DEU_R_20262740000_01D_30S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "ES14",
+   "cadence": "30 s",
+   "version": "4.x",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX5TR",
+   "systems": "CEGIJRS",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v4.02/ES1700DEU_R_20262740000_01D_30S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "ES17",
+   "cadence": "30 s",
+   "version": "4.x",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX5TR",
+   "systems": "CEGIJRS",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v4.02/ESOC00DEU_R_20262740000_01D_30S_MO.crx.gz": {
+   "half": "held-out",
+   "station": "ESOC",
+   "cadence": "30 s",
+   "version": "4.x",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX5TR",
+   "systems": "CEGIJRS",
+   "delta_s": 30.0,
+   "read": "default"
+  },
+  "obs/v4.02/UNBD00CAN_R_20262740000_01D_30S_MO.crx.gz": {
+   "half": "calibration",
+   "station": "UNBD",
+   "cadence": "30 s",
+   "version": "4.x",
+   "maker": "SEPT",
+   "receiver": "SEPT POLARX5S",
+   "systems": "CEGRS",
+   "delta_s": 30.0,
+   "read": "default"
+  }
+ },
+ "met_files": {
+  "met/v2.00/aoml1800.03m.Z": "unassigned (no obs file of this station)",
+  "met/v2.00/auck1800.03m.Z": "held-out",
+  "met/v2.00/crao1800.15m.Z": "unassigned (no obs file of this station)",
+  "met/v2.00/gope1800.03m.Z": "unassigned (no obs file of this station)",
+  "met/v2.00/hers2740.26m.gz": "held-out",
+  "met/v2.00/hert1800.03m.Z": "held-out",
+  "met/v2.00/joze1800.03m.Z": "held-out",
+  "met/v2.00/lhaz1800.20m.Z": "held-out",
+  "met/v2.00/mate1800.03m.Z": "unassigned (no obs file of this station)",
+  "met/v2.00/mbar1800.03m.Z": "unassigned (no obs file of this station)",
+  "met/v2.10/badg1800.20m.Z": "held-out",
+  "met/v2.10/badg2740.26m.gz": "held-out",
+  "met/v2.10/bahr1800.03m.Z": "calibration",
+  "met/v2.10/brus1800.03m.Z": "calibration",
+  "met/v2.10/kit31800.15m.Z": "calibration",
+  "met/v2.10/lpgs1800.03m.Z": "calibration",
+  "met/v2.10/ous21800.03m.Z": "calibration",
+  "met/v2.10/petp1800.03m.Z": "unassigned (no obs file of this station)",
+  "met/v2.10/qui11800.03m.Z": "unassigned (no obs file of this station)",
+  "met/v2.10/scor1800.15m.Z": "unassigned (no obs file of this station)",
+  "met/v2.10/sutm1800.15m.Z": "unassigned (no obs file of this station)",
+  "met/v2.10/tash1800.15m.Z": "unassigned (no obs file of this station)",
+  "met/v2.10/unsa1800.15m.Z": "unassigned (no obs file of this station)",
+  "met/v2.10/urum1800.15m.Z": "held-out",
+  "met/v2.10/vill1800.03m.Z": "held-out",
+  "met/v2.10/wind1800.15m.Z": "calibration",
+  "met/v2.11/aruc1800.20m.Z": "calibration",
+  "met/v2.11/bamf1800.15m.Z": "unassigned (no obs file of this station)",
+  "met/v2.11/bamf2740.26m.gz": "unassigned (no obs file of this station)",
+  "met/v2.11/chpi1800.15m.Z": "unassigned (no obs file of this station)",
+  "met/v2.11/dav11800.15m.Z": "unassigned (no obs file of this station)",
+  "met/v2.11/hueg1800.15m.Z": "unassigned (no obs file of this station)",
+  "met/v2.11/kiri1800.15m.Z": "unassigned (no obs file of this station)",
+  "met/v2.11/lama1800.15m.Z": "calibration",
+  "met/v2.11/mate1800.15m.Z": "unassigned (no obs file of this station)",
+  "met/v2.11/mchl1800.15m.Z": "unassigned (no obs file of this station)",
+  "met/v3.02/ALIC00AUS_R_20201800000_01D_30S_MM.rnx.gz": "held-out",
+  "met/v3.02/GOP600CZE_R_20151800000_01D_00U_MM.rnx.gz": "held-out",
+  "met/v3.02/GOP700CZE_R_20262740000_01D_MM.rnx.gz": "unassigned (no obs file of this station)",
+  "met/v3.02/HKSL00HKG_R_20201800000_01D_MM.rnx.gz": "calibration",
+  "met/v3.02/HKWS00HKG_R_20201800000_01D_MM.rnx.gz": "held-out",
+  "met/v3.02/HKWS00HKG_R_20262740000_01D_MM.rnx.gz": "held-out",
+  "met/v3.02/ZIMM00CHE_R_20201800000_01D_30M_MM.rnx.gz": "unassigned (no obs file of this station)",
+  "met/v3.03/BAKO00IDN_R_20201800000_01D_30S_MM.rnx.gz": "held-out",
+  "met/v3.03/DARW00AUS_R_20201800000_01D_30S_MM.rnx.gz": "unassigned (no obs file of this station)",
+  "met/v3.04/GOPE00CZE_R_20201800000_01D_MM.rnx.gz": "unassigned (no obs file of this station)",
+  "met/v3.04/GOPE00CZE_R_20262740000_01D_MM.rnx.gz": "unassigned (no obs file of this station)",
+  "met/v3.04/KIT300UZB_R_20201800000_01D_05M_MM.rnx.gz": "calibration",
+  "met/v3.04/LEIJ00DEU_R_20201800000_01D_10S_MM.rnx.gz": "unassigned (no obs file of this station)",
+  "met/v3.04/NYA200NOR_R_20201800000_01D_05M_MM.rnx.gz": "held-out",
+  "met/v3.04/OBE400DEU_R_20201800000_01D_05M_MM.rnx.gz": "unassigned (no obs file of this station)",
+  "met/v3.04/OUS200NZL_R_20201800000_01D_05M_MM.rnx.gz": "calibration",
+  "met/v3.04/SGOC00LKA_R_20201800000_01D_05M_MM.rnx.gz": "unassigned (no obs file of this station)",
+  "met/v3.04/SUTM00ZAF_R_20201800000_01D_05M_MM.rnx.gz": "unassigned (no obs file of this station)",
+  "met/v3.04/UTQI00USA_R_20201800000_01D_05M_MM.rnx.gz": "calibration",
+  "met/v3.05/ACRG00GHA_R_20262740000_01D_05M_MM.rnx.gz": "calibration",
+  "met/v3.05/BAUT00DEU_R_20262740000_01D_10S_MM.rnx.gz": "calibration",
+  "met/v3.05/BIK000KGZ_R_20262740000_01D_05M_MM.rnx.gz": "held-out",
+  "met/v3.05/BRMG00DEU_R_20262740000_01D_10S_MM.rnx.gz": "calibration",
+  "met/v3.05/ENAO00PRT_R_20262740000_01D_05M_MM.rnx.gz": "unassigned (no obs file of this station)",
+  "met/v3.05/HUMG00VNM_R_20262740000_01D_05M_MM.rnx.gz": "unassigned (no obs file of this station)",
+  "met/v3.05/JOG200IDN_R_20262740000_01D_05M_MM.rnx.gz": "unassigned (no obs file of this station)",
+  "met/v3.05/LEIJ00DEU_R_20262740000_01D_10S_MM.rnx.gz": "unassigned (no obs file of this station)",
+  "met/v3.05/LPGS00ARG_R_20262740000_01D_05M_MM.rnx.gz": "calibration",
+  "met/v3.05/MIZU00JPN_R_20262740000_01D_05M_MM.rnx.gz": "calibration",
+  "met/v4.00/GOP600CZE_R_20262740000_01D_MM.rnx.gz": "held-out"
+ },
+ "coverage": {
+  "cadence": {
+   "1 s": {
+    "calibration": {
+     "files": 63,
+     "stations": 16
+    },
+    "held-out": {
+     "files": 58,
+     "stations": 19
+    }
+   },
+   "2-15 s": {
+    "calibration": {
+     "files": 14,
+     "stations": 10
+    },
+    "held-out": {
+     "files": 14,
+     "stations": 11
+    }
+   },
+   "30 s": {
+    "calibration": {
+     "files": 155,
+     "stations": 111
+    },
+    "held-out": {
+     "files": 159,
+     "stations": 111
+    }
+   }
+  },
+  "version": {
+   "2.x": {
+    "calibration": {
+     "files": 66,
+     "stations": 55
+    },
+    "held-out": {
+     "files": 64,
+     "stations": 58
+    }
+   },
+   "3.00-3.03": {
+    "calibration": {
+     "files": 59,
+     "stations": 31
+    },
+    "held-out": {
+     "files": 54,
+     "stations": 41
+    }
+   },
+   "3.04-3.05": {
+    "calibration": {
+     "files": 94,
+     "stations": 48
+    },
+    "held-out": {
+     "files": 97,
+     "stations": 38
+    }
+   },
+   "4.x": {
+    "calibration": {
+     "files": 13,
+     "stations": 12
+    },
+    "held-out": {
+     "files": 16,
+     "stations": 13
+    }
+   }
+  },
+  "maker": {
+   "ALERTGEO": {
+    "calibration": {
+     "files": 1,
+     "stations": 1
+    },
+    "held-out": {
+     "files": 0,
+     "stations": 0
+    }
+   },
+   "AOA": {
+    "calibration": {
+     "files": 6,
+     "stations": 6
+    },
+    "held-out": {
+     "files": 7,
+     "stations": 6
+    }
+   },
+   "ASHTECH": {
+    "calibration": {
+     "files": 9,
+     "stations": 8
+    },
+    "held-out": {
+     "files": 8,
+     "stations": 8
+    }
+   },
+   "CHC": {
+    "calibration": {
+     "files": 1,
+     "stations": 1
+    },
+    "held-out": {
+     "files": 19,
+     "stations": 3
+    }
+   },
+   "ITT": {
+    "calibration": {
+     "files": 2,
+     "stations": 2
+    },
+    "held-out": {
+     "files": 3,
+     "stations": 3
+    }
+   },
+   "JAVAD": {
+    "calibration": {
+     "files": 38,
+     "stations": 20
+    },
+    "held-out": {
+     "files": 35,
+     "stations": 15
+    }
+   },
+   "JPS": {
+    "calibration": {
+     "files": 5,
+     "stations": 4
+    },
+    "held-out": {
+     "files": 6,
+     "stations": 6
+    }
+   },
+   "LEICA": {
+    "calibration": {
+     "files": 38,
+     "stations": 18
+    },
+    "held-out": {
+     "files": 37,
+     "stations": 20
+    }
+   },
+   "NOV": {
+    "calibration": {
+     "files": 3,
+     "stations": 3
+    },
+    "held-out": {
+     "files": 6,
+     "stations": 5
+    }
+   },
+   "PANDA": {
+    "calibration": {
+     "files": 1,
+     "stations": 1
+    },
+    "held-out": {
+     "files": 0,
+     "stations": 0
+    }
+   },
+   "ROGUE": {
+    "calibration": {
+     "files": 5,
+     "stations": 5
+    },
+    "held-out": {
+     "files": 5,
+     "stations": 5
+    }
+   },
+   "SEPT": {
+    "calibration": {
+     "files": 53,
+     "stations": 36
+    },
+    "held-out": {
+     "files": 51,
+     "stations": 36
+    }
+   },
+   "STONEX": {
+    "calibration": {
+     "files": 5,
+     "stations": 2
+    },
+    "held-out": {
+     "files": 6,
+     "stations": 2
+    }
+   },
+   "TOPCON": {
+    "calibration": {
+     "files": 0,
+     "stations": 0
+    },
+    "held-out": {
+     "files": 1,
+     "stations": 1
+    }
+   },
+   "TPS": {
+    "calibration": {
+     "files": 18,
+     "stations": 7
+    },
+    "held-out": {
+     "files": 19,
+     "stations": 8
+    }
+   },
+   "TRIMBLE": {
+    "calibration": {
+     "files": 45,
+     "stations": 25
+    },
+    "held-out": {
+     "files": 27,
+     "stations": 21
+    }
+   },
+   "ZY12": {
+    "calibration": {
+     "files": 2,
+     "stations": 2
+    },
+    "held-out": {
+     "files": 1,
+     "stations": 1
+    }
+   }
+  },
+  "receiver": {
+   "ALERTGEO RESOLUTE": {
+    "calibration": {
+     "files": 1,
+     "stations": 1
+    },
+    "held-out": {
+     "files": 0,
+     "stations": 0
+    }
+   },
+   "AOA BENCHMARK ACT": {
+    "calibration": {
+     "files": 4,
+     "stations": 4
+    },
+    "held-out": {
+     "files": 2,
+     "stations": 2
+    }
+   },
+   "AOA SNR-12 ACT": {
+    "calibration": {
+     "files": 1,
+     "stations": 1
+    },
+    "held-out": {
+     "files": 2,
+     "stations": 1
+    }
+   },
+   "AOA SNR-8000 ACT": {
+    "calibration": {
+     "files": 1,
+     "stations": 1
+    },
+    "held-out": {
+     "files": 3,
+     "stations": 3
+    }
+   },
+   "ASHTECH UZ-12": {
+    "calibration": {
+     "files": 3,
+     "stations": 2
+    },
+    "held-out": {
+     "files": 2,
+     "stations": 2
+    }
+   },
+   "ASHTECH Z-XII3": {
+    "calibration": {
+     "files": 4,
+     "stations": 4
+    },
+    "held-out": {
+     "files": 3,
+     "stations": 3
+    }
+   },
+   "ASHTECH Z-XII3T": {
+    "calibration": {
+     "files": 2,
+     "stations": 2
+    },
+    "held-out": {
+     "files": 0,
+     "stations": 0
+    }
+   },
+   "ASHTECH Z18": {
+    "calibration": {
+     "files": 0,
+     "stations": 0
+    },
+    "held-out": {
+     "files": 3,
+     "stations": 3
+    }
+   },
+   "CHC P5E": {
+    "calibration": {
+     "files": 1,
+     "stations": 1
+    },
+    "held-out": {
+     "files": 19,
+     "stations": 3
+    }
+   },
+   "ITT 3750300": {
+    "calibration": {
+     "files": 2,
+     "stations": 2
+    },
+    "held-out": {
+     "files": 3,
+     "stations": 3
+    }
+   },
+   "JAVAD TRE_3": {
+    "calibration": {
+     "files": 2,
+     "stations": 2
+    },
+    "held-out": {
+     "files": 2,
+     "stations": 1
+    }
+   },
+   "JAVAD TRE_3 DELTA": {
+    "calibration": {
+     "files": 16,
+     "stations": 5
+    },
+    "held-out": {
+     "files": 20,
+     "stations": 4
+    }
+   },
+   "JAVAD TRE_3N DELTA": {
+    "calibration": {
+     "files": 2,
+     "stations": 1
+    },
+    "held-out": {
+     "files": 1,
+     "stations": 1
+    }
+   },
+   "JAVAD TRE_3S": {
+    "calibration": {
+     "files": 2,
+     "stations": 1
+    },
+    "held-out": {
+     "files": 0,
+     "stations": 0
+    }
+   },
+   "JAVAD TRE_3S DELTA": {
+    "calibration": {
+     "files": 3,
+     "stations": 2
+    },
+    "held-out": {
+     "files": 1,
+     "stations": 1
+    }
+   },
+   "JAVAD TRE_G2T DELTA": {
+    "calibration": {
+     "files": 1,
+     "stations": 1
+    },
+    "held-out": {
+     "files": 3,
+     "stations": 1
+    }
+   },
+   "JAVAD TRE_G3T DELTA": {
+    "calibration": {
+     "files": 3,
+     "stations": 1
+    },
+    "held-out": {
+     "files": 0,
+     "stations": 0
+    }
+   },
+   "JAVAD TRE_G3TH": {
+    "calibration": {
+     "files": 1,
+     "stations": 1
+    },
+    "held-out": {
+     "files": 0,
+     "stations": 0
+    }
+   },
+   "JAVAD TRE_G3TH DELTA": {
+    "calibration": {
+     "files": 7,
+     "stations": 6
+    },
+    "held-out": {
+     "files": 7,
+     "stations": 6
+    }
+   },
+   "JAVAD TRE_G3TH SIGMA": {
+    "calibration": {
+     "files": 0,
+     "stations": 0
+    },
+    "held-out": {
+     "files": 1,
+     "stations": 1
+    }
+   },
+   "JAVAD TR_G3TH": {
+    "calibration": {
+     "files": 1,
+     "stations": 1
+    },
+    "held-out": {
+     "files": 0,
+     "stations": 0
+    }
+   },
+   "JPS EGGDT": {
+    "calibration": {
+     "files": 0,
+     "stations": 0
+    },
+    "held-out": {
+     "files": 1,
+     "stations": 1
+    }
+   },
+   "JPS EUROCARD": {
+    "calibration": {
+     "files": 0,
+     "stations": 0
+    },
+    "held-out": {
+     "files": 2,
+     "stations": 2
+    }
+   },
+   "JPS E_GGD": {
+    "calibration": {
+     "files": 1,
+     "stations": 1
+    },
+    "held-out": {
+     "files": 0,
+     "stations": 0
+    }
+   },
+   "JPS LEGACY": {
+    "calibration": {
+     "files": 4,
+     "stations": 3
+    },
+    "held-out": {
+     "files": 3,
+     "stations": 3
+    }
+   },
+   "LEICA CRS1000": {
+    "calibration": {
+     "files": 1,
+     "stations": 1
+    },
+    "held-out": {
+     "files": 1,
+     "stations": 1
+    }
+   },
+   "LEICA GR10": {
+    "calibration": {
+     "files": 1,
+     "stations": 1
+    },
+    "held-out": {
+     "files": 2,
+     "stations": 2
+    }
+   },
+   "LEICA GR25": {
+    "calibration": {
+     "files": 5,
+     "stations": 4
+    },
+    "held-out": {
+     "files": 5,
+     "stations": 4
+    }
+   },
+   "LEICA GR30": {
+    "calibration": {
+     "files": 3,
+     "stations": 2
+    },
+    "held-out": {
+     "files": 3,
+     "stations": 2
+    }
+   },
+   "LEICA GR50": {
+    "calibration": {
+     "files": 24,
+     "stations": 8
+    },
+    "held-out": {
+     "files": 21,
+     "stations": 7
+    }
+   },
+   "LEICA GRX1200GGPRO": {
+    "calibration": {
+     "files": 3,
+     "stations": 3
+    },
+    "held-out": {
+     "files": 3,
+     "stations": 2
+    }
+   },
+   "LEICA GRX1200PRO": {
+    "calibration": {
+     "files": 1,
+     "stations": 1
+    },
+    "held-out": {
+     "files": 0,
+     "stations": 0
+    }
+   },
+   "LEICA RS500": {
+    "calibration": {
+     "files": 0,
+     "stations": 0
+    },
+    "held-out": {
+     "files": 1,
+     "stations": 1
+    }
+   },
+   "LEICA SR9500": {
+    "calibration": {
+     "files": 0,
+     "stations": 0
+    },
+    "held-out": {
+     "files": 1,
+     "stations": 1
+    }
+   },
+   "NOV OEM4-G2": {
+    "calibration": {
+     "files": 0,
+     "stations": 0
+    },
+    "held-out": {
+     "files": 1,
+     "stations": 1
+    }
+   },
+   "NOV OEM6": {
+    "calibration": {
+     "files": 2,
+     "stations": 2
+    },
+    "held-out": {
+     "files": 3,
+     "stations": 3
+    }
+   },
+   "NOV OEMV3": {
+    "calibration": {
+     "files": 1,
+     "stations": 1
+    },
+    "held-out": {
+     "files": 2,
+     "stations": 1
+    }
+   },
+   "PANDA PD51A": {
+    "calibration": {
+     "files": 1,
+     "stations": 1
+    },
+    "held-out": {
+     "files": 0,
+     "stations": 0
+    }
+   },
+   "ROGUE SNR-12 RM": {
+    "calibration": {
+     "files": 1,
+     "stations": 1
+    },
+    "held-out": {
+     "files": 0,
+     "stations": 0
+    }
+   },
+   "ROGUE SNR-8000": {
+    "calibration": {
+     "files": 3,
+     "stations": 3
+    },
+    "held-out": {
+     "files": 3,
+     "stations": 3
+    }
+   },
+   "ROGUE SNR-8100": {
+    "calibration": {
+     "files": 0,
+     "stations": 0
+    },
+    "held-out": {
+     "files": 2,
+     "stations": 2
+    }
+   },
+   "ROGUE SNR-8C": {
+    "calibration": {
+     "files": 1,
+     "stations": 1
+    },
+    "held-out": {
+     "files": 0,
+     "stations": 0
+    }
+   },
+   "SEPT ASTERX4": {
+    "calibration": {
+     "files": 3,
+     "stations": 2
+    },
+    "held-out": {
+     "files": 0,
+     "stations": 0
+    }
+   },
+   "SEPT POLARX3ETR": {
+    "calibration": {
+     "files": 1,
+     "stations": 1
+    },
+    "held-out": {
+     "files": 0,
+     "stations": 0
+    }
+   },
+   "SEPT POLARX4": {
+    "calibration": {
+     "files": 1,
+     "stations": 1
+    },
+    "held-out": {
+     "files": 3,
+     "stations": 3
+    }
+   },
+   "SEPT POLARX4TR": {
+    "calibration": {
+     "files": 4,
+     "stations": 3
+    },
+    "held-out": {
+     "files": 2,
+     "stations": 1
+    }
+   },
+   "SEPT POLARX5": {
+    "calibration": {
+     "files": 30,
+     "stations": 20
+    },
+    "held-out": {
+     "files": 31,
+     "stations": 26
+    }
+   },
+   "SEPT POLARX5E": {
+    "calibration": {
+     "files": 0,
+     "stations": 0
+    },
+    "held-out": {
+     "files": 1,
+     "stations": 1
+    }
+   },
+   "SEPT POLARX5S": {
+    "calibration": {
+     "files": 2,
+     "stations": 2
+    },
+    "held-out": {
+     "files": 1,
+     "stations": 1
+    }
+   },
+   "SEPT POLARX5TR": {
+    "calibration": {
+     "files": 12,
+     "stations": 9
+    },
+    "held-out": {
+     "files": 12,
+     "stations": 6
+    }
+   },
+   "SEPT SSRC3": {
+    "calibration": {
+     "files": 0,
+     "stations": 0
+    },
+    "held-out": {
+     "files": 1,
+     "stations": 1
+    }
+   },
+   "STONEX SC2200": {
+    "calibration": {
+     "files": 5,
+     "stations": 2
+    },
+    "held-out": {
+     "files": 6,
+     "stations": 2
+    }
+   },
+   "TOPCON GP-R1DY": {
+    "calibration": {
+     "files": 0,
+     "stations": 0
+    },
+    "held-out": {
+     "files": 1,
+     "stations": 1
+    }
+   },
+   "TPS E_GGD": {
+    "calibration": {
+     "files": 0,
+     "stations": 0
+    },
+    "held-out": {
+     "files": 1,
+     "stations": 1
+    }
+   },
+   "TPS GB-1000": {
+    "calibration": {
+     "files": 1,
+     "stations": 1
+    },
+    "held-out": {
+     "files": 0,
+     "stations": 0
+    }
+   },
+   "TPS LEGACY": {
+    "calibration": {
+     "files": 0,
+     "stations": 0
+    },
+    "held-out": {
+     "files": 1,
+     "stations": 1
+    }
+   },
+   "TPS NET-G3A": {
+    "calibration": {
+     "files": 1,
+     "stations": 1
+    },
+    "held-out": {
+     "files": 4,
+     "stations": 2
+    }
+   },
+   "TPS NET-G5": {
+    "calibration": {
+     "files": 12,
+     "stations": 3
+    },
+    "held-out": {
+     "files": 11,
+     "stations": 3
+    }
+   },
+   "TPS NETG3": {
+    "calibration": {
+     "files": 4,
+     "stations": 2
+    },
+    "held-out": {
+     "files": 1,
+     "stations": 1
+    }
+   },
+   "TPS ODYSSEY_E": {
+    "calibration": {
+     "files": 0,
+     "stations": 0
+    },
+    "held-out": {
+     "files": 1,
+     "stations": 1
+    }
+   },
+   "TRIMBLE 4000SSE": {
+    "calibration": {
+     "files": 1,
+     "stations": 1
+    },
+    "held-out": {
+     "files": 1,
+     "stations": 1
+    }
+   },
+   "TRIMBLE 4000SSI": {
+    "calibration": {
+     "files": 5,
+     "stations": 3
+    },
+    "held-out": {
+     "files": 4,
+     "stations": 4
+    }
+   },
+   "TRIMBLE 4700": {
+    "calibration": {
+     "files": 1,
+     "stations": 1
+    },
+    "held-out": {
+     "files": 2,
+     "stations": 2
+    }
+   },
+   "TRIMBLE 5700": {
+    "calibration": {
+     "files": 0,
+     "stations": 0
+    },
+    "held-out": {
+     "files": 1,
+     "stations": 1
+    }
+   },
+   "TRIMBLE ALLOY": {
+    "calibration": {
+     "files": 21,
+     "stations": 7
+    },
+    "held-out": {
+     "files": 7,
+     "stations": 5
+    }
+   },
+   "TRIMBLE BD970": {
+    "calibration": {
+     "files": 0,
+     "stations": 0
+    },
+    "held-out": {
+     "files": 1,
+     "stations": 1
+    }
+   },
+   "TRIMBLE NETR5": {
+    "calibration": {
+     "files": 1,
+     "stations": 1
+    },
+    "held-out": {
+     "files": 0,
+     "stations": 0
+    }
+   },
+   "TRIMBLE NETR8": {
+    "calibration": {
+     "files": 1,
+     "stations": 1
+    },
+    "held-out": {
+     "files": 0,
+     "stations": 0
+    }
+   },
+   "TRIMBLE NETR9": {
+    "calibration": {
+     "files": 12,
+     "stations": 10
+    },
+    "held-out": {
+     "files": 9,
+     "stations": 8
+    }
+   },
+   "TRIMBLE NETRS": {
+    "calibration": {
+     "files": 2,
+     "stations": 2
+    },
+    "held-out": {
+     "files": 1,
+     "stations": 1
+    }
+   },
+   "TRIMBLE R9S": {
+    "calibration": {
+     "files": 1,
+     "stations": 1
+    },
+    "held-out": {
+     "files": 1,
+     "stations": 1
+    }
+   },
+   "ZY12": {
+    "calibration": {
+     "files": 2,
+     "stations": 2
+    },
+    "held-out": {
+     "files": 1,
+     "stations": 1
+    }
+   }
+  },
+  "systems": {
+   "CEGIJR": {
+    "calibration": {
+     "files": 15,
+     "stations": 3
+    },
+    "held-out": {
+     "files": 12,
+     "stations": 1
+    }
+   },
+   "CEGIJRS": {
+    "calibration": {
+     "files": 5,
+     "stations": 5
+    },
+    "held-out": {
+     "files": 5,
+     "stations": 4
+    }
+   },
+   "CEGIR": {
+    "calibration": {
+     "files": 2,
+     "stations": 1
+    },
+    "held-out": {
+     "files": 3,
+     "stations": 1
+    }
+   },
+   "CEGIRS": {
+    "calibration": {
+     "files": 8,
+     "stations": 5
+    },
+    "held-out": {
+     "files": 7,
+     "stations": 4
+    }
+   },
+   "CEGJR": {
+    "calibration": {
+     "files": 12,
+     "stations": 11
+    },
+    "held-out": {
+     "files": 13,
+     "stations": 7
+    }
+   },
+   "CEGJRS": {
+    "calibration": {
+     "files": 8,
+     "stations": 8
+    },
+    "held-out": {
+     "files": 13,
+     "stations": 12
+    }
+   },
+   "CEGR": {
+    "calibration": {
+     "files": 49,
+     "stations": 19
+    },
+    "held-out": {
+     "files": 51,
+     "stations": 20
+    }
+   },
+   "CEGRS": {
+    "calibration": {
+     "files": 21,
+     "stations": 16
+    },
+    "held-out": {
+     "files": 24,
+     "stations": 18
+    }
+   },
+   "CGR": {
+    "calibration": {
+     "files": 1,
+     "stations": 1
+    },
+    "held-out": {
+     "files": 1,
+     "stations": 1
+    }
+   },
+   "EG": {
+    "calibration": {
+     "files": 1,
+     "stations": 1
+    },
+    "held-out": {
+     "files": 0,
+     "stations": 0
+    }
+   },
+   "EGIJRS": {
+    "calibration": {
+     "files": 1,
+     "stations": 1
+    },
+    "held-out": {
+     "files": 1,
+     "stations": 1
+    }
+   },
+   "EGIRS": {
+    "calibration": {
+     "files": 1,
+     "stations": 1
+    },
+    "held-out": {
+     "files": 0,
+     "stations": 0
+    }
+   },
+   "EGJR": {
+    "calibration": {
+     "files": 15,
+     "stations": 2
+    },
+    "held-out": {
+     "files": 4,
+     "stations": 3
+    }
+   },
+   "EGJRS": {
+    "calibration": {
+     "files": 1,
+     "stations": 1
+    },
+    "held-out": {
+     "files": 1,
+     "stations": 1
+    }
+   },
+   "EGR": {
+    "calibration": {
+     "files": 18,
+     "stations": 15
+    },
+    "held-out": {
+     "files": 18,
+     "stations": 15
+    }
+   },
+   "EGRS": {
+    "calibration": {
+     "files": 5,
+     "stations": 5
+    },
+    "held-out": {
+     "files": 2,
+     "stations": 2
+    }
+   },
+   "EGS": {
+    "calibration": {
+     "files": 1,
+     "stations": 1
+    },
+    "held-out": {
+     "files": 3,
+     "stations": 1
+    }
+   },
+   "G": {
+    "calibration": {
+     "files": 37,
+     "stations": 32
+    },
+    "held-out": {
+     "files": 37,
+     "stations": 35
+    }
+   },
+   "GR": {
+    "calibration": {
+     "files": 30,
+     "stations": 18
+    },
+    "held-out": {
+     "files": 35,
+     "stations": 22
+    }
+   },
+   "GRS": {
+    "calibration": {
+     "files": 1,
+     "stations": 1
+    },
+    "held-out": {
+     "files": 1,
+     "stations": 1
+    }
+   }
+  }
+ },
+ "in_one_half_only": {
+  "cadence": [],
+  "version": [],
+  "maker": [
+   "ALERTGEO",
+   "PANDA",
+   "TOPCON"
+  ],
+  "receiver": [
+   "ALERTGEO RESOLUTE",
+   "ASHTECH Z-XII3T",
+   "ASHTECH Z18",
+   "JAVAD TRE_3S",
+   "JAVAD TRE_G3T DELTA",
+   "JAVAD TRE_G3TH",
+   "JAVAD TRE_G3TH SIGMA",
+   "JAVAD TR_G3TH",
+   "JPS EGGDT",
+   "JPS EUROCARD",
+   "JPS E_GGD",
+   "LEICA GRX1200PRO",
+   "LEICA RS500",
+   "LEICA SR9500",
+   "NOV OEM4-G2",
+   "PANDA PD51A",
+   "ROGUE SNR-12 RM",
+   "ROGUE SNR-8100",
+   "ROGUE SNR-8C",
+   "SEPT ASTERX4",
+   "SEPT POLARX3ETR",
+   "SEPT POLARX5E",
+   "SEPT SSRC3",
+   "TOPCON GP-R1DY",
+   "TPS E_GGD",
+   "TPS GB-1000",
+   "TPS LEGACY",
+   "TPS ODYSSEY_E",
+   "TRIMBLE 5700",
+   "TRIMBLE BD970",
+   "TRIMBLE NETR5",
+   "TRIMBLE NETR8"
+  ],
+  "systems": [
+   "EG",
+   "EGIRS"
+  ]
+ }
+}

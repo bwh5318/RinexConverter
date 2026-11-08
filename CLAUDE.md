@@ -15,7 +15,7 @@ since: newer decisions in `docs/DECISIONS.md` win over the plan where they diffe
    before changing any conversion code.**
 2. **rinexqc**: measures RINEX quality as completely as the data allows (PLAN §5).
 
-**Status (2026-11-03):**
+**Status (2026-11-08):**
 - **rinexconv 1.0 is done** (milestones M0a–M8). 43 review rounds (Sonnet, Opus, Codex Sol 6.1 and
   Astra) ended with every reviewer at 9/10 and confident (`docs/REVIEW_LOG.md`). Unit suite 1,060+
   green; full corpus run: 5,280 conversions, 0 crashes, token problems, idempotence failures or
@@ -24,12 +24,17 @@ since: newer decisions in `docs/DECISIONS.md` win over the plan where they diffe
 - **Speed work (2026-11-06):** conversions 1.7-1.9x faster with not one output, report or refusal byte
   changed (`tools/digest_outputs.py`: 13,915 corpus conversions identical to the original code); Codex
   Sol 6.1 xhigh 9/10, confident. Suite 1,108 passed. A change to a fast path must keep its fallback and
-  pass a `--compare` of two digest runs (docs/DECISIONS.md, "speed work").
-- **rinexqc is not started.** Its plan is PLAN.md revision 4 (§3.9, §5, Q milestones; reviewed by
-  Codex Sol 6.1 xhigh and Opus, 2026-11-06). Next: **Q0a** (`docs/QC_METRICS.md` v0, the schema, the
-  invariance table, Q1's gates, and the user's decisions D1-D5 of PLAN §5.10) and **Q0b**
-  (`rinexcore/cddis.py`, corpus additions, Anubis and RTKLIB), then Q1. The working Earthdata client
-  is in `tools/build_corpus.py`.
+  pass a `--compare` of two digest runs, with `--added none` (docs/DECISIONS.md, "speed work").
+- **rinexqc** (plan: PLAN.md revision 4, §3.9, §5, Q milestones). **Q0a done** (committed
+  2026-11-07): `docs/QC_METRICS.md` v0, `docs/QC_SCHEMA.md` v0, `tests/expectations/qc_invariance.json`,
+  the user's decisions D1-D6; review rounds 3-4 after the commit (Opus and Sol 8/10) changed wording
+  that the user must sign off again. **Q0b** (2026-11-08, not committed yet): the CDDIS/BKG client
+  `rinexcore/cddis.py`; the GLONASS channel lookup, the damage set and the version lists moved into
+  rinexcore (13,915 digests unchanged); the named nav fields; pinned IGS files, 200 site logs, 11
+  ICDs with texts and RTKLIB-EX; 158 corpus additions; the frozen station split; the resource
+  targets (docs/ENVIRONMENT.md). The user still decides: Anubis (needs an account), the QZSS and
+  GLONASS ICD sources, the reworded Q1 gates and the targets' margins (docs/DECISIONS.md, newest
+  entries). Next: Q1.
 
 ## Non-negotiable rules
 
@@ -73,18 +78,21 @@ since: newer decisions in `docs/DECISIONS.md` win over the plan where they diffe
 | `docs/HATANAKA.md` | The Compact RINEX grammar, from `crx2rnx.c` |
 | `docs/PHASE_ALIGNMENT.md` | Every phase-shift table 3.01–4.02, PDF-checked, behind `--align-phases` |
 | `docs/SPEC_TABLES.md`, `docs/CDDIS.md`, `docs/ENVIRONMENT.md` | Spec-table notes; how to download from CDDIS; the machines, packages and **performance budgets** |
-| `rinexcore/` | Readers/writers (`obs.py`, `nav.py`, `met.py`, `header.py`), spec tables (`spec/`), codecs (`io/`: hatanaka, compress, archive, spool), validator (`validate.py`) |
+| `rinexcore/` | Readers/writers (`obs.py`, `nav.py`, `met.py`, `header.py`), spec tables (`spec/`, with the named nav fields `spec/navfields.py`), codecs (`io/`: hatanaka, compress, archive, spool), validator (`validate.py`, with the data-damage set), GLONASS channels and slot records (`glonass.py`), the CDDIS/BKG client (`cddis.py`: the only module that may use `requests`) |
 | `rinexconv/` | Rules (`obsconv.py`, `codemap.py`, `navconv.py`, `navcorr.py`, `leap.py`, `metconv.py`), `engine.py` (`convert_data` and the transactional writer), `cli.py`, `report.py` |
 | `tests/unit/` | pytest suite: `python -m pytest -q -p no:cacheprovider tests/unit` (about 3-4 min) |
 | `tests/independent/` | The independent checks: token comparators, header checker, field-by-name nav checker (`navfields.py`), loss table check, generators, and their own tables (JSON) |
 | `tests/expectations/` | `allowed_losses.json` (losses each cell may report, cited) and `code_validity.json` |
-| `tools/corpus_run.py` | Every corpus file to every version with all checks: `python tools/corpus_run.py --kinds obs,nav,met --jobs 12 --out data/out/<name>` (45-80 min); prints throughput against the budgets |
+| `tools/corpus_run.py` | Every corpus file to every version with all checks: `python tools/corpus_run.py --kinds obs,nav,met --jobs 12 --out data/out/<name>` (45-80 min); prints throughput against the budgets. `--added none` is the converter's 480-file acceptance set (with its original companions), `--added Q0b` the QC additions |
 | `tools/outcome_check.py` | The two PLAN §4 outcome checks (no companion -> refused-missing-information; --drop-unresolvable -> converted-with-removal) |
-| `tools/build_corpus.py`, `tools/check_hatanaka.py`, `tools/fetch_*.py` | Corpus builder/verifier with the Earthdata client; Hatanaka oracle comparison; companion and high-rate fetchers |
+| `tools/build_corpus.py`, `tools/check_hatanaka.py`, `tools/fetch_*.py` | Corpus builder/verifier; Hatanaka oracle comparison; companion and high-rate fetchers; `fetch_reference.py` (the pinned IGS files and ICDs of D2/D6, `tools/reference_pins.json`, `--verify`) |
+| `tools/build_qc_additions.py`, `tools/qc_split.py`, `tools/measure_reader.py` | rinexqc groundwork (Q0b): the corpus additions of PLAN §5.9; the frozen station split `tests/corpus/qc_split.json` (`--check`); the reader's time and memory on the budget files |
+| `tools/digest_outputs.py` | sha256 of every conversion's output and report; `--compare` proves a change left every byte alone (reference: `data/out/digests_final.jsonl`, the 480 files: run with `--added none`) |
 | `specs/*.pdf`, `specs/text/*.txt` | Official RINEX documents 2.10–4.02 and text extractions with `===== page N =====` markers. Grep the text; check important tables against the PDF |
 | `specs/hatanaka/src/` | RNXCMP 4.2.0 source: the authority for the Hatanaka grammar (GSI licence: cite Hatanaka 2008) |
 | `reference/` | Read-only code from the desktop projects (gitignored). Read `reference/README.md` first |
-| `data/corpus/<obs\|nav\|met>/v<version>/` | 480 real CDDIS files (gitignored); manifest `tests/corpus/manifest.json` |
+| `data/corpus/<obs\|nav\|met>/v<version>/` | 638 real CDDIS files (gitignored): the converter's 480 plus 158 QC additions tagged `"added": "Q0b"`; manifest `tests/corpus/manifest.json` |
+| `data/pinned/` | The pinned downloads of D2/D6 (IGS files, site logs, ICD PDFs; gitignored) |
 
 ## How to work
 
@@ -118,10 +126,11 @@ them through a `conftest.py` helper that skips when one is missing.
 | Oracle | Status | Get it |
 |---|---|---|
 | CRX2RNX 4.2.0 | Here (`reference/tools/rnxcmp-4.2.0/`, `tools/oracles/rnxcmp/`) | — |
-| RNX2CRX 4.2.0 | Here (`tools/oracles/rnxcmp/`); our encoder matches it byte for byte on the corpus | — |
-| RTKLIB (`rnx2rtkp`, `convbin`) | Not here; the user said: when rinexqc starts (needed for Q4) | rtklibexplorer "demo5" Windows release on GitHub (ask first) |
-| Anubis | Not here; the user said: when rinexqc starts (needed for Q3) | G-Nut/Anubis from GOP (ask first) |
+| RNX2CRX 4.2.0 | Here (`tools/oracles/rnxcmp/`); our encoder matches it byte for byte apart from line 2 (CRINEX PROG / DATE) on the corpus obs files (docs/HATANAKA.md §10 names the two RNX2CRX refuses) | — |
+| RTKLIB-EX 2.5.1 (`rnx2rtkp`, `convbin`) | Here (`tools/oracles/rtklib/`, fetched in Q0b; needed for Q4) | — |
+| Anubis | Not here: gnutsoftware.com needs an account, the user's step (needed for Q3) | G-Nut/Anubis from GOP |
 | gfzrnx | Not here ("not now": it needs the user's licence) | The user downloads it from GFZ |
+| pdftotext (Xpdf 4.00) | Not an oracle: Git for Windows ships it; `tools/extract_icd_text.py` (a dev tool) uses it to make the ICD texts of D6, pinned with its sha256 | — |
 | teqc | None (retired; the user has no copy) | — |
 
 ## CDDIS in one screen

@@ -36,8 +36,7 @@ from .report import Report
 # warnings that describe the input being off spec (refused under --strict)
 STRICT_WARNINGS = {"OBS.NONSTANDARD-CODE", "OBS.GLONASS-SLOTS-INCOMPLETE", "OBS.PHASESHIFT.NONSTANDARD",
                    "NAV.HDR.TIMECORR.LAYOUT", "NAV.GLO.TK-DAY-BASIS", "OBS.CLOCK.NOT-F12.9"}
-WRITE_VERSIONS = ("2.10", "2.11", "3.00", "3.01", "3.02", "3.03", "3.04", "3.05", "4.00", "4.01", "4.02")
-READ_VERSIONS = ("2.00", "2.01", "2.10", "2.11", "2.12") + WRITE_VERSIONS[2:]
+from rinexcore.rinexfile import READ_VERSIONS, WRITE_VERSIONS  # noqa: E402  (shared: PLAN §3.9)
 
 
 @dataclass
@@ -337,16 +336,9 @@ def _stamp(ld):
 # with its epoch line, RINEX 4 after its '>' line and names the message type).
 _COUNTED_RULES = {"VAL.NAV.RECORD.LINES"}
 _NUMBER = re.compile(r"(?<![A-Za-z0-9])\d+(?![A-Za-z])")
-# Data-level damage (PLAN §1 clause 9): values or records that cannot be read as written, or
-# whose structure is broken. A well-formed record the version does not define (an unknown
-# message type, a non-standard satellite id) is not damage: it is carried and reported.
-_DAMAGE_RULES = {
-    "VAL.OBS.EPOCH.START", "VAL.OBS.EPOCH.SYNTAX", "VAL.OBS.EPOCH.FLAG", "VAL.OBS.EPOCH.TIME",
-    "VAL.OBS.EPOCH.PICOSECONDS", "VAL.OBS.EPOCH.NSAT", "VAL.OBS.EPOCH.SATLIST",
-    "VAL.OBS.EVENT.COUNT", "VAL.OBS.EVENT.RECORD", "VAL.OBS.DATA.FIELD", "VAL.OBS.DATA.LLI",
-    "VAL.OBS.DATA.EXTRA", "VAL.OBS.TRUNCATED",
-    "VAL.NAV.RECORD.START", "VAL.NAV.RECORD.HEAD", "VAL.NAV.EPOCH", "VAL.NAV.LAYOUT", "VAL.NAV.NUMBER",
-    "VAL.MET.EPOCH", "VAL.MET.VALUE", "VAL.MET.CONTINUATION"}
+# Data-level damage (PLAN §1 clause 9): the validator's named set, shared with rinexqc since Q0b
+# (rinexcore/validate.py DAMAGE_RULES, PLAN §3.9).
+from rinexcore.validate import DAMAGE_RULES as _DAMAGE_RULES  # noqa: E402
 
 
 def _input_findings(ld):

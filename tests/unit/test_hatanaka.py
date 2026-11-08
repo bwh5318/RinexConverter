@@ -10,7 +10,8 @@ Run from the repository root:  python -m unittest tests.unit.test_hatanaka -v
   are checked even without the exe (PLAN §1.5c).
 * Corpus tests need data/corpus (gitignored); they are skipped without it. By
   default one small file per (CRINEX, RINEX version) bucket is decoded; set
-  HATANAKA_FULL_CORPUS=1 to decode all 299 (about 5 minutes).
+  HATANAKA_FULL_CORPUS=1 to decode every CRX corpus file (457: the converter's 299 and the
+  158 QC additions of Q0b; about 8 minutes).
 
 Standard library unittest only; pytest can collect these classes too.
 """
@@ -729,7 +730,10 @@ class TestCorpusArchive(unittest.TestCase):
         self.assertEqual(a["version"], "4.2.0")
         self.assertEqual(a["exe_sha256"],
                          "bd8f57ce6a314764305a038816e643d9b7d8759f702197108e65fb732e7f1cca")
-        self.assertEqual(len(a["files"]), 299)
+        with open(MANIFEST, "rb") as f:
+            crx = sorted(e["path"] for e in json.loads(f.read().decode("utf-8"))["files"] if e.get("crx"))
+        self.assertEqual(sorted(a["files"]), crx)      # every CRX corpus file: 299 + 158 (Q0b)
+        self.assertEqual(len(crx), 457)
         self.assertTrue(all(v["exit_code"] == 0 and v["lone_cr"] == 0
                             for v in a["files"].values()))
 

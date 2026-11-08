@@ -8,11 +8,11 @@ assume anything.
 
 ## 1. The login file
 
-A two-line text file: the Earthdata username on line 1, the password on line 2. The
-user's file travels on the F: drive at `F:\RINEXConvert_Analysis_secrets\cddislogin.txt`.
+A two-line text file: the Earthdata username on line 1, the password on line 2. On the
+desktop it sits beside the repository, at `E:\pythontests\RINEXConvert_Analysis_secrets\cddislogin.txt`.
 
-The code looks for it in this order (`tools/build_corpus.py:credential_paths`; use the
-same order in `rinexcore/cddis.py`):
+The code looks for it in this order (`rinexcore/cddis.py:credential_paths`, the same order as
+`tools/build_corpus.py`):
 
 1. The path in the `RINEX_CDDIS_LOGIN` environment variable.
 2. `..\RINEXConvert_Analysis_secrets\cddislogin.txt`, **beside** the repository, not
@@ -72,7 +72,10 @@ and `WWWW` the GPS week. "Seen" lists the RINEX versions the screen actually fou
 | **Merged broadcast nav** | `data/daily/YYYY/brdc/` | `brdcDDD0.YYn.gz` (GPS, **2.00**), `brdcDDD0.YYg.gz` (GLONASS, **2.01**), `BRDC00IGS_R_YYYYDDD0000_01D_MN.rnx.gz` (v3), `BRDM00DLR_S_…_MN.rnx.gz` (v3), **`BRD400DLR_S_…_MN.rnx.gz` (RINEX 4, currently 4.02)** | 2.00–4.02 |
 | High-rate 1 Hz obs | `data/highrate/YYYY/DDD/YYd/HH/` | `…_R_YYYYDDDHHMM_15M_01S_MO.crx.gz` (four 15-min files per hour) | 2.11–4.01 |
 | Hourly obs and nav | `data/hourly/YYYY/DDD/HH/` | `…_01H_30S_MO.crx.gz`, `…_01H_MN.rnx.gz` | 2.11–4.01 |
-| Products (orbits, clocks) | `products/WWWW/` | `IGS0OPSFIN_YYYYDDD0000_01D_15M_ORB.SP3.gz`, `…_05M_CLK.CLK.gz`, `IGS0OPSRAP_…` | — |
+| Products (orbits, clocks) | `products/WWWW/` | `IGS0OPSFIN_YYYYDDD0000_01D_15M_ORB.SP3.gz`, `…_05M_CLK.CLK.gz`, `…_30S_CLK.CLK.gz`, `IGS0OPSRAP_…` | — |
+| MGEX orbits and clocks | `products/WWWW/` too (`COD0MGXFIN`, `GFZ0MGXRAP`, `JAX0MGXFIN`, `WUM0MGXULT`, …). `products/mgex/WWWW/` lists nothing for weeks 1950, 2100, 2237 and 2386 (2026-11-07): don't use it | `…_05M_ORB.SP3.gz`, `…_30S_CLK.CLK.gz`, `…_30S_ATT.OBX.gz` | — |
+| Biases (bias SINEX) | `products/bias/YYYY/` (daily DCB: `GFZ0OPSRAP_…_01D_01D_DCB.BIA.gz`, `CAS0OPSRAP_…`, `CAS1OPSRAP_…`), and OSBs in `products/WWWW/` (`COD0OPSRAP_…_OSB.BIA.gz`, `GFZ0MGXRAP_…`, `IGS2OPSRTS_…`) | `.BIA.gz` | — |
+| IGS20 station coordinates | `products/WWWW/`, daily: `IGS0OPSSNX_YYYYDDD0000_01D_01D_CRD.SNX.gz` (coordinates only, ~100 KB) and `…_SOL.SNX.gz` (full solution, ~13 MB) | `.SNX.gz` | — |
 
 **Rare versions.** The few real RINEX 3.00 and 3.01 obs files in the corpus came from the
 ordinary daily `YYd/` directories of 2017 and 2020: `STK200JPN`, `KOKV00USA`, `USN900USA`
@@ -90,7 +93,25 @@ Notes:
 - `data/daily/YYYY/DDD/` itself lists only `YYDDD.status`, `YYDDD.V3status` and the
   checksum files; the data lives in the subdirectories.
 
-## 4. A minimal client
+## 4. The client: `rinexcore/cddis.py`
+
+Milestone Q0b's client (PLAN §6): listing, `Range` heads, verified and resumable downloads into a
+cache with a sha256 manifest (`<cache>/manifest.jsonl`), at most 4 connections, and the two
+fallbacks of §5. Check the live archive with its selftest (login, listing, Range, SHA512SUMS, a
+verified download, the cache, a resume, a 404):
+
+```
+python -m rinexcore.cddis selftest
+python -m rinexcore.cddis list data/daily/2026/brdc/
+python -m rinexcore.cddis fetch data/daily/2026/brdc/brdc2740.26n.gz --cache data/cache/cddis
+```
+
+Each directory's `SHA512SUMS` (else `MD5SUMS`) lists bare file names (`<hex>  <name>`). A
+missing file or directory is HTTP 404 with an HTML page; an HTML page with HTTP 200 is a login
+failure. The module docstring lists every verification result the cache manifest can hold
+(`sha512`, `md5`, `gzip-crc`, `gzip-crc-unlisted`, `none-unlisted`, `gzip-crc-sums-unavailable`,
+`gzip-crc-mirror`, `none`, `skipped`): a sums file that cannot be read is never taken for a
+missing one, and a malformed one is an error. The minimal version of the same logic, for reading:
 
 ```python
 from urllib.parse import urljoin, urlparse
@@ -129,8 +150,19 @@ Always check that `data` isn't HTML (`b"<html"` in the first 500 bytes) before y
   user's e-mail, then `prot_p()`. It has the same tree under `/gnss/`. See
   `reference/squidy/fetch_data.py:connect`.
 - **BKG mirror, no login:** `https://igs.bkg.bund.de/root_ftp/IGS/`, laid out as
-  `obs/YYYY/DDD/`, `BRDC/YYYY/DDD/` and `products/WWWW/` (see
-  `reference/customkf/bkg_fetch.py`). It holds IGS stations only, not all of CDDIS.
+  `obs/YYYY/DDD/` (daily station obs, nav and met files together), `BRDC/YYYY/DDD/`,
+  `highrate/YYYY/DDD/<hour letter a-x>/` and `products/WWWW/` (checked 2026-11-07; see also
+  `reference/customkf/bkg_fetch.py`). It holds IGS stations only, not all of CDDIS. **Some of its
+  files are compressed again:** on 2026-11-07 its merged nav, station nav and SP3 files held the
+  same RINEX as CDDIS's but other gzip bytes, so CDDIS's checksums do not match them.
+  `rinexcore/cddis.py` refuses such a copy by default (a gzip CRC proves the file intact, not the
+  content the same: any unrelated gzip file passes it); with `accept_recompressed=True` it takes
+  it on its gzip CRC and records `gzip-crc-mirror` with the checksum expected, the one found and
+  the decompressed size and sha256, so the content can be compared with CDDIS's later. The rule
+  is for BKG only: FTPS is CDDIS itself, so its bytes must match. A partial file from one source
+  is never resumed from another. Its daily obs, met and 1 Hz files were byte-identical to CDDIS's.
+- `rinexcore/cddis.py` uses FTPS only when it is given an e-mail address for the anonymous
+  password (`ftps_email`, or `$RINEX_CDDIS_FTPS_EMAIL`); it never takes one from anywhere else.
 
 ## 6. The test corpus
 

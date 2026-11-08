@@ -311,6 +311,12 @@ Run with `tools/check_hatanaka.py`; digests in `tests/oracle/crx2rnx_sha256.json
   4.2.0 and we write 3.1). The other 54 were written by RNX2CRX 2.x betas or receiver
   firmware (Alloy, NetR9): 33 differ in trailing blanks and 19 in where an arc restarts
   (those versions used a different slip rule), 2 are identical.
+* **The QC additions (2026-11-08, milestone Q0b: 158 CRX files, CRINEX 1.0: 10, 3.0: 148; 1 Hz,
+  hourly, storm-day, Doppler and 15 s files; `tools/check_hatanaka.py oracle|decode|rnx2crx
+  --added Q0b`):** CRX2RNX exits 0 with no message on all 158 and our decoder's output is
+  byte-identical to its (2.59 GB of RINEX); RNX2CRX's encoding of each and ours are
+  byte-identical apart from line 2, and our decoder reads RNX2CRX's back. Both archives now hold all 457 CRX
+  corpus files; no earlier entry changed.
 * **CRINEX 3.1:** no corpus file uses it. A RINEX 4.02 fixture with picosecond epochs
   (with and without clock, unchanged values, an event, a slip) is encoded by us as
   CRINEX 3.1 and CRX2RNX returns it exactly; archived with its digests.

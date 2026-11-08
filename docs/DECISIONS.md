@@ -3,7 +3,194 @@
 Newest first. Each entry says what was decided, why, and whether the user still has to
 confirm it. "Verified" means checked by a test or a corpus run; "assumed" means not yet.
 
-## 2026-11-06 — rinexqc Q0a: decisions D1-D5, QC documents v0
+## 2026-11-07 — rinexqc Q0b: QC groundwork
+
+The user: "after they pass or the rounds are over, continue working on the next step". Done in
+this session, PLAN §7 row Q0b:
+- **Moved into rinexcore, unchanged** (PLAN §3.9, rinexqc may not import rinexconv): the GLONASS
+  channel lookup and the `GLONASS SLOT / FRQ #` parser/writer (`rinexcore/glonass.py`; the
+  functions byte-identical, checked before the move; a nav companion is read with rinexcore's own
+  steps in load_bytes' order), the validator's data-damage set ([P6]: `rinexcore/validate.py`
+  `DAMAGE_RULES`, `damage()`) and the version lists (`rinexcore/rinexfile.py`). rinexconv uses the
+  shared objects themselves (`tests/unit/test_shared_core.py`). Proof that no output, report or
+  refusal byte changed: `tools/digest_outputs.py --added none` over the converter's 480 files
+  (every write version, plain, Hatanaka and kept-wrapper modes), compared with the speed work's
+  final digests: **13,915 conversions, 0 differ, 0 extra** (2026-11-08). The companion paths the corpus does not reach (damaged, empty or
+  unsupported-version companions) were run through the last commit's `rinexconv/companion.py` and
+  the new code: 30 cases, the same result or the same message in every one (2026-11-08), and
+  `test_shared_core.py` pins them against `load_bytes(data, lenient=True)`. Observed, not changed: `VAL.OBS.DATA.LLI` is in the damage set but
+  the validator raises it only as a warning, so it has never refused a file.
+- **`rinexcore/cddis.py`** (PLAN §6): listing, Range heads, resumable downloads verified by the
+  directory's SHA512SUMS/MD5SUMS (gzip CRC without one), a cache with a sha256 manifest, at most 4
+  connections, the login sent only to the exact host over https, an HTML 200 or a 401 as a login
+  failure (never routed to a fallback), a 404 as NotFound. Its live selftest passed on 2026-11-07
+  and again, after the review fixes below, on 2026-11-08 (output kept in
+  `data/out/cddis_selftest_2026-11-08.txt`); 53 offline tests with a fake session. Found live:
+  CDDIS answers a missing path with 404 + HTML; `products/mgex/WWWW/` is empty for weeks 1950-2386
+  (MGEX products are in `products/WWWW/`); biases in `products/bias/YYYY/`; IGS20 coordinates daily
+  `IGS0OPSSNX_…_CRD.SNX.gz`; **the BKG mirror re-gzips some files** (merged nav, station nav, SP3:
+  same RINEX, other bytes); FTPS is used only with an address given for its anonymous password
+  (the user's address is never taken). **Review round 1 fixes** (both reviewers found the first
+  three): a partial file is never resumed from another source (each source has its own; only
+  CDDIS's is resumed), a broken transfer (urllib3's errors) is a `TransferError` that moves on to
+  the next source, and a file that fails its gzip check leaves no partial file behind (it looped
+  on 416 before); a malformed sums file is an error (`BadSums`), and a sums file that cannot be
+  read is no longer taken for a missing one (`gzip-crc-sums-unavailable` for a fallback's copy;
+  refused for a file CDDIS itself served when a second read fails too, and for a non-gzip file);
+  a BKG copy that does not match CDDIS's sums is refused unless `accept_recompressed=True`, and
+  then recorded `gzip-crc-mirror` with the checksum expected and found and the decompressed size
+  and sha256 (a CRC proves the gzip intact, not the content the same; the rule is for BKG only);
+  a cached file recorded `skipped` (`verify=False`) is verified when a later fetch asks.
+  **Review round 2 fixes:** a cached copy meets the same rule as a fresh download, across client
+  instances (Sol: a `gzip-crc-mirror` entry was served to a client without
+  `accept_recompressed`, and a skipped CDDIS copy accepted while its sums were unreadable); a
+  fallback's partial file left by a killed process is deleted before that source starts (both
+  reviewers); a cached copy that cannot be verified because the sums cannot be read is refused
+  but kept (Opus: it was deleted, and the new download failed the same way).
+  docs/CDDIS.md updated.
+- **Named nav fields** (`rinexcore/spec/navfields.py`, PLAN §5.4): every RINEX 2/3/4 record type
+  by version range, ~200 documented names, every table cited and checked at its page (29 tests).
+  Written by a subagent from the spec texts without seeing `tests/independent/navfields.py`; the
+  two tables agree on all 126 layouts both cover, by structure, spares and the fields QC reads
+  (times, orbit, issues of data, health, accuracy, fit interval, GLONASS channel), checked in both
+  directions (`tests/unit/test_navfields_cross.py`, with a swapped health field shown to fail it).
+  *Corrected 2026-11-08 (Opus, review round 1):* this entry first said the independent checker
+  gives NavIC NeQuick-N ION records (7 lines, rinex_4.02.txt Table A39 p.121) the 4-line
+  Klobuchar layout. That was wrong: it selects the layout by the ION subtype, as its own callers
+  pass it; the cross test had not passed the subtype. **For the user to confirm:** GPS RINEX 2.00/2.01
+  orbit 7 field 2 is named `fit_interval`, read as written, as rinexcore.nav, rinexconv and the
+  independent checker carry it, though rinex210.txt l.215-216 lists the fit interval as new in
+  2.10 (4,218 of the corpus's 5,370 IGS 2.00 records hold a value there). Reported about
+  rinexcore/nav.py, not changed: `v4_line_fields` does not table NavIC L1NV EPH/ION or GLONASS
+  LXOC ION (their lines are not cut); it accepts L1OC/L3OC in 4.00/4.01, which only 4.02 defines;
+  two comments cite the wrong tables (rinex302.txt "Table A12 l.3402-3403" and "Table A13
+  l.3540-3542" are the GPS and Galileo spares; the pages are right).
+- **Downloads (D2, D6), pinned** in `tools/reference_pins.json` (`tools/fetch_reference.py
+  --verify`) and `tools/oracles/ORACLES.md`: `igs20_2437.atx`, `igs_satellite_metadata_2441.snx`,
+  `rcvr_ant.tab`, the newest site log of 200 corpus stations (170 on 2026-11-07, 30 more on
+  2026-11-08 for the stations the additions brought; the 62 with none on files.igs.org are listed
+  in the pins file, `site_logs_missing`);
+  RTKLIB-EX 2.5.1 (rtklibexplorer's demo5 line, renamed); IS-GPS-200N with IRN-003 and IRN-004,
+  Galileo OS SIS ICD 2.1, the five BDS open-service ICDs (B1I 3.0, B3I, B1C, B2a, B2b 1.0), the
+  NavIC SPS ICDs (L5/S 1.1, L1 1.0). The BDS ICDs came over plain http (en.beidou.gov.cn's https
+  timed out): pinned by sha256, but the transfer itself was not authenticated. **Not fetched, for
+  the user:** Anubis (gnutsoftware.com needs an account), IS-QZSS-PNT-006 (offered only after
+  accepting terms of use), the GLONASS ICDs (russianspacesystems.ru's TLS chain does not verify;
+  glonass-iac.ru has none; UNAVCO and UNB mirror 5.1, not the operator), IS-GPS-705J and 800J
+  (L5 CNAV, L1C CNAV-2: not named in D6). **ICD texts** (D6): `tools/extract_icd_text.py` extracts
+  the 11 pinned PDFs with page markers as `specs/text/` has them, into `data/pinned/icd/text/`
+  (each text's sha256, the tool's version and its options in the pins file; `--verify`). The
+  extractor is Xpdf's pdftotext 4.00 as Git for Windows ships it, so nothing was installed. This
+  entry first said no extractor was available; Sol (review round 1) pointed out the one already on
+  the machine.
+- **Corpus additions** (PLAN §5.9; `tools/build_qc_additions.py`), 158 files (the manifest now
+  holds 638), each tagged `"added": "Q0b"` with its category so the converter's 480-file
+  acceptance stays reproducible (`--added none` in `tools/corpus_run.py`, `digest_outputs.py` and
+  `outcome_check.py`). An original file's companions come from the original 480 only, in every
+  corpus tool (`corpus_run.companion_map`), whatever is added later: found on 2026-11-08, RINEX
+  ≥ 3.02 obs additions dated 2025/180 would otherwise have become same-day companions of 5 of the
+  original nav files. `tools/build_corpus.py` keeps tagged entries when it rewrites the manifest.
+  The Hatanaka oracle archives now cover the additions too (all 158 are CRX: CRX2RNX and our
+  decoder byte-identical, RNX2CRX and our encoder identical apart from line 2; no earlier entry
+  changed; docs/HATANAKA.md §10). The additions: 96 1 Hz files (24 station-hours on 2026/150, 250, 300), 20 hourly,
+  12 storm-day daily files (10-11 May 2024, |lat| ≥ 40°), 10 RINEX 2 files with Doppler, and 20
+  daily 15 s files (2026/200, 2025/180), added because the 2-15 s cadence class had 8 files in all
+  and its gates need ≥ 10 held-out source files (QC_METRICS §7). Not found: 1 Hz data of the storm
+  (CDDIS keeps about six months of 1 Hz files: 2026/100 and everything older was gone), and any
+  kinematic file (no moving-marker keyword among about 780 RINEX 3/4 daily headers; many writers
+  put a monument description such as PILLAR in MARKER TYPE, which the selection does not take as
+  moving). The converter on the additions (`tools/corpus_run.py --added Q0b`, 2026-11-08, output
+  `data/out/corpus_q0b/`): 1,738 conversions (158 files × 11 versions), all converted; 0 token
+  problems, idempotence failures, loss-table violations or wrapper problems (158 legs); round
+  trips clean except one more case of the known RINEX 2 → 3.00 → 2 obs-type order
+  (qaq12740.26d, like holb274a00.26d: the data equal, the 26 types listed in another order);
+  median obs throughput 15.1 MB/s (budget 2.6).
+- **Station split** frozen as `tests/corpus/qc_split.json` (`tools/qc_split.py`, QC_METRICS §8;
+  `--check` reproduces it): 463 obs files, calibration 232 files / 130 stations, held-out 231 / 131.
+  Held-out per cadence class: 1 s 58 files (19 stations), 2-15 s 14 (11), 30 s 159 (111), so every
+  gated class has its ≥ 10 source files and none of Q1's statistical gates is provisional. Every
+  cadence class and version family is in both halves; values in one half only are single-station
+  ones (3 receiver makers, 32 receiver types, 2 constellation sets). 32 met files belong to stations
+  without an obs file and are unassigned. The rule text gained the RINEX 2 high-rate short name
+  `ssssDDDhmm.YYt` (rinex211.txt l.506-509), which the first run stopped on, as rule 2 says it must.
+  The split was computed twice before the freeze (the 15 s additions came after the first); nothing
+  had read it. Review round 1: `--check` now recomputes the frozen files (not the current
+  manifest: later files join neither half), compares every recorded field and exits 1 on a
+  difference (it printed and exited 0 before); spacings are taken in file order, as QC_METRICS §3
+  says (no frozen file has an epoch out of order, so every Δ is the one frozen);
+  `tests/unit/test_qc_split.py` rebuilds the whole frozen document from its recorded strata.
+- **Resource targets** (§3.9) from the reader's own time and memory (`tools/measure_reader.py`,
+  idle desktop, best of 3; docs/ENVIRONMENT.md "rinexqc resource targets", PLAN §3.9). Measured:
+  the reader streams (every pass peaks at the decoded size D plus ≤ 72 MiB) and leaves the values
+  as text, which made its own time (12.9 s for the 1.6 GB MIZU day) no basis for QC's: a fifth
+  pass turns every observation into a number (58.8 s; 81.8 million values, 2,292 scopes), and the
+  time target is set against it. The daily file is NICO00CYP 2026/274 (30 s, 124 satellites; 2.2 s).
+  Targets: peak memory ≤ D + 768 MiB and ≤ D + 256 MiB; wall time ≤ one decode + one compliance
+  pass + 4 × the values pass's per-value work (251.33 s, 5.15 s; the formula governs); JSON ≤ 16 and 8 MiB; text ≤ 8 KiB;
+  HTML (Q5) ≤ 32 and 16 MiB. **For the user to confirm:** the margins and the factor 4 are my
+  choices from these measurements (the plan fixes only their form).
+- The import-purity test gains rinexqc's rule (never rinexconv; numpy, scipy, matplotlib, plotly,
+  jinja2 allowed), skipped until rinexqc exists.
+
+## 2026-11-07 — rinexqc Q0a: review round 3 (Opus 7, Codex Sol 6.1 high 7)
+
+The user asked for one or two more review rounds of the Q0a documents. Every reviewer claim was
+checked before it was acted on: rinexconv repairs `INTERVAL 29.999` on a 30 s file to `30.000`
+(rinexconv/obsconv.py `interval_record`); it drops always-blank types across layouts with no report
+entry (`map_state`, `have = used`); the 99999 rule is in rinex301.txt p.33, rinex305.txt p.58 and
+rinex_4.02.txt p.68; a σ̂ from 21 values gave 3.3·10⁻⁴ false alarms per test-epoch at 6σ̂
+(simulated, 4·10⁶ trials). Changed (docs/QC_METRICS.md, QC_SCHEMA.md, qc_invariance.json):
+- **Δ** is always the inferred spacing (rounded to 1 ms, modal); the declared one is only compared,
+  and no `INTERVAL` is `ok` with `declared: null`. A declared value within 1 ms would otherwise give
+  the source and its repaired conversion different grids (Sol).
+- **Clock tests** (both reviewers): a fixed band and attribute order per system, the same in every
+  version and matching rinexconv's code mapping; phase exclusions at a possible slip; a separate
+  noise window W-σ = 101 testable epochs (at least N-σ = 61, else `insufficient-history`) with
+  T-clk = 7, for ≤ 2.5·10⁻⁷ false alarms per test-epoch (Gaussian), and the same window for T-tag;
+  W-clk = 21 stays for T2's cubic; the classification table covers untestable tests; the synthetic
+  generator's noise is stated (Opus).
+- **LLI on the wrong type** is recomputed under each version's rule from raw counts by (type, bit);
+  the invariance file gets `version_rules` for it, for the bit labels and for [P1]'s status change
+  (both reviewers).
+- **SNR drops** in relative units: T-snr_k = max(4·σ̂_k, 0.1·r_k) of the reference window, so a
+  constant series makes no drop (Sol); the v0 value was "4·σ̂ of the arc", which also needed the
+  whole arc.
+- **Quantiles**: type-7 interpolation, MAD by the same rule, a worked example, and the 0.01 rounding
+  when a 4097th distinct value arrives (Sol).
+- **Event units** per class: a clock step is the classified step, one per epoch; tag jumps are
+  persistent; an SNR drop is per (satellite, signal) (Opus).
+- **[P1]** for BeiDou in RINEX 2: bands as rinexconv reads them (1 and 2 = B1I), not a RINEX 3 table
+  (Opus). The user accepted [P1] as written; this pins its meaning for BeiDou, where the RINEX 3
+  meaning of band 1 changed between versions.
+- Also: the 99999 header count (Sol); MW divided by λ_WL (Sol); E4 by milestone with
+  `tool.milestone` (Sol); cadence-class bounds; E7 where Δ does not divide G_arc; E2 unmet until the
+  user rules; factor-0 L2 half-cycle state as rinexconv's XOR; flag-6 records not in
+  `obs.avail.flags`; the code↔role table; `obs.clock.class` `why` values in the value; the
+  compliance value shape; threshold keys verbatim; zero-count scopes written; phase effects on
+  `obs.clock.code_jumps` too; an `unreported` section for always-blank types (Opus).
+
+**Verify round** (Opus 8, Sol 8; the two rounds the user allowed). Both found that the RINEX 2
+attribute order (band 2: P2 before C2 for every system) picked different GLONASS codes than the
+RINEX 3 order after conversion (rinexconv maps GLONASS C2→C2C, P2→C2P). Fixed after it, not
+re-scored: the RINEX 2 order is now derived from rinexconv's map (GLONASS band 2: C2 before P2), with
+a test; the classification table covers every (T1, T2, T3) combination, with the file-level `why`
+chosen by a stated precedence (new `inconsistent`, `unequal`); the blank-type rule is per (type
+list, system, type) and counts flag-6 records and flags, as rinexconv's `used` does (Sol reproduced
+a flag-6-only L5 being kept); empty and absent scopes compare equal (`comparison.zero_scopes`:
+RINEX 2's global list declares every type for every system, Opus); E3 and the invariance `_doc` name
+the rules that need no report category; the 0.01 rounding is half-even on the decimal text (the
+half-open bin it contradicted is gone); simulated rates are kept apart from the normal-approximation
+estimate (0 in 4·10⁶ bounds the rate below 7.5·10⁻⁷, it does not show 6·10⁻⁸); the half-cycle
+exclusion uses the canonical state at k−1 or k in every version; T3 needs no noise history and T-tag
+uses its floor before N-σ only on an on-grid receiver; a file under 610 epochs cannot be "no jumps";
+the BeiDou band order is stated by signal.
+
+**For the user:** no gate target changed, but the wording of gates E2, E3, E4, E5, E7, E9, §7's
+trial spacing and §7.2 (units, matching, the generator) did, so their sign-off is needed again. An
+alternative to the `unreported` entry would be a report normalisation in rinexconv for dropped blank
+types; that changes report bytes, so it is the user's call and was not done.
+
+## 2026-11-06 — rinexqc Q0a: decisions D1-D6, QC documents v0
 
 **The user's decisions** (put one question each, the plan's proposal recommended; PLAN §5.10 now
 records them). Confirmed by the user:

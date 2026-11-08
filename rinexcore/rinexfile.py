@@ -18,6 +18,11 @@ from .io import compress, spool
 # v3/v4: O obs, N nav (system letter at col 41), M met.
 NAV_TYPES_V2 = {"N": "G", "G": "R", "H": "S", "L": "E", "P": "M", "E": "E", "C": "C", "J": "J", "I": "I"}
 
+# The versions rinexconv writes, and those rinexcore reads (2.00, 2.01 and 2.12 read under the
+# 2.10/2.11 rules). Here since Q0b, so rinexqc and rinexconv share them (PLAN §3.9).
+WRITE_VERSIONS = ("2.10", "2.11", "3.00", "3.01", "3.02", "3.03", "3.04", "3.05", "4.00", "4.01", "4.02")
+READ_VERSIONS = ("2.00", "2.01", "2.10", "2.11", "2.12") + WRITE_VERSIONS[2:]
+
 
 @dataclass
 class FileInfo:

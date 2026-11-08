@@ -13,7 +13,8 @@ back from the laptop on the F: transfer drive; every file was sha256-checked aft
   channel, none from pypi: numpy 1.26.4, scipy 1.13.1, plotly 5.24.1, pandas 2.2.2, numba 0.60.0;
   requests 2.32.3 (rinexcore/cddis.py and tools/ only).
 - **Oracles:** RNXCMP 4.2.0 (`tools/oracles/rnxcmp/`: RNX2CRX.exe, CRX2RNX.exe; ORACLES.md) and
-  CRX2RNX in `reference/tools/rnxcmp-4.2.0/`. No gfzrnx, RTKLIB, teqc or Anubis.
+  CRX2RNX in `reference/tools/rnxcmp-4.2.0/`; RTKLIB-EX 2.5.1 (`tools/oracles/rtklib/`:
+  rnx2rtkp.exe, convbin.exe; fetched in Q0b). No gfzrnx, teqc or Anubis.
 
 ### Performance budgets (set 2026-11-03, PLAN §4 "Performance")
 
@@ -45,6 +46,42 @@ below 2.6 times input + output, and that pass 1's per-satellite field-mask table
 file whose records hold almost all distinct masks.
 A whole corpus run (5,280 conversions with every check, idempotence leg, round trip and wrapper
 leg) takes 45-80 minutes here with 12 jobs, depending on what else the machine is doing.
+
+### rinexqc resource targets (set 2026-11-08 in milestone Q0b, PLAN §3.9; met in Q1, gate E15)
+
+**The reader alone**, measured with `tools/measure_reader.py` on this desktop, idle, one process
+per pass, best of 3 runs (raw results: `data/out/measure_reader_2026-11-08.jsonl`). Each pass starts
+from the file on disk; peak is the peak working set (the peak committed memory was the same within
+5 MiB in every pass):
+
+| Pass | MIZU00JPN 2026/290, 24 h 1 Hz, 7 systems (1,575,775,971 bytes of RINEX 3.05 = D, 1,503 MiB) | NICO00CYP 2026/274, daily 30 s, `.crx.gz` (4.2 MB; D = 33,920,113 bytes, 32 MiB) |
+|---|---|---|
+| empty interpreter | 19 MiB | 19 MiB |
+| decode (the container's layers removed) | 0.46 s, 1,527 MiB | 1.36 s, 104 MiB |
+| read (rinexcore's obs reader over every epoch; values left as text) | 12.87 s, 1,541 MiB | 1.57 s, 104 MiB |
+| values (read + every observation turned into a number, with its LLI and SSI digits, in plain Python) | 58.77 s, 1,541 MiB; 86,400 epochs, 81,814,661 values, 144 satellites, 2,292 (satellite, signal) scopes | 2.22 s, 104 MiB; 2,880 epochs, 1,782,483 values, 124 satellites, 1,864 scopes |
+| validate (the compliance pass, `rinexcore.validate`) | 18.11 s, 1,548 MiB; 0 findings | 1.73 s, 104 MiB; 0 findings |
+
+So the reader streams: every pass peaks at the decoded size plus at most 72 MiB. Its "read" pass
+leaves the values as text (`Epoch.data`); QC must turn each one into a number, so the time target
+is set against the values pass, a concrete plain-Python baseline of that work.
+
+**Targets** for one `rinexqc` run of Q1's obs QC on each file (default options, no fetching, this
+desktop idle; D the decoded size, T_dec, T_val and T_cmp the decode, values and validate passes):
+
+| Target | MIZU day | Daily file | Why |
+|---|---|---|---|
+| Peak memory (working set and committed, each) | ≤ D + 768 MiB = **2,271 MiB** | ≤ D + 256 MiB = **288 MiB** | The decoded file stays in memory (D); the margin holds the interpreter, numpy, the reader's state (≤ 72 MiB measured) and Q1's per-arc state (PLAN §8: one pass with per-arc state). On the MIZU day about 950 scopes are in view at once (81,814,661 values over 86,400 epochs = 947 per epoch; Sol counted 941-1,036 active scopes in its first hour), and the whole file's values alone would take 624 MiB as float64, before their times and flags: so arc series are kept as arrays and released at the arc's end, windowed tests keep bounded windows, and no metric keeps the whole file's values |
+| Wall time | ≤ T_dec + (T_cmp − T_dec) + 4 × (T_val − T_dec), the formula governing, from the unrounded passes: **251.33 s** | **5.15 s** | Decoded once, validated once, and four times the values pass's per-value work. The values pass is a concrete plain-Python baseline (a `float()` per value, the LLI and SSI characters sliced), not a lower bound: a vectorised reading may cost less. The factor leaves room for about three more touches of every value (counts, SNR, code and phase checks, clock tests) |
+| JSON result | ≤ **16 MiB** | ≤ **8 MiB** | It grows with the scopes and events, not with the file: Q1 writes four (satellite, signal) metrics (header counts, observed, SNR distribution, SNR drops), three per satellite and the file's events; estimated at about 5 MB compact for MIZU |
+| Text summary | ≤ **8 KiB** | ≤ **8 KiB** | One screen (PLAN §5.8) |
+| HTML report (Q5) | ≤ **32 MiB** | ≤ **16 MiB** | plotly 5.24.1 embedded (`plotly.min.js`, 4,558,696 bytes) plus series thinned for display (PLAN §5.8) |
+
+The memory and time targets are set from these measurements; the output sizes are estimates, since
+no QC output exists yet. The daily file's time includes numpy's import (here about 0.15 s warm,
+0.9 s cold), which leaves about 3 s for all of Q1's per-value work on it. Q1 must meet these,
+measured the same way (gate E15); a target that turns out wrong is changed with the user, not by
+recording what the code happens to use.
 
 # Laptop (2026-10-30 to 2026-11-01)
 

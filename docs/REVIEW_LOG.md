@@ -258,3 +258,34 @@ source run restricted with `--select` to what the target holds, clip counts comp
 the synthetic SNR noise stated). The round-2 fixes have not been re-scored. Codex usage at the end:
 5-hour 28%, weekly 7%. Open for the user: sign-off of Q1's gates and proposals [P1]-[P8]; decision D6
 (the ICD texts).
+
+### Rounds 3-4 (2026-11-07): Opus and Codex Sol 6.1 (high), the user's "another round or 2"
+
+Fresh reviewers (the earlier ones were dropped), target 9, at most two rounds.
+
+| Round | Opus | Sol | What it found |
+|---|---|---|---|
+| 3 | 7 | 7 | Both: the clock tests did not say which code and phase each satellite feeds; the wrong-type LLI count depends on the version. Sol: a declared Δ within 1 ms changes the grid across an INTERVAL repair; a constant relative SNR series makes every epoch low; quantile estimator and histogram undefined; MW units; E4 included later milestones; the 99999 count. Opus: event units undefined (3 events for one satellite-wide drop); a 21-value MAD at 6σ̂ gives 3.3e-4 false alarms per test-epoch; always-blank types dropped across layouts with no report entry; [P1] for BeiDou; eleven polish items |
+| 4 (verify) | 8 | 8 | Both: the RINEX 2 band-2 order (P2 before C2) chose a different GLONASS code than the RINEX 3 order after conversion. Sol: classification table incomplete; the blank-type rule missed flag-6 records; half-even rounding contradicted the bins; a simulated zero is not a bound. Opus: zero-count scopes from RINEX 2's global list; half-cycle exclusion by version; N-σ delayed T3 and T-tag; BeiDou order by digit |
+
+Every claim was checked against the code, the specs or a simulation before it was acted on, and all
+were fixed (docs/DECISIONS.md, 2026-11-07); the round-4 fixes were not re-scored (the two rounds the
+user allowed were used). Codex usage at the end: 5-hour 14%, weekly 10%. Open for the user: sign-off
+of the reworded gates (no target changed).
+
+## rinexqc Q0b groundwork — Opus and Codex Sol 6.1 (high), 2026-11-08
+
+The user's "continue working on the next step" after the Q0a rounds; the milestone review of
+Q0b, run while its last runs were still going.
+
+| Round | Opus | Sol | What it found |
+|---|---|---|---|
+| 1 | 7 | 7 | Both: a partial CDDIS download resumed from BKG (two files' bytes joined); an unreadable or malformed sums file taken for "no sums file"; the mirror rule accepting any gzip that passes its CRC; `qc_split.py --check` printing differences and exiting 0; health named in the cross test's docstring but not checked; Q0b unfinished (digest proof, targets). Opus: the "independent checker wrong on NavIC NeQuick-N" claim was false (the cross test did not pass the ION subtype); a failed gzip check left a partial file that looped on 416; companions of the 480 files changed by the additions in tools without `--added none`; stale plan text; companion error paths untested. Sol: a cached unverified file returned to a verifying fetch; urllib3 errors bypassing the fallbacks; Git's pdftotext already able to extract the ICDs; site logs not refreshed for the additions |
+| 2 (verify) | 9, no blocking | 8 | Both: a fallback's partial file left by a killed process was still resumed (deleted only after a handled failure). Sol: a cached `gzip-crc-mirror` copy served to a client without `accept_recompressed`, and a skipped CDDIS copy accepted while its sums were unreadable; the concurrency behind the memory margin underestimated (about 950 scopes in view, not 640); the time targets rounded down; ENVIRONMENT.md still said RTKLIB was absent. Opus: a cached copy that could not be verified was deleted; the output sizes are estimates; CLAUDE.md overstated the RNX2CRX match; say plainly that pdftotext is an outside program in a dev tool |
+
+Every claim of both rounds was checked against the code before it was acted on, and every one was
+real; all were fixed (docs/DECISIONS.md, 2026-11-07 Q0b entry, "Review round 1" and "Review
+round 2" fixes), with a test for each code fix. The round-2 fixes have not been re-scored (no
+target was set: review, one fix pass, one verify round). Codex usage at the end: 5-hour 18%,
+weekly 13%. Open for the user: the resource targets' margins and factor; the decisions listed in
+the Q0b entry.

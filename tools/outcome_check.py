@@ -118,8 +118,11 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--jobs", type=int, default=8)
     ap.add_argument("--out", default=str(ROOT / "data" / "out" / "outcome_check"))
+    ap.add_argument("--added", default="", help="only manifest files with this 'added' tag; 'none' for the "
+                    "converter's 480-file acceptance set (tools/corpus_run.py --added)")
     a = ap.parse_args()
-    files = json.loads(MANIFEST.read_text(encoding="utf-8"))["files"]
+    files = [f for f in json.loads(MANIFEST.read_text(encoding="utf-8"))["files"]
+             if not a.added or f.get("added", "none") == a.added]
     # 'sys' is the file's own system letter (G, R, M or blank): GLONASS data can only be in an R
     # or M file, and run() checks the data itself
     sel = [f["path"] for f in files if f["kind"] == "obs" and f["version"] < "3.02"

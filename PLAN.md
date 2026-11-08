@@ -507,8 +507,10 @@ section. Its findings are classed as header-only (repairable) or data-level.
 ### 3.9 rinexqc (`rinexqc/`)
 
 rinexqc imports rinexcore, never rinexconv, so a QC result cannot depend on a conversion rule.
-The import-purity test gains that rule. What both need moves into rinexcore: the GLONASS
-channel lookup in `rinexconv/companion.py`, and the named nav fields (§5.4). Tests may use
+The import-purity test gains that rule. What both need moves into rinexcore (done in Q0b): the
+GLONASS channel lookup (from `rinexconv/companion.py` to `rinexcore/glonass.py`), the validator's
+data-damage set and the version lists, and the named nav fields (§5.4,
+`rinexcore/spec/navfields.py`). Tests may use
 rinexconv, to make the version-invariance check and the injected files of §5.9.
 
 ```
@@ -556,6 +558,16 @@ rinexqc/
   it: QC's peak memory as the decoded size plus a bounded margin, its time as a multiple of the
   reader's, and the size of the JSON and HTML outputs. Q1 must meet those targets; recording
   what the finished code happens to use is not enough.
+
+  **Set in Q0b (2026-11-08**, measurements and reasons in docs/ENVIRONMENT.md "rinexqc resource
+  targets"; the daily file is NICO00CYP_R_20262740000_01D_30S_MO.crx.gz, 124 satellites, 32 MiB
+  decoded). The reader streams (every pass peaks at the decoded size D plus ≤ 72 MiB) and leaves
+  values as text, so time is measured against its "values" pass (every observation turned into a
+  number): 58.8 s on the MIZU day, 2.2 s on the daily file. Targets: peak memory ≤ D + 768 MiB
+  (MIZU: 2,271 MiB) and ≤ D + 256 MiB (daily: 288 MiB); wall time ≤ one decode, one compliance
+  pass and 4 × the values pass's per-value work (251.33 s and 5.15 s on this desktop, the formula
+  governing); JSON ≤ 16 MiB
+  and 8 MiB; text summary ≤ 8 KiB; HTML (Q5) ≤ 32 MiB and 16 MiB.
 - **Products** are inputs, never converted. §2's "out of scope" (clock RINEX, ANTEX, SINEX)
   is about conversion; rinexqc reads them. Each product reader gets its own spec citations
   and fixtures.
@@ -753,7 +765,7 @@ checked against the PDF):
 - BDS-2 or BDS-3 is decided by a dated PRN table from the satellite metadata (D2), not
   guessed from the PRN alone.
 - **The GLONASS FDMA channel k** is found in the order rinexconv uses (§1 clause 8,
-  `rinexconv/companion.py`):
+  `rinexcore/glonass.py`, moved from `rinexconv/companion.py` in Q0b):
   1. the file's own `GLONASS SLOT / FRQ #` (optional in 3.01, mandatory from 3.02). Unlike the
      converter, which needs one channel per satellite for the header, QC follows the record
      epoch by epoch: one in an event (flags 2-5) applies from that epoch on, to every satellite
@@ -1116,7 +1128,7 @@ fixing what they find.
 
 | # | Milestone | Done when |
 |---|---|---|
-| M0a | Environment check, repo, .gitignore, `rinexcore.cddis`, import-purity test, corpus verified against its manifest | `python -m rinexcore.cddis --selftest` passes (not built in M0a: moved to Q0b); `python tools/build_corpus.py --verify` passes |
+| M0a | Environment check, repo, .gitignore, `rinexcore.cddis`, import-purity test, corpus verified against its manifest | `python -m rinexcore.cddis selftest` passes (not built in M0a: moved to Q0b); `python tools/build_corpus.py --verify` passes |
 | M0b | `docs/HATANAKA.md` grammar from `crx2rnx.c`; `allowed_losses.json` v0 by (source, target, type, category) from the specs; the obs-count and token definitions used by the independent checks | Reviewed by the user and one reviewer before M1 |
 | M1 | Codecs: gz, `.Z` decode/encode, CRX decode (1.0/3.0/3.1) | The CRX decoder matches CRX2RNX on the whole corpus; results archived. The corpus has **no CRINEX 3.1 file**: the five real 4.02 obs files carry CRINEX 3.0 headers. So a 3.1 fixture with picosecond epochs is made with RNX2CRX 4.2.0 and archived. RNX2CRX.exe comes from the same GSI zip as CRX2RNX.exe (URL in `reference/tools/rnxcmp-4.2.0/provenance.json`), with its sha256 recorded. The laptop has no C compiler, so don't plan to build it |
 | M2 | Obs spec tables (all versions), model with header timeline, obs readers 2/3/4, validator v1, token comparator | All corpus obs files parse; throughput measured |

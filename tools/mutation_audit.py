@@ -82,7 +82,7 @@ def main():
     per = int(sys.argv[3]) if len(sys.argv) > 3 else 2
     jobs = int(sys.argv[4]) if len(sys.argv) > 4 else 3
     files = json.loads(CR.MANIFEST.read_text(encoding="utf-8"))["files"]
-    comp = CR.build_companions(files)
+    cmap = CR.companion_map(files)
     size = {f["path"]: os.path.getsize(CR.CORPUS / f["path"]) for f in files}
     rows = [json.loads(l) for l in open(src, encoding="utf-8")]
     rows = [r for r in rows if r.get("losses")]
@@ -96,11 +96,7 @@ def main():
                 seen[g] = seen.get(g, 0) + 1
     tasks = []
     for r in chosen:
-        d = CR.file_date(os.path.basename(r["path"]))
-        c = [p for p in comp.get(d, []) if not p.endswith(r["path"].replace("/", os.sep))]
-        navs = [p for p in c if "nav" in p.replace("\\", "/").split("/")[-3:-1][0:1] or "companions" in p]
-        c = navs[:4] + [p for p in c if p not in navs][:2]
-        tasks.append((r["path"], r["kind"], r["target"], c))
+        tasks.append((r["path"], r["kind"], r["target"], cmap[r["path"]]))
     print(f"{len(tasks)} rows, {len(seen)} groups", flush=True)
     results = []
     with Pool(jobs) as pool:
